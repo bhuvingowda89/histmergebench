@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="680" viewBox="0 0 1240 680">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#17253b} .title{font-size:22px;font-weight:700}.label{font-size:13px}.small{font-size:11px}.axis{stroke:#43536b;stroke-width:1}.grid{stroke:#dce4ed;stroke-width:1}</style>
+<text x="42" y="38" class="title">Temporal rate outcomes by migration scenario</text>
+<rect x="85" y="100.0" width="62" height="410.0" fill="#087a83" />
+<rect x="85" y="100.0" width="62" height="0.0" fill="#d35d43" />
+<rect x="85" y="100.0" width="62" height="0.0" fill="#e8b44b" />
+<rect x="85" y="100.0" width="62" height="0.0" fill="#8a98a8" />
+<text x="116.0" y="526" class="small" text-anchor="end" transform="rotate(-48 116.0 526)">classic native coexist</text>
+<rect x="162" y="191.1111111111111" width="62" height="318.8888888888889" fill="#087a83" />
+<rect x="162" y="191.1111111111111" width="62" height="0.0" fill="#d35d43" />
+<rect x="162" y="191.1111111111111" width="62" height="0.0" fill="#e8b44b" />
+<rect x="162" y="99.99999999999999" width="62" height="91.1111111111111" fill="#8a98a8" />
+<text x="193.0" y="526" class="small" text-anchor="end" transform="rotate(-48 193.0 526)">complete empty</text>
+<rect x="239" y="373.33333333333337" width="62" height="136.66666666666666" fill="#087a83" />
+<rect x="239" y="100.00000000000006" width="62" height="273.3333333333333" fill="#d35d43" />
+<rect x="239" y="100.00000000000006" width="62" height="0.0" fill="#e8b44b" />
+<rect x="239" y="100.00000000000006" width="62" height="0.0" fill="#8a98a8" />
+<text x="270.0" y="526" class="small" text-anchor="end" transform="rotate(-48 270.0 526)">custom removed boundary</text>
+<rect x="316" y="267.03703703703707" width="62" height="242.96296296296296" fill="#087a83" />
+<rect x="316" y="100.00000000000003" width="62" height="167.03703703703704" fill="#d35d43" />
+<rect x="316" y="100.00000000000003" width="62" height="0.0" fill="#e8b44b" />
+<rect x="316" y="100.00000000000003" width="62" height="0.0" fill="#8a98a8" />
+<text x="347.0" y="526" class="small" text-anchor="end" transform="rotate(-48 347.0 526)">exp downscale rollout</text>
+<rect x="393" y="229.07407407407408" width="62" height="280.9259259259259" fill="#087a83" />
+<rect x="393" y="100.0" width="62" height="129.07407407407408" fill="#d35d43" />
+<rect x="393" y="100.0" width="62" height="0.0" fill="#e8b44b" />
+<rect x="393" y="100.0" width="62" height="0.0" fill="#8a98a8" />
+<text x="424.0" y="526" class="small" text-anchor="end" transform="rotate(-48 424.0 526)">exp upscale after</text>
+<rect x="470" y="236.66666666666669" width="62" height="273.3333333333333" fill="#087a83" />
+<rect x="470" y="236.66666666666669" width="62" height="0.0" fill="#d35d43" />
+<rect x="470" y="100.00000000000003" width="62" height="136.66666666666666" fill="#e8b44b" />
+<rect x="470" y="100.00000000000003" width="62" height="0.0" fill="#8a98a8" />
+<text x="501.0" y="526" class="small" text-anchor="end" transform="rotate(-48 501.0 526)">insufficient samples</text>
+<rect x="547" y="236.66666666666669" width="62" height="273.3333333333333" fill="#087a83" />
+<rect x="547" y="236.66666666666669" width="62" height="0.0" fill="#d35d43" />
+<rect x="547" y="100.00000000000003" width="62" height="136.66666666666666" fill="#e8b44b" />
+<rect x="547" y="100.00000000000003" width="62" height="0.0" fill="#8a98a8" />
+<text x="578.0" y="526" class="small" text-anchor="end" transform="rotate(-48 578.0 526)">missing source</text>
+<rect x="624" y="327.7777777777778" width="62" height="182.2222222222222" fill="#087a83" />
+<rect x="624" y="327.7777777777778" width="62" height="0.0" fill="#d35d43" />
+<rect x="624" y="100.00000000000003" width="62" height="227.7777777777778" fill="#e8b44b" />
+<rect x="624" y="100.00000000000003" width="62" height="0.0" fill="#8a98a8" />
+<text x="655.0" y="526" class="small" text-anchor="end" transform="rotate(-48 655.0 526)">new label duplicate</text>
+<rect x="701" y="282.2222222222222" width="62" height="227.7777777777778" fill="#087a83" />
+<rect x="701" y="282.2222222222222" width="62" height="0.0" fill="#d35d43" />
+<rect x="701" y="99.99999999999997" width="62" height="182.2222222222222" fill="#e8b44b" />
+<rect x="701" y="99.99999999999997" width="62" height="0.0" fill="#8a98a8" />
+<text x="732.0" y="526" class="small" text-anchor="end" transform="rotate(-48 732.0 526)">new label missing</text>
+<rect x="778" y="282.2222222222222" width="62" height="227.7777777777778" fill="#087a83" />
+<rect x="778" y="282.2222222222222" width="62" height="0.0" fill="#d35d43" />
+<rect x="778" y="99.99999999999997" width="62" height="182.2222222222222" fill="#e8b44b" />
+<rect x="778" y="99.99999999999997" width="62" height="0.0" fill="#8a98a8" />
+<text x="809.0" y="526" class="small" text-anchor="end" transform="rotate(-48 809.0 526)">ordinary counter reset</text>
+<rect x="855" y="282.2222222222222" width="62" height="227.7777777777778" fill="#087a83" />
+<rect x="855" y="282.2222222222222" width="62" height="0.0" fill="#d35d43" />
+<rect x="855" y="99.99999999999997" width="62" height="182.2222222222222" fill="#e8b44b" />
+<rect x="855" y="99.99999999999997" width="62" height="0.0" fill="#8a98a8" />
+<text x="886.0" y="526" class="small" text-anchor="end" transform="rotate(-48 886.0 526)">same label switch</text>
+<rect x="932" y="100.0" width="62" height="410.0" fill="#087a83" />
+<rect x="932" y="100.0" width="62" height="0.0" fill="#d35d43" />
+<rect x="932" y="100.0" width="62" height="0.0" fill="#e8b44b" />
+<rect x="932" y="100.0" width="62" height="0.0" fill="#8a98a8" />
+<text x="963.0" y="526" class="small" text-anchor="end" transform="rotate(-48 963.0 526)">simultaneous mixed</text>
+<rect x="1009" y="100.0" width="62" height="410.0" fill="#087a83" />
+<rect x="1009" y="100.0" width="62" height="0.0" fill="#d35d43" />
+<rect x="1009" y="100.0" width="62" height="0.0" fill="#e8b44b" />
+<rect x="1009" y="100.0" width="62" height="0.0" fill="#8a98a8" />
+<text x="1040.0" y="526" class="small" text-anchor="end" transform="rotate(-48 1040.0 526)">stable after</text>
+<rect x="1086" y="100.0" width="62" height="410.0" fill="#087a83" />
+<rect x="1086" y="100.0" width="62" height="0.0" fill="#d35d43" />
+<rect x="1086" y="100.0" width="62" height="0.0" fill="#e8b44b" />
+<rect x="1086" y="100.0" width="62" height="0.0" fill="#8a98a8" />
+<text x="1117.0" y="526" class="small" text-anchor="end" transform="rotate(-48 1117.0 526)">stable custom before</text>
+<line x1="80" y1="510.0" x2="1175" y2="510.0" class="grid" />
+<text x="75" y="514.0" class="small" text-anchor="end" >0</text>
+<line x1="80" y1="373.33333333333337" x2="1175" y2="373.33333333333337" class="grid" />
+<text x="75" y="377.33333333333337" class="small" text-anchor="end" >18</text>
+<line x1="80" y1="236.66666666666669" x2="1175" y2="236.66666666666669" class="grid" />
+<text x="75" y="240.66666666666669" class="small" text-anchor="end" >36</text>
+<line x1="80" y1="100.0" x2="1175" y2="100.0" class="grid" />
+<text x="75" y="104.0" class="small" text-anchor="end" >54</text>
+<rect x="640" y="65" width="14" height="14" fill="#087a83" />
+<text x="660" y="77" class="small" text-anchor="start" >correct value</text>
+<rect x="780" y="65" width="14" height="14" fill="#d35d43" />
+<text x="800" y="77" class="small" text-anchor="start" >wrong value</text>
+<rect x="920" y="65" width="14" height="14" fill="#e8b44b" />
+<text x="940" y="77" class="small" text-anchor="start" >guarded</text>
+<rect x="1060" y="65" width="14" height="14" fill="#8a98a8" />
+<text x="1080" y="77" class="small" text-anchor="start" >other nonvalue</text>
+<text x="42" y="658" class="small">54 windows per scenario. Guarded windows are unavailable decisions, not demonstrated prevented errors.</text>
+</svg>

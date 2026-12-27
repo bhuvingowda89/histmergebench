@@ -1,0 +1,18 @@
+{
+  "schema_version": "phase4a.v1",
+  "description": "Hand-counted synthetic Phase 3E request mix; source labels are synthetic assignments.",
+  "dataset_id": "synthetic-phase4a",
+  "scenario_id": "phase3e-mix",
+  "scope_id": "cohort-1",
+  "groups": [
+    {"source_id": "A", "latency_text": "150", "unit": "ms", "count": 80},
+    {"source_id": "A", "latency_text": "280", "unit": "ms", "count": 20},
+    {"source_id": "B", "latency_text": "150", "unit": "ms", "count": 80},
+    {"source_id": "B", "latency_text": "240", "unit": "ms", "count": 15},
+    {"source_id": "B", "latency_text": "500", "unit": "ms", "count": 5}
+  ],
+  "expected": [
+    {"threshold_text": "300", "unit": "ms", "target_text": "0.95", "k": 195, "n": 200, "status": "PASS"},
+    {"threshold_text": "300", "unit": "ms", "target_text": "0.99", "k": 195, "n": 200, "status": "BREACH"}
+  ]
+}

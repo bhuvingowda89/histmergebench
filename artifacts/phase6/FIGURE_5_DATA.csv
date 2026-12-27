@@ -1,0 +1,15 @@
+scenario_type,correct_value,wrong_value,guarded,other_nonvalue,planned_windows
+classic_native_coexist,54,0,0,0,54
+complete_empty,42,0,0,12,54
+custom_removed_boundary,18,36,0,0,54
+exp_downscale_rollout,32,22,0,0,54
+exp_upscale_after,37,17,0,0,54
+insufficient_samples,36,0,18,0,54
+missing_source,36,0,18,0,54
+new_label_duplicate,24,0,30,0,54
+new_label_missing,30,0,24,0,54
+ordinary_counter_reset,30,0,24,0,54
+same_label_switch,30,0,24,0,54
+simultaneous_mixed,54,0,0,0,54
+stable_after,54,0,0,0,54
+stable_custom_before,54,0,0,0,54

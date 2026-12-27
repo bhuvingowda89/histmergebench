@@ -1,0 +1,20 @@
+# Local tools and Python caches
+.DS_Store
+.idea/
+*.iml
+**/__pycache__/
+*.py[cod]
+
+# Verified executable archive and transient engine state
+prometheus-*.tar.gz
+**/tsdb/
+*.protobuf
+*.snappy
+*.sqlite
+*.log
+*.partial.json
+
+# Full campaign units and execution tokens stay on this Mac.
+# Compact Phase 5/6 review packages and hash indexes remain versioned.
+artifacts/phase5_runs/
+artifacts/phase5_approvals/

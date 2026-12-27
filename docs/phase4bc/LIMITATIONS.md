@@ -1,0 +1,5 @@
+# Phase 4B–4C limits
+
+Only synthetic snapshots are validated here. No real Train-Ticket or GenTD26 data are read; 000–011 parity remains deferred, and 012–279 remain reserved. No temporal rates, counter resets, actual Prometheus warnings/no-result behavior, TSDB, resource bytes, inference, or final experiment are implemented. A local `promtool` was unavailable at validation time; the optional Phase 3E fixture rerun was skipped. Full engine and migration/resource validation belongs to Phase 4D–4E.
+
+The estimator's binary64 values are descriptive model estimates. The exact oracle retains rational raw truth. Count-only bounds are conditional on complete sources and correct encoding; they are identification bounds, not confidence intervals. The exponential boundary convention is documented in the implementation note and needs actual-engine confirmation. Structural bin counts are not resource measurements. Synthetic directional errors demonstrate possible outcomes, not production prevalence or algorithmic novelty.

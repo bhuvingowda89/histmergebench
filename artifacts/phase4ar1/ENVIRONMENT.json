@@ -1,0 +1,27 @@
+{
+  "architecture": "arm64",
+  "dependencies": "Python standard library only",
+  "example_command": "/opt/homebrew/bin/python3.11 scripts/run_phase4ar1_examples.py",
+  "example_exit_code": 0,
+  "excluded": [
+    "reserved Train-Ticket raw files",
+    "GenTD26 raw data",
+    "virtual environments",
+    "caches",
+    "compiled Python"
+  ],
+  "fixture_sha256": "383d20a2cf57809e21fc1e1ef57ed15d78ebeb5e89c2ab1c4d7a88c0e8d7a7fc",
+  "implementation": "CPython",
+  "optional_exploratory_parity": "SKIPPED: no locally verified 000\u2013011 raw files",
+  "original_checkpoint_zip_sha256": {
+    "HistMergeBench_Phase3E_Validation.zip": "b387d2b876c2a144b24a93388d8c5c5d3161f7d56cedcb25c079902f1daa770f",
+    "HistMergeBench_Phase4A_Review.zip": "3302de2998eb51450291bbf749ffd14b7c8e152bf08a1206595a1beee173604e"
+  },
+  "package_version": "0.4.0a1",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "python": "3.11.16",
+  "random_seed": 4042026,
+  "schema_version": "phase4ar1.v2",
+  "test_command": "PYTHONPATH=src /opt/homebrew/bin/python3.11 -m unittest discover -s tests -v",
+  "test_exit_code": 0
+}

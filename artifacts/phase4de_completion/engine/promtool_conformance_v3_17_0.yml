@@ -1,0 +1,48 @@
+# Prospective test fixture. NOT executed against promtool in this environment.
+# Synthetic raw observations in seconds:
+# a: 80*0.15, 20*0.28; b: 80*0.15, 15*0.24, 5*0.5.
+# Exact compliance at 0.3 seconds: 195/200 = 0.975.
+rule_files: []
+evaluation_interval: 1m
+tests:
+  - interval: 1m
+    input_series:
+      - series: 'request_duration_seconds{source="a"}'
+        values: '{{schema:-53 count:100 sum:17.6 custom_values:[0 0.2 0.3 0.4] buckets:[0 80 20 0 0]}}'
+      - series: 'request_duration_seconds{source="b"}'
+        values: '{{schema:-53 count:100 sum:18.1 custom_values:[0 0.2 0.25 0.4] buckets:[0 80 15 0 5]}}'
+      - series: 'aligned_duration_seconds{source="a"}'
+        values: '{{schema:-53 count:100 sum:17.6 custom_values:[0 0.2 0.3 0.4] buckets:[0 80 20 0 0]}}'
+      - series: 'aligned_duration_seconds{source="b"}'
+        values: '{{schema:-53 count:100 sum:18.1 custom_values:[0 0.2 0.3 0.4] buckets:[0 80 15 0 5]}}'
+    promql_expr_test:
+      - expr: 'histogram_count(sum(request_duration_seconds))'
+        eval_time: 0m
+        exp_samples:
+          - labels: '{}'
+            value: 200
+      - expr: 'histogram_fraction(-Inf, 0.3, sum(request_duration_seconds))'
+        eval_time: 0m
+        exp_samples:
+          - labels: '{}'
+            value: 0.8875
+      - expr: 'sum(histogram_fraction(-Inf, 0.3, request_duration_seconds) * histogram_count(request_duration_seconds)) / sum(histogram_count(request_duration_seconds))'
+        eval_time: 0m
+        exp_samples:
+          - labels: '{}'
+            value: 0.975
+      - expr: 'histogram_fraction(-Inf, 0.3, sum(aligned_duration_seconds))'
+        eval_time: 0m
+        exp_samples:
+          - labels: '{}'
+            value: 0.975
+      - expr: 'histogram_fraction(-Inf, 0.3, sum(request_duration_seconds)) >= bool 0.95'
+        eval_time: 0m
+        exp_samples:
+          - labels: '{}'
+            value: 0
+      - expr: '(sum(histogram_fraction(-Inf, 0.3, request_duration_seconds) * histogram_count(request_duration_seconds)) / sum(histogram_count(request_duration_seconds))) >= bool 0.95'
+        eval_time: 0m
+        exp_samples:
+          - labels: '{}'
+            value: 1

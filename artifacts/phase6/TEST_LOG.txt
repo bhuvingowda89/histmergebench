@@ -1,0 +1,10 @@
+test_matched_cost_pair_requires_same_input_and_coverage (test_analysis.Phase6Fixtures.test_matched_cost_pair_requires_same_input_and_coverage) ... ok
+test_missing_whole_cluster_envelope (test_analysis.Phase6Fixtures.test_missing_whole_cluster_envelope) ... ok
+test_null_class_denominator_and_unsupported_point (test_analysis.Phase6Fixtures.test_null_class_denominator_and_unsupported_point) ... ok
+test_paired_file_and_joint_polarity (test_analysis.Phase6Fixtures.test_paired_file_and_joint_polarity) ... ok
+test_temporal_guard_and_merge_exclusions (test_analysis.Phase6Fixtures.test_temporal_guard_and_merge_exclusions) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

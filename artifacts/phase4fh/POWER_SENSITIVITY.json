@@ -1,0 +1,151 @@
+{
+  "draws_per_condition": 2000,
+  "note": "Assumption-only sensitivity; not a campaign acceptance criterion or observed power.",
+  "rows": [
+    {
+      "assumed_effect": 0.02,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.03959797974644665,
+      "scenario_clusters": 50,
+      "simulated_detection_fraction": 0.288,
+      "simulation_monte_carlo_se": 0.010125611092669913
+    },
+    {
+      "assumed_effect": 0.05,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.03959797974644665,
+      "scenario_clusters": 50,
+      "simulated_detection_fraction": 0.9485,
+      "simulation_monte_carlo_se": 0.004942051699446293
+    },
+    {
+      "assumed_effect": 0.1,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.03959797974644665,
+      "scenario_clusters": 50,
+      "simulated_detection_fraction": 1.0,
+      "simulation_monte_carlo_se": 0.0
+    },
+    {
+      "assumed_effect": 0.02,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.09899494936611665,
+      "scenario_clusters": 50,
+      "simulated_detection_fraction": 0.0915,
+      "simulation_monte_carlo_se": 0.00644700511865781
+    },
+    {
+      "assumed_effect": 0.05,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.09899494936611665,
+      "scenario_clusters": 50,
+      "simulated_detection_fraction": 0.303,
+      "simulation_monte_carlo_se": 0.010275967107771414
+    },
+    {
+      "assumed_effect": 0.1,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.09899494936611665,
+      "scenario_clusters": 50,
+      "simulated_detection_fraction": 0.811,
+      "simulation_monte_carlo_se": 0.00875439889427024
+    },
+    {
+      "assumed_effect": 0.02,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.027999999999999997,
+      "scenario_clusters": 100,
+      "simulated_detection_fraction": 0.5285,
+      "simulation_monte_carlo_se": 0.011162162648877682
+    },
+    {
+      "assumed_effect": 0.05,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.027999999999999997,
+      "scenario_clusters": 100,
+      "simulated_detection_fraction": 1.0,
+      "simulation_monte_carlo_se": 0.0
+    },
+    {
+      "assumed_effect": 0.1,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.027999999999999997,
+      "scenario_clusters": 100,
+      "simulated_detection_fraction": 1.0,
+      "simulation_monte_carlo_se": 0.0
+    },
+    {
+      "assumed_effect": 0.02,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.06999999999999999,
+      "scenario_clusters": 100,
+      "simulated_detection_fraction": 0.13,
+      "simulation_monte_carlo_se": 0.007519973404208289
+    },
+    {
+      "assumed_effect": 0.05,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.06999999999999999,
+      "scenario_clusters": 100,
+      "simulated_detection_fraction": 0.5235,
+      "simulation_monte_carlo_se": 0.01116798437498907
+    },
+    {
+      "assumed_effect": 0.1,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.06999999999999999,
+      "scenario_clusters": 100,
+      "simulated_detection_fraction": 0.972,
+      "simulation_monte_carlo_se": 0.0036889022757454573
+    },
+    {
+      "assumed_effect": 0.02,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.017103722209882728,
+      "scenario_clusters": 268,
+      "simulated_detection_fraction": 0.9015,
+      "simulation_monte_carlo_se": 0.0066632480818291625
+    },
+    {
+      "assumed_effect": 0.05,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.017103722209882728,
+      "scenario_clusters": 268,
+      "simulated_detection_fraction": 1.0,
+      "simulation_monte_carlo_se": 0.0
+    },
+    {
+      "assumed_effect": 0.1,
+      "between_scenario_sd": 0.1,
+      "normal_approx_80pct_detectable_abs_effect": 0.017103722209882728,
+      "scenario_clusters": 268,
+      "simulated_detection_fraction": 1.0,
+      "simulation_monte_carlo_se": 0.0
+    },
+    {
+      "assumed_effect": 0.02,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.042759305524706824,
+      "scenario_clusters": 268,
+      "simulated_detection_fraction": 0.2585,
+      "simulation_monte_carlo_se": 0.00978973314243039
+    },
+    {
+      "assumed_effect": 0.05,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.042759305524706824,
+      "scenario_clusters": 268,
+      "simulated_detection_fraction": 0.9155,
+      "simulation_monte_carlo_se": 0.006219314672855845
+    },
+    {
+      "assumed_effect": 0.1,
+      "between_scenario_sd": 0.25,
+      "normal_approx_80pct_detectable_abs_effect": 0.042759305524706824,
+      "scenario_clusters": 268,
+      "simulated_detection_fraction": 1.0,
+      "simulation_monte_carlo_se": 0.0
+    }
+  ],
+  "seed": 620003
+}

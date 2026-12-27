@@ -1,0 +1,47 @@
+{
+  "core_skips": 0,
+  "example_exit_code": 0,
+  "failures": 0,
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS"
+  },
+  "golden": [
+    {
+      "compliance": {
+        "denominator": 40,
+        "numerator": 39
+      },
+      "contract_id": "golden-0",
+      "input_fingerprint": "13b3fae16c399f685a5fe33764817ec53e7504c3fc3f252aff9ceef51145a020",
+      "k": 195,
+      "n": 200,
+      "status": "PASS",
+      "target": "0.95"
+    },
+    {
+      "compliance": {
+        "denominator": 40,
+        "numerator": 39
+      },
+      "contract_id": "golden-1",
+      "input_fingerprint": "240498bba2d9cf9bd090bc0034a348dfb8d93e49d242a042e81bcfb10e32157f",
+      "k": 195,
+      "n": 200,
+      "status": "BREACH",
+      "target": "0.99"
+    }
+  ],
+  "optional_exploratory_parity": "SKIPPED",
+  "random_seed": 4042026,
+  "randomized_cases": 1200,
+  "recommendation": "PASS",
+  "schema_version": "phase4a.v1",
+  "test_exit_code": 0,
+  "test_methods": 12
+}

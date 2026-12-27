@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": "tt:026:c07:t175ms_q0.95",
+    "file_id": "026",
+    "local_bound_decision": "INDETERMINATE",
+    "local_lower": {
+      "denominator": 100,
+      "numerator": 91
+    },
+    "local_point": 0.95,
+    "local_upper": {
+      "denominator": 200,
+      "numerator": 199
+    },
+    "merge_bound_decision": "INDETERMINATE",
+    "merge_lower": {
+      "denominator": 100,
+      "numerator": 91
+    },
+    "merge_point": 0.925,
+    "merge_upper": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "oracle_k": 186,
+    "oracle_n": 200,
+    "target": "0.95",
+    "truth": 0.93
+  },
+  {
+    "case_id": "tt:033:c00:t175ms_q0.95",
+    "file_id": "033",
+    "local_bound_decision": "INDETERMINATE",
+    "local_lower": {
+      "denominator": 100,
+      "numerator": 91
+    },
+    "local_point": 0.95125,
+    "local_upper": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "merge_bound_decision": "INDETERMINATE",
+    "merge_lower": {
+      "denominator": 100,
+      "numerator": 91
+    },
+    "merge_point": 0.925,
+    "merge_upper": {
+      "denominator": 1,
+      "numerator": 1
+    },
+    "oracle_k": 188,
+    "oracle_n": 200,
+    "target": "0.95",
+    "truth": 0.94
+  }
+]

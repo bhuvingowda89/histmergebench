@@ -1,0 +1,17 @@
+# Phase 4F–4H data eligibility decision
+
+## Primary Train-Ticket
+
+Source metadata is copied byte-for-byte from the Phase 3E `SOURCE_MANIFEST.json`: `redhat-performance/data-dynamo` commit `f6fdc3a685da8a757d7c555b91ecddee3d18d931`, 280 named CSV blobs with Git SHA-1 and byte lengths. IDs 000–011 are exploratory; 012–279 are 268 reserved file-scenarios. This phase did not open, hash, preview, download, or compute statistics from reserved content. The source README identifies `Latency` as root end-to-end request duration in milliseconds. See the [source README](https://github.com/redhat-performance/data-dynamo) and the original DeLag paper DOI [10.1109/TSE.2023.3266041](https://doi.org/10.1109/TSE.2023.3266041). The Phase 3E source manifest also records replication DOI [10.5281/zenodo.7785784](https://doi.org/10.5281/zenodo.7785784).
+
+The hosting repository displays an MIT license for its repository. This is not treated as proof that every underlying trace has separately granted broad redistribution rights. The campaign will cite the creators and source commit, fetch only explicitly approved pinned blobs after freeze approval, and distribute only code, metadata, hashes and aggregate/method outputs. Raw CSVs and row-level traces stay local. Metadata does not provide a verified anomaly-family map for all 268 files, so the primary cluster is the file-scenario; no family label will be inferred from latency values.
+
+## External secondary candidate
+
+The [Illinois Data Bank record](https://databank.illinois.edu/datasets/IDB-6738796) for Qiu et al., *Pre-processed Tracing Data for Popular Microservice Benchmarks*, DOI [10.13012/B2IDB-6738796_V1](https://doi.org/10.13012/B2IDB-6738796_V1), lists CC0 and a 2.98 GB archive spanning four applications, including hotel reservation. Its public description says each CSV row has tracing ID and component durations in 10^-3 ms. It does not establish which exact field is a hotel root/end-to-end request latency, nor a bounded file/checksum/transfer route for the Mac. Summing component spans would be invalid. Under the predeclared metadata-only rule this candidate is **ineligible for the confirmatory second workload** in this freeze. No archive or raw trace was downloaded.
+
+GenTD26 is excluded: previously accessed anonymized content, unresolved earlier selection reproduction, duration scaling and data-specific rights make it an unsuitable clean holdout. No raw GenTD26 data was accessed here.
+
+## Frozen fallback
+
+The second workload is a study-owned controlled Mac service using CPU-bound PBKDF2 plus SQLite reads/transactions over localhost. Client monotonic `perf_counter_ns` records real end-to-end request latency, including loopback. The deterministic mix is three reads to one transaction, serial concurrency, 400 requests per final seed, three final seeds and one disjoint DEV seed. Synthetic source groups A/B use every fifth request for B. Failures fail the scenario with no replacement. The 12-request DEV core calibration measured CPU/SQLite execution only and did not create a final loopback trace; its actual summary is in `SECONDARY_CALIBRATION_DEV.json`. The fixed grid is 10/20/40/80/160 ms at q=.95/.99, chosen before final collection and not adjusted to produce a desired decision. This is controlled local workload evidence, not a second external production dataset. External generalization remains limited to Train-Ticket.

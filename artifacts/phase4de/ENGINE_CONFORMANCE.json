@@ -1,0 +1,20 @@
+{
+  "differential_cohorts_executed": 0,
+  "fixed_matrix_method_cases_executed": 0,
+  "fixed_matrix_method_cases_planned": 180,
+  "infos": null,
+  "inputs": "artifacts/phase4de/SYNTHETIC_INPUTS.json",
+  "live_golden_cases_executed": 0,
+  "live_golden_cases_planned": 2,
+  "live_migration_cases_executed": 0,
+  "max_abs_discrepancy": null,
+  "mismatch_ledger": [],
+  "numeric_pairs_tested": 0,
+  "promtool_fixture_tests_executed": 0,
+  "promtool_fixture_tests_planned": 12,
+  "queries": "artifacts/phase4de/QUERY_PLAN.json",
+  "raw_api_responses": [],
+  "reason": "Official archive absent; DNS and localhost bind blocked",
+  "status": "BLOCKED_NOT_EXECUTED",
+  "warnings": null
+}

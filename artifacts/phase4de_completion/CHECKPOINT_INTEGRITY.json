@@ -1,0 +1,27 @@
+{
+  "HistMergeBench_Phase3E_Validation.zip": {
+    "actual_sha256": "b387d2b876c2a144b24a93388d8c5c5d3161f7d56cedcb25c079902f1daa770f",
+    "expected_sha256": "b387d2b876c2a144b24a93388d8c5c5d3161f7d56cedcb25c079902f1daa770f",
+    "preserved": true
+  },
+  "HistMergeBench_Phase4A_R1_Review.zip": {
+    "actual_sha256": "932f10647bd780583997cfe118b6413457e71379577856369d8417bd4779aaa8",
+    "expected_sha256": "932f10647bd780583997cfe118b6413457e71379577856369d8417bd4779aaa8",
+    "preserved": true
+  },
+  "HistMergeBench_Phase4A_Review.zip": {
+    "actual_sha256": "3302de2998eb51450291bbf749ffd14b7c8e152bf08a1206595a1beee173604e",
+    "expected_sha256": "3302de2998eb51450291bbf749ffd14b7c8e152bf08a1206595a1beee173604e",
+    "preserved": true
+  },
+  "HistMergeBench_Phase4BC_Review.zip": {
+    "actual_sha256": "108e96d8508462e3547617d0227f667a43bb80a69110d7f25b247f00f5544bf8",
+    "expected_sha256": "108e96d8508462e3547617d0227f667a43bb80a69110d7f25b247f00f5544bf8",
+    "preserved": true
+  },
+  "HistMergeBench_Phase4DE_Review.zip": {
+    "actual_sha256": "9823c0510f32e59fe7d92220adb17b542f5c54b5c633d716094e229e79230c2c",
+    "expected_sha256": "9823c0510f32e59fe7d92220adb17b542f5c54b5c633d716094e229e79230c2c",
+    "preserved": true
+  }
+}

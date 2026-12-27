@@ -1,0 +1,395 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="710" viewBox="0 0 1420 710">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#17253b} .title{font-size:22px;font-weight:700}.label{font-size:13px}.small{font-size:11px}.axis{stroke:#43536b;stroke-width:1}.grid{stroke:#dce4ed;stroke-width:1}</style>
+<text x="42" y="38" class="title">Primary method error and coverage by cutoff / target</text>
+<text x="392.0" y="85" class="small" text-anchor="middle" >100 / 0.95</text>
+<text x="496.0" y="85" class="small" text-anchor="middle" >100 / 0.99</text>
+<text x="600.0" y="85" class="small" text-anchor="middle" >150 / 0.95</text>
+<text x="704.0" y="85" class="small" text-anchor="middle" >150 / 0.99</text>
+<text x="808.0" y="85" class="small" text-anchor="middle" >175 / 0.95</text>
+<text x="912.0" y="85" class="small" text-anchor="middle" >175 / 0.99</text>
+<text x="1016.0" y="85" class="small" text-anchor="middle" >200 / 0.95</text>
+<text x="1120.0" y="85" class="small" text-anchor="middle" >200 / 0.99</text>
+<text x="1224.0" y="85" class="small" text-anchor="middle" >300 / 0.95</text>
+<text x="1328.0" y="85" class="small" text-anchor="middle" >300 / 0.99</text>
+<text x="331" y="127" class="small" text-anchor="end" >aligned_classic_cumulative</text>
+<rect x="340" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="600.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="652" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="808.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="860" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="912.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="964" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1016.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1068" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1120.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1172" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="108" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="126" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="156" class="small" text-anchor="end" >counter_200ms</text>
+<rect x="340" y="137" width="102" height="27" fill="#d4dae2" />
+<text x="392.0" y="155" class="small" text-anchor="middle" >NA</text>
+<rect x="444" y="137" width="102" height="27" fill="#d4dae2" />
+<text x="496.0" y="155" class="small" text-anchor="middle" >NA</text>
+<rect x="548" y="137" width="102" height="27" fill="#d4dae2" />
+<text x="600.0" y="155" class="small" text-anchor="middle" >NA</text>
+<rect x="652" y="137" width="102" height="27" fill="#d4dae2" />
+<text x="704.0" y="155" class="small" text-anchor="middle" >NA</text>
+<rect x="756" y="137" width="102" height="27" fill="#d4dae2" />
+<text x="808.0" y="155" class="small" text-anchor="middle" >NA</text>
+<rect x="860" y="137" width="102" height="27" fill="#d4dae2" />
+<text x="912.0" y="155" class="small" text-anchor="middle" >NA</text>
+<rect x="964" y="137" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1016.0" y="155" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1068" y="137" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1120.0" y="155" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1172" y="137" width="102" height="27" fill="#d4dae2" />
+<text x="1224.0" y="155" class="small" text-anchor="middle" >NA</text>
+<rect x="1276" y="137" width="102" height="27" fill="#d4dae2" />
+<text x="1328.0" y="155" class="small" text-anchor="middle" >NA</text>
+<text x="331" y="185" class="small" text-anchor="end" >hetero_custom_local</text>
+<rect x="340" y="166" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="184" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="166" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="184" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="166" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="600.0" y="184" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="652" y="166" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="184" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="166" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="808.0" y="184" class="small" text-anchor="middle" >69% / 100%</text>
+<rect x="860" y="166" width="102" height="27" fill="rgb(255,194,173)" />
+<text x="912.0" y="184" class="small" text-anchor="middle" >12% / 100%</text>
+<rect x="964" y="166" width="102" height="27" fill="rgb(255,241,233)" />
+<text x="1016.0" y="184" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="1068" y="166" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="1120.0" y="184" class="small" text-anchor="middle" >55% / 100%</text>
+<rect x="1172" y="166" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="184" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="166" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="184" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="214" class="small" text-anchor="end" >hetero_custom_merge</text>
+<rect x="340" y="195" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="213" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="195" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="213" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="195" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="600.0" y="213" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="652" y="195" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="213" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="195" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="808.0" y="213" class="small" text-anchor="middle" >73% / 100%</text>
+<rect x="860" y="195" width="102" height="27" fill="rgb(255,192,170)" />
+<text x="912.0" y="213" class="small" text-anchor="middle" >12% / 100%</text>
+<rect x="964" y="195" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="1016.0" y="213" class="small" text-anchor="middle" >92% / 100%</text>
+<rect x="1068" y="195" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="1120.0" y="213" class="small" text-anchor="middle" >70% / 100%</text>
+<rect x="1172" y="195" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="213" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="195" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="213" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="243" class="small" text-anchor="end" >mixed_custom_exp_local</text>
+<rect x="340" y="224" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="242" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="224" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="242" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="224" width="102" height="27" fill="rgb(255,235,226)" />
+<text x="600.0" y="242" class="small" text-anchor="middle" >2% / 100%</text>
+<rect x="652" y="224" width="102" height="27" fill="rgb(255,245,238)" />
+<text x="704.0" y="242" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="224" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="808.0" y="242" class="small" text-anchor="middle" >63% / 100%</text>
+<rect x="860" y="224" width="102" height="27" fill="rgb(255,195,175)" />
+<text x="912.0" y="242" class="small" text-anchor="middle" >12% / 100%</text>
+<rect x="964" y="224" width="102" height="27" fill="rgb(255,243,235)" />
+<text x="1016.0" y="242" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="1068" y="224" width="102" height="27" fill="rgb(255,154,122)" />
+<text x="1120.0" y="242" class="small" text-anchor="middle" >21% / 100%</text>
+<rect x="1172" y="224" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="242" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="224" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="242" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="272" class="small" text-anchor="end" >mixed_custom_exp_merge</text>
+<rect x="340" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="392.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="444" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="496.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="548" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="600.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="652" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="704.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="756" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="808.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="860" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="912.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="964" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="1016.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="1068" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="1120.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="1172" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="1224.0" y="271" class="small" text-anchor="middle" >NA</text>
+<rect x="1276" y="253" width="102" height="27" fill="#d4dae2" />
+<text x="1328.0" y="271" class="small" text-anchor="middle" >NA</text>
+<text x="331" y="301" class="small" text-anchor="end" >mixed_exp_3_1_local</text>
+<rect x="340" y="282" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="300" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="282" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="300" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="282" width="102" height="27" fill="rgb(255,232,221)" />
+<text x="600.0" y="300" class="small" text-anchor="middle" >3% / 100%</text>
+<rect x="652" y="282" width="102" height="27" fill="rgb(255,245,238)" />
+<text x="704.0" y="300" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="282" width="102" height="27" fill="rgb(255,205,187)" />
+<text x="808.0" y="300" class="small" text-anchor="middle" >9% / 100%</text>
+<rect x="860" y="282" width="102" height="27" fill="rgb(255,223,210)" />
+<text x="912.0" y="300" class="small" text-anchor="middle" >5% / 100%</text>
+<rect x="964" y="282" width="102" height="27" fill="rgb(255,243,235)" />
+<text x="1016.0" y="300" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="1068" y="282" width="102" height="27" fill="rgb(255,123,84)" />
+<text x="1120.0" y="300" class="small" text-anchor="middle" >28% / 100%</text>
+<rect x="1172" y="282" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="300" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="282" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="300" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="330" class="small" text-anchor="end" >mixed_exp_3_1_merge</text>
+<rect x="340" y="311" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="329" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="311" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="329" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="311" width="102" height="27" fill="rgb(255,223,210)" />
+<text x="600.0" y="329" class="small" text-anchor="middle" >5% / 100%</text>
+<rect x="652" y="311" width="102" height="27" fill="rgb(255,245,238)" />
+<text x="704.0" y="329" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="311" width="102" height="27" fill="rgb(255,193,172)" />
+<text x="808.0" y="329" class="small" text-anchor="middle" >12% / 100%</text>
+<rect x="860" y="311" width="102" height="27" fill="rgb(255,204,186)" />
+<text x="912.0" y="329" class="small" text-anchor="middle" >9% / 100%</text>
+<rect x="964" y="311" width="102" height="27" fill="rgb(255,221,207)" />
+<text x="1016.0" y="329" class="small" text-anchor="middle" >6% / 100%</text>
+<rect x="1068" y="311" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="1120.0" y="329" class="small" text-anchor="middle" >51% / 100%</text>
+<rect x="1172" y="311" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="329" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="311" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="329" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="359" class="small" text-anchor="end" >uniform_custom_local</text>
+<rect x="340" y="340" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="358" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="340" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="358" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="340" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="600.0" y="358" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="652" y="340" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="358" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="340" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="808.0" y="358" class="small" text-anchor="middle" >67% / 100%</text>
+<rect x="860" y="340" width="102" height="27" fill="rgb(255,196,175)" />
+<text x="912.0" y="358" class="small" text-anchor="middle" >11% / 100%</text>
+<rect x="964" y="340" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1016.0" y="358" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1068" y="340" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1120.0" y="358" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1172" y="340" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="358" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="340" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="358" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="388" class="small" text-anchor="end" >uniform_custom_merge</text>
+<rect x="340" y="369" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="387" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="369" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="387" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="369" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="600.0" y="387" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="652" y="369" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="387" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="369" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="808.0" y="387" class="small" text-anchor="middle" >67% / 100%</text>
+<rect x="860" y="369" width="102" height="27" fill="rgb(255,196,175)" />
+<text x="912.0" y="387" class="small" text-anchor="middle" >11% / 100%</text>
+<rect x="964" y="369" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1016.0" y="387" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1068" y="369" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1120.0" y="387" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1172" y="369" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="387" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="369" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="387" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="417" class="small" text-anchor="end" >uniform_exp_s1_local</text>
+<rect x="340" y="398" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="416" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="398" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="416" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="398" width="102" height="27" fill="rgb(255,223,210)" />
+<text x="600.0" y="416" class="small" text-anchor="middle" >5% / 100%</text>
+<rect x="652" y="398" width="102" height="27" fill="rgb(255,245,238)" />
+<text x="704.0" y="416" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="398" width="102" height="27" fill="rgb(255,193,172)" />
+<text x="808.0" y="416" class="small" text-anchor="middle" >12% / 100%</text>
+<rect x="860" y="398" width="102" height="27" fill="rgb(255,204,186)" />
+<text x="912.0" y="416" class="small" text-anchor="middle" >9% / 100%</text>
+<rect x="964" y="398" width="102" height="27" fill="rgb(255,221,207)" />
+<text x="1016.0" y="416" class="small" text-anchor="middle" >6% / 100%</text>
+<rect x="1068" y="398" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="1120.0" y="416" class="small" text-anchor="middle" >51% / 100%</text>
+<rect x="1172" y="398" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="416" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="398" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="416" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="446" class="small" text-anchor="end" >uniform_exp_s1_merge</text>
+<rect x="340" y="427" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="445" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="427" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="445" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="427" width="102" height="27" fill="rgb(255,223,210)" />
+<text x="600.0" y="445" class="small" text-anchor="middle" >5% / 100%</text>
+<rect x="652" y="427" width="102" height="27" fill="rgb(255,245,238)" />
+<text x="704.0" y="445" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="427" width="102" height="27" fill="rgb(255,193,172)" />
+<text x="808.0" y="445" class="small" text-anchor="middle" >12% / 100%</text>
+<rect x="860" y="427" width="102" height="27" fill="rgb(255,204,186)" />
+<text x="912.0" y="445" class="small" text-anchor="middle" >9% / 100%</text>
+<rect x="964" y="427" width="102" height="27" fill="rgb(255,221,207)" />
+<text x="1016.0" y="445" class="small" text-anchor="middle" >6% / 100%</text>
+<rect x="1068" y="427" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="1120.0" y="445" class="small" text-anchor="middle" >51% / 100%</text>
+<rect x="1172" y="427" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="445" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="427" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="445" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="475" class="small" text-anchor="end" >uniform_exp_s2_local</text>
+<rect x="340" y="456" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="474" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="456" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="474" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="456" width="102" height="27" fill="rgb(255,240,232)" />
+<text x="600.0" y="474" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="652" y="456" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="474" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="456" width="102" height="27" fill="rgb(255,194,173)" />
+<text x="808.0" y="474" class="small" text-anchor="middle" >12% / 100%</text>
+<rect x="860" y="456" width="102" height="27" fill="rgb(255,216,201)" />
+<text x="912.0" y="474" class="small" text-anchor="middle" >7% / 100%</text>
+<rect x="964" y="456" width="102" height="27" fill="rgb(255,243,235)" />
+<text x="1016.0" y="474" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="1068" y="456" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="1120.0" y="474" class="small" text-anchor="middle" >36% / 100%</text>
+<rect x="1172" y="456" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="474" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="456" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="474" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="504" class="small" text-anchor="end" >uniform_exp_s2_merge</text>
+<rect x="340" y="485" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="503" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="485" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="503" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="485" width="102" height="27" fill="rgb(255,240,232)" />
+<text x="600.0" y="503" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="652" y="485" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="503" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="485" width="102" height="27" fill="rgb(255,194,173)" />
+<text x="808.0" y="503" class="small" text-anchor="middle" >12% / 100%</text>
+<rect x="860" y="485" width="102" height="27" fill="rgb(255,216,201)" />
+<text x="912.0" y="503" class="small" text-anchor="middle" >7% / 100%</text>
+<rect x="964" y="485" width="102" height="27" fill="rgb(255,243,235)" />
+<text x="1016.0" y="503" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="1068" y="485" width="102" height="27" fill="rgb(255,116,74)" />
+<text x="1120.0" y="503" class="small" text-anchor="middle" >36% / 100%</text>
+<rect x="1172" y="485" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="503" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="485" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="503" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="533" class="small" text-anchor="end" >uniform_exp_s3_local</text>
+<rect x="340" y="514" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="532" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="514" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="532" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="514" width="102" height="27" fill="rgb(255,240,232)" />
+<text x="600.0" y="532" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="652" y="514" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="532" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="514" width="102" height="27" fill="rgb(255,210,194)" />
+<text x="808.0" y="532" class="small" text-anchor="middle" >8% / 100%</text>
+<rect x="860" y="514" width="102" height="27" fill="rgb(255,226,214)" />
+<text x="912.0" y="532" class="small" text-anchor="middle" >4% / 100%</text>
+<rect x="964" y="514" width="102" height="27" fill="rgb(255,244,236)" />
+<text x="1016.0" y="532" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1068" y="514" width="102" height="27" fill="rgb(255,165,137)" />
+<text x="1120.0" y="532" class="small" text-anchor="middle" >19% / 100%</text>
+<rect x="1172" y="514" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="532" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="514" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="532" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="562" class="small" text-anchor="end" >uniform_exp_s3_merge</text>
+<rect x="340" y="543" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="561" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="543" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="561" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="543" width="102" height="27" fill="rgb(255,240,232)" />
+<text x="600.0" y="561" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="652" y="543" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="561" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="543" width="102" height="27" fill="rgb(255,210,194)" />
+<text x="808.0" y="561" class="small" text-anchor="middle" >8% / 100%</text>
+<rect x="860" y="543" width="102" height="27" fill="rgb(255,226,214)" />
+<text x="912.0" y="561" class="small" text-anchor="middle" >4% / 100%</text>
+<rect x="964" y="543" width="102" height="27" fill="rgb(255,244,236)" />
+<text x="1016.0" y="561" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1068" y="543" width="102" height="27" fill="rgb(255,165,137)" />
+<text x="1120.0" y="561" class="small" text-anchor="middle" >19% / 100%</text>
+<rect x="1172" y="543" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="561" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="543" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="561" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="591" class="small" text-anchor="end" >uniform_exp_s4_local</text>
+<rect x="340" y="572" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="590" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="572" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="590" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="572" width="102" height="27" fill="rgb(255,241,233)" />
+<text x="600.0" y="590" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="652" y="572" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="590" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="572" width="102" height="27" fill="rgb(255,219,205)" />
+<text x="808.0" y="590" class="small" text-anchor="middle" >6% / 100%</text>
+<rect x="860" y="572" width="102" height="27" fill="rgb(255,232,222)" />
+<text x="912.0" y="590" class="small" text-anchor="middle" >3% / 100%</text>
+<rect x="964" y="572" width="102" height="27" fill="rgb(255,245,238)" />
+<text x="1016.0" y="590" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1068" y="572" width="102" height="27" fill="rgb(255,181,156)" />
+<text x="1120.0" y="590" class="small" text-anchor="middle" >15% / 100%</text>
+<rect x="1172" y="572" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="590" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="572" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="590" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="331" y="620" class="small" text-anchor="end" >uniform_exp_s4_merge</text>
+<rect x="340" y="601" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="392.0" y="619" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="444" y="601" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="496.0" y="619" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="548" y="601" width="102" height="27" fill="rgb(255,241,233)" />
+<text x="600.0" y="619" class="small" text-anchor="middle" >1% / 100%</text>
+<rect x="652" y="601" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="704.0" y="619" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="756" y="601" width="102" height="27" fill="rgb(255,219,205)" />
+<text x="808.0" y="619" class="small" text-anchor="middle" >6% / 100%</text>
+<rect x="860" y="601" width="102" height="27" fill="rgb(255,232,222)" />
+<text x="912.0" y="619" class="small" text-anchor="middle" >3% / 100%</text>
+<rect x="964" y="601" width="102" height="27" fill="rgb(255,245,238)" />
+<text x="1016.0" y="619" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1068" y="601" width="102" height="27" fill="rgb(255,181,156)" />
+<text x="1120.0" y="619" class="small" text-anchor="middle" >15% / 100%</text>
+<rect x="1172" y="601" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1224.0" y="619" class="small" text-anchor="middle" >0% / 100%</text>
+<rect x="1276" y="601" width="102" height="27" fill="rgb(255,246,239)" />
+<text x="1328.0" y="619" class="small" text-anchor="middle" >0% / 100%</text>
+<text x="340" y="652" class="small" text-anchor="start" >Cell: incorrect / oracle-defined %, then point coverage %. Grey = unsupported.</text>
+<text x="42" y="688" class="small">All 18 frozen methods; 5 thresholds x 2 targets. Empty or unsupported cells are not scored as correct.</text>
+</svg>

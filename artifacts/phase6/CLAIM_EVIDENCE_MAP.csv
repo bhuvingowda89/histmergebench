@@ -1,0 +1,8 @@
+claim,denominator_and_unit,data_reference,contrast_polarity,effect,uncertainty,scope_limitation
+primary paired RD,268 Train-Ticket files; 100 paired cells/file,PRIMARY_REANALYSIS.json; PRIMARY_FILE_EFFECTS.csv,local minus merge,-0.11029850746268657,"[-0.11294776119403, -0.10783582089552259]",file dependence; sign-flip assumption
+primary false breaches,12516 true-PASS paired cases,PRIMARY_JOINT.csv; PRIMARY_METHOD_MATRIX.csv,local minus merge,-2958,descriptive counts,not independent contract cells
+primary missed breaches,14284 true-BREACH paired cases,PRIMARY_MISSED_BREACH_CASES.json,local minus merge,2,descriptive counts,two local misses retained
+synthetic mechanism,"360 realizations, 36 cells, 10 reused seeds/cell",SYNTHETIC_FACTOR_CONTRASTS.csv,local minus merge,cell and factor distributions,descriptive seed IQR,shared seeds and fixed regimes
+temporal available rate,756 realization/phase/lookback windows,TEMPORAL_SUMMARY.json; TEMPORAL_STRATA.csv,local rate vs exact W truth,606,descriptive count,overlapping lookbacks; guards are abstentions
+resource matched storage,80 eligible arm-vs-classic seed/workload pairs,RESOURCE_PAIR_TRADEOFFS.csv,arm minus classic,per-pair byte differences,median/IQR over five seeds/workload,live block criterion; no population ranking
+controlled local custom,30 contracts in 3 measured-local realizations,LOCAL_METHOD_MATRIX.csv,local minus merge,0,descriptive count,not an external production trace

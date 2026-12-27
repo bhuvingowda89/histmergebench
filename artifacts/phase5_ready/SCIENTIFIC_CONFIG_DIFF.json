@@ -1,0 +1,7 @@
+{
+  "config_sha256_new": "e6b424de289303c5744ceb09ac863ff5e9c5986ab26e366d868cdad2df510dfb",
+  "config_sha256_old": "e6b424de289303c5744ceb09ac863ff5e9c5986ab26e366d868cdad2df510dfb",
+  "factor_threshold_target_seed_changes": [],
+  "schema": "phase5.scientific-diff.v1",
+  "scientific_config_byte_identical": true
+}

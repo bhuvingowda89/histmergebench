@@ -1,0 +1,34 @@
+{
+  "blocking_evidence": "artifacts/phase4de/BLOCKER_PROBES.json",
+  "decision": "BLOCKED",
+  "gates": {
+    "G1": "BLOCKED",
+    "G2": "BLOCKED",
+    "G3": "BLOCKED",
+    "G4": "PASS_OFFLINE"
+  },
+  "migration_oracle_counts": {
+    "coverage_duplicate": 1,
+    "coverage_missing": 2,
+    "oracle_breach": 14,
+    "oracle_pass": 27,
+    "oracle_undefined_empty": 1
+  },
+  "numeric_maxima": {
+    "model_engine_abs_difference": null,
+    "resource_measured_maximum": null
+  },
+  "synthetic": {
+    "method_cases_executed_live": 0,
+    "method_cases_planned": 180,
+    "migration_windows_executed_live": 0,
+    "migration_windows_planned": 42,
+    "resource_runs_executed": 0,
+    "resource_runs_planned": 27
+  },
+  "tests": {
+    "failed": 0,
+    "passed": 38,
+    "seeded_cases": 1700
+  }
+}

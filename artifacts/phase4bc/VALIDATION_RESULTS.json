@@ -1,0 +1,66 @@
+{
+  "core_skips": 0,
+  "example_exit_code": 0,
+  "failures": 0,
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS"
+  },
+  "golden_a": [
+    {
+      "local_bound_decision": "PASS",
+      "local_lower": "39/40",
+      "local_point": 0.975,
+      "local_point_decision": "PASS",
+      "local_upper": "39/40",
+      "merge_bound_decision": "INDETERMINATE",
+      "merge_lower": "4/5",
+      "merge_point": 0.8875,
+      "merge_point_decision": "BREACH",
+      "merge_upper": "39/40",
+      "oracle_k": 195,
+      "oracle_n": 200,
+      "oracle_status": "PASS",
+      "target": "0.95"
+    },
+    {
+      "local_bound_decision": "BREACH",
+      "local_lower": "39/40",
+      "local_point": 0.975,
+      "local_point_decision": "BREACH",
+      "local_upper": "39/40",
+      "merge_bound_decision": "BREACH",
+      "merge_lower": "4/5",
+      "merge_point": 0.8875,
+      "merge_point_decision": "BREACH",
+      "merge_upper": "39/40",
+      "oracle_k": 195,
+      "oracle_n": 200,
+      "oracle_status": "BREACH",
+      "target": "0.99"
+    }
+  ],
+  "golden_b": {
+    "bound_decision": "INDETERMINATE",
+    "lower": "47/50",
+    "oracle_k": 94,
+    "oracle_n": 100,
+    "oracle_status": "BREACH",
+    "point": 0.97,
+    "point_decision": "PASS",
+    "upper": "1/1"
+  },
+  "methods_per_case": 18,
+  "new_randomized_cases": 500,
+  "optional_exploratory_parity": "SKIPPED",
+  "optional_promtool": "SKIPPED",
+  "original_randomized_cases": 1200,
+  "recommendation": "PASS_COMBINED_4B_4C_ONLY",
+  "repeated_output_byte_identical": true,
+  "synthetic_cases": 10,
+  "test_exit_code": 0,
+  "test_methods": 32,
+  "version": "phase4bc.v1"
+}

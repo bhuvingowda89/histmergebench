@@ -1,0 +1,80 @@
+{
+  "defect_regressions": {
+    "1": "PASS",
+    "2": "PASS",
+    "3": "PASS",
+    "4": "PASS",
+    "5": "PASS",
+    "6": "PASS",
+    "7": "PASS"
+  },
+  "example_exit_code": 0,
+  "failures": 0,
+  "golden": [
+    {
+      "compliance": {
+        "denominator": 40,
+        "numerator": 39
+      },
+      "contract_id": "golden-0",
+      "input_fingerprint": "ead5dd00d5c35db6dc9dea22d32b09fe72c3bc2479cdcc5a3bf8a6389b923f87",
+      "k": 195,
+      "n": 200,
+      "status": "PASS",
+      "target": {
+        "denominator": 20,
+        "numerator": 19
+      },
+      "threshold_seconds": {
+        "denominator": 10,
+        "numerator": 3
+      }
+    },
+    {
+      "compliance": {
+        "denominator": 40,
+        "numerator": 39
+      },
+      "contract_id": "golden-1",
+      "input_fingerprint": "63b4408c5f81e0037d9e211e250780dec79e8cfda126299dd5509772d71336db",
+      "k": 195,
+      "n": 200,
+      "status": "BREACH",
+      "target": {
+        "denominator": 100,
+        "numerator": 99
+      },
+      "threshold_seconds": {
+        "denominator": 10,
+        "numerator": 3
+      }
+    }
+  ],
+  "optional_exploratory_parity": "SKIPPED",
+  "original_archive_entries_verified": 22,
+  "original_checkpoints_unchanged": true,
+  "original_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "PASS"
+  },
+  "random_seed": 4042026,
+  "randomized_cases": 1200,
+  "recommendation": "PASS_PHASE_4A_R1_ONLY",
+  "remediation_gates": {
+    "R1": "PASS",
+    "R2": "PASS",
+    "R3": "PASS",
+    "R4": "PASS",
+    "R5": "PASS",
+    "R6": "PASS"
+  },
+  "schema_version": "phase4ar1.v2",
+  "skips": 0,
+  "test_exit_code": 0,
+  "test_methods": 21
+}

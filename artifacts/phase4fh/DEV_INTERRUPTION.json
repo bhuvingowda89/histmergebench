@@ -1,0 +1,15 @@
+{
+  "cases_complete": 10,
+  "method_rows": 180,
+  "new_units": 1,
+  "rss_baseline_bytes_this_invocation": 28311552,
+  "rss_post_bytes_this_invocation": 35536896,
+  "rss_sampled_peak_bytes_this_invocation": 33669120,
+  "tracemalloc_peak_bytes_this_invocation": 3020751,
+  "unit_files": [
+    "syn__2__balanced__near_threshold_bimodal__900001.json"
+  ],
+  "units_complete": 1,
+  "units_planned": 2,
+  "wall_seconds_this_invocation": 0.6305311669857474
+}

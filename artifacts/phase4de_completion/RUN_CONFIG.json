@@ -1,0 +1,6 @@
+{
+  "resource_arms": 9,
+  "resource_repetitions": 3,
+  "run_scope": "bounded synthetic Mac smoke; no reserved raw data",
+  "stores": "/private/tmp/hmb-phase4de-completion.ykgyMS"
+}

@@ -1,0 +1,9 @@
+oracle_class,joint_outcome,count
+PASS,both_correct,5895
+PASS,local_only_correct,2958
+PASS,merge_only_correct,0
+PASS,both_wrong,3663
+BREACH,both_correct,14282
+BREACH,local_only_correct,0
+BREACH,merge_only_correct,2
+BREACH,both_wrong,0

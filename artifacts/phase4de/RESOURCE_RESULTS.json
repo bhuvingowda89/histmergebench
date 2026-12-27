@@ -1,0 +1,49 @@
+{
+  "executed_runs": 0,
+  "failed_runs": 0,
+  "matched_workload": {
+    "frames": 24,
+    "input_sha256_by_seed": {
+      "42": "2b6623a0ed65ef82535f6ca18878336732d97364df6d90c86d1b12d6b315a6e7",
+      "43": "9d4b1b7a51467c546cc9c1e8d08d9c3b70a5a62d9861bbbb907991162e46e76a",
+      "44": "0e9c271e5871b2d0c807b06e09ab9b2d9104aae69d8ae24f541fe0aa20f23bb9"
+    },
+    "new_observations_per_source_frame": 64,
+    "replicate_seeds": [
+      42,
+      43,
+      44
+    ],
+    "sources": 16
+  },
+  "measurement_note": "Synthetic payload size is an offline fixture, not live arm-specific accepted wire usage.",
+  "measurements": {
+    "accepted_samples": null,
+    "compressed_wire_bytes": null,
+    "query_latency_ms": null,
+    "rss_bytes": null,
+    "server_cpu_seconds": null,
+    "tsdb_block_bytes": null,
+    "tsdb_head_bytes": null,
+    "tsdb_wal_bytes": null,
+    "uncompressed_wire_bytes": null
+  },
+  "planned_arm_count": 9,
+  "planned_arms": [
+    "classic_aligned",
+    "custom_hetero",
+    "custom_uniform",
+    "exp1",
+    "exp2",
+    "exp3",
+    "exp4",
+    "exp_mixed_3_1",
+    "counter_200ms"
+  ],
+  "planned_replicates_per_arm": 3,
+  "planned_runs": 27,
+  "reason": "Official archive absent; DNS and localhost bind blocked",
+  "runs": [],
+  "status": "BLOCKED_NOT_EXECUTED",
+  "successful_runs": 0
+}

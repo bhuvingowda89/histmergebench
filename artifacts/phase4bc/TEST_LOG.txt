@@ -1,0 +1,38 @@
+test_edges_and_uneven_sources (test_oracle.OracleGoldenTests.test_edges_and_uneven_sources) ... ok
+test_empty_missing_unknown_and_zero_source (test_oracle.OracleGoldenTests.test_empty_missing_unknown_and_zero_source) ... ok
+test_exact_threshold_neighbors (test_oracle.OracleGoldenTests.test_exact_threshold_neighbors) ... ok
+test_invalid_membership_and_identity (test_oracle.OracleGoldenTests.test_invalid_membership_and_identity) ... ok
+test_invalid_values (test_oracle.OracleGoldenTests.test_invalid_values) ... ok
+test_phase3e_195_of_200 (test_oracle.OracleGoldenTests.test_phase3e_195_of_200) ... ok
+test_serialization_and_grid (test_oracle.OracleGoldenTests.test_serialization_and_grid) ... ok
+test_target_equality_and_breach (test_oracle.OracleGoldenTests.test_target_equality_and_breach) ... ok
+test_temporal_boundaries (test_oracle.OracleGoldenTests.test_temporal_boundaries) ... ok
+test_custom_zero_edges_overflow_and_cumulative (test_phase4bc_golden.Phase4BCGoldenTests.test_custom_zero_edges_overflow_and_cumulative) ... ok
+test_exp_boundaries_and_downscale (test_phase4bc_golden.Phase4BCGoldenTests.test_exp_boundaries_and_downscale) ... ok
+test_fixed_matrix_and_aligned_grid (test_phase4bc_golden.Phase4BCGoldenTests.test_fixed_matrix_and_aligned_grid) ... ok
+test_golden_a_phase3e_conformance (test_phase4bc_golden.Phase4BCGoldenTests.test_golden_a_phase3e_conformance) ... ok
+test_golden_b_missed_breach_and_abstention (test_phase4bc_golden.Phase4BCGoldenTests.test_golden_b_missed_breach_and_abstention) ... ok
+test_invalid_snapshot_counts_and_layout (test_phase4bc_golden.Phase4BCGoldenTests.test_invalid_snapshot_counts_and_layout) ... ok
+test_missing_zero_weight_mixed_and_counter (test_phase4bc_golden.Phase4BCGoldenTests.test_missing_zero_weight_mixed_and_counter) ... ok
+test_only_zero_and_infinity_common (test_phase4bc_golden.Phase4BCGoldenTests.test_only_zero_and_infinity_common) ... ok
+test_batch_gate_and_deterministic_summary (test_phase4bc_metrics.Phase4BCMetricsTests.test_batch_gate_and_deterministic_summary) ... ok
+test_independent_denominators_and_null_rates (test_phase4bc_metrics.Phase4BCMetricsTests.test_independent_denominators_and_null_rates) ... ok
+test_500_seeded_count_bounds_and_coarsening (test_phase4bc_properties.Phase4BCProperties.test_500_seeded_count_bounds_and_coarsening) ... ok
+test_seeded_invariants_1200 (test_properties.PropertyTests.test_seeded_invariants_1200) ... ok
+test_explicit_allowlist_and_path_binding (test_provenance.ProvenanceTests.test_explicit_allowlist_and_path_binding) ... ok
+test_pinned_byte_size_and_hash (test_provenance.ProvenanceTests.test_pinned_byte_size_and_hash) ... ok
+test_pre_io_rejection (test_provenance.ProvenanceTests.test_pre_io_rejection) ... ok
+test_symlink_and_root_rejection_before_opener (test_provenance.ProvenanceTests.test_symlink_and_root_rejection_before_opener) ... ok
+test_defect1_strict_boolean_attestation_and_states (test_remediation.RemediationTests.test_defect1_strict_boolean_attestation_and_states) ... ok
+test_defect2_role_and_source_identity_are_independent (test_remediation.RemediationTests.test_defect2_role_and_source_identity_are_independent) ... ok
+test_defect3_source_order_canonical_fingerprint (test_remediation.RemediationTests.test_defect3_source_order_canonical_fingerprint) ... ok
+test_defect4_result_semantic_mutations (test_remediation.RemediationTests.test_defect4_result_semantic_mutations) ... ok
+test_defect5_mixed_roles_never_decide (test_remediation.RemediationTests.test_defect5_mixed_roles_never_decide) ... ok
+test_defect6_batch_identity_and_membership (test_remediation.RemediationTests.test_defect6_batch_identity_and_membership) ... ok
+test_invalid_json_models_and_types (test_remediation.RemediationTests.test_invalid_json_models_and_types) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 5.471s
+
+OK
+EXIT_CODE=0

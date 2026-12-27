@@ -1,0 +1,5 @@
+{
+  "previous_candidate_sha256": "014061be4592e661f0d70fed67f55062b630897e9a73c977b864800a4f6b5ffb",
+  "reason": "Pre-review seed isolation and regression hardening; no execution approval existed",
+  "replacement_candidate_sha256": "7d4d43fdd7786ce73d3b087e25fca51da3543d61eff71a47d7d820ed2c62c0ea"
+}

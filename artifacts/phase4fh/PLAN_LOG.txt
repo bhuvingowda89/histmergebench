@@ -1,0 +1,1 @@
+{"primary_contract_cases": 26800, "primary_method_rows_max": 482400, "resource_runs": 90, "secondary_contract_cases": 30, "secondary_method_rows_max": 540, "secondary_scenarios": 3, "synthetic_contract_cases": 3600, "synthetic_method_rows": 64800, "synthetic_scenarios": 360, "temporal_realizations": 84, "temporal_window_lookback_cases": 756}

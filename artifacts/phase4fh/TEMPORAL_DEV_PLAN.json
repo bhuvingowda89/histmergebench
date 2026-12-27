@@ -1,0 +1,730 @@
+{
+  "event_generation": {
+    "event_spacing": "3,7,11,15,19 seconds into each 30s frame",
+    "events": 120
+  },
+  "sample_schedule": [
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 0,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 0,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 30,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 30,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 60,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 60,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 90,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 90,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 120,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 120,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 150,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 150,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 180,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 180,
+      "source_id": "s01"
+    },
+    {
+      "family": "exp1",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 210,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 210,
+      "source_id": "s01"
+    },
+    {
+      "family": "exp1",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 240,
+      "source_id": "s00"
+    },
+    {
+      "family": "exp1",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 240,
+      "source_id": "s01"
+    },
+    {
+      "family": "exp1",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 270,
+      "source_id": "s00"
+    },
+    {
+      "family": "exp1",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 270,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 300,
+      "source_id": "s00"
+    },
+    {
+      "family": "exp1",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 300,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 330,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 330,
+      "source_id": "s01"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 360,
+      "source_id": "s00"
+    },
+    {
+      "family": "custom",
+      "intended_state": "normal",
+      "label_epoch": "old",
+      "sample_second": 360,
+      "source_id": "s01"
+    }
+  ],
+  "scenario_id": "same_label_switch",
+  "seed": 930001,
+  "source_count": 2,
+  "sources": [
+    "s00",
+    "s01"
+  ],
+  "windows": [
+    {
+      "case_id": "mig:same_label_switch:2:930001:pre:w60",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 20,
+      "event_window": {
+        "end_exclusive": 180,
+        "start_inclusive": 120
+      },
+      "expected_event_ids_sha256": "43c20b9b85700aa2ca1bd979b15cf79b647174b6d8c16451790d7689ba0b9bad",
+      "lookback_seconds": 60,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "0680a80f7a4126b11db6afd3f3d1255514a6f04b31e24c9671b82e42a56303d7",
+        "k": 16,
+        "n": 20,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:pre:w60",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "promql_range": {
+        "end_inclusive": 180,
+        "start_exclusive": 120
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 20,
+        "missing_count": 0,
+        "observed": 20,
+        "reason": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "mig:same_label_switch:2:930001:pre:w120",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 40,
+      "event_window": {
+        "end_exclusive": 180,
+        "start_inclusive": 60
+      },
+      "expected_event_ids_sha256": "4795f82b0183dba6638eb1babd65bdfd92e96bafe43937f6bad43cc1b662879f",
+      "lookback_seconds": 120,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "8718d8fb229eceae310b49bcd33c64b486c445b6f459c6f8af90ba1e4f503146",
+        "k": 32,
+        "n": 40,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:pre:w120",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "promql_range": {
+        "end_inclusive": 180,
+        "start_exclusive": 60
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 40,
+        "missing_count": 0,
+        "observed": 40,
+        "reason": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "mig:same_label_switch:2:930001:pre:w180",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 60,
+      "event_window": {
+        "end_exclusive": 180,
+        "start_inclusive": 0
+      },
+      "expected_event_ids_sha256": "f0a4535372d9c4259453ccc7b8ea27e1649d14405611952a0b28b04126d60043",
+      "lookback_seconds": 180,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "429c21a58102a3afaa77a10d8c929715b0153badf5f18f1823ff94843f038d0d",
+        "k": 48,
+        "n": 60,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:pre:w180",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "promql_range": {
+        "end_inclusive": 180,
+        "start_exclusive": 0
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 60,
+        "missing_count": 0,
+        "observed": 60,
+        "reason": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "mig:same_label_switch:2:930001:during:w60",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 20,
+      "event_window": {
+        "end_exclusive": 270,
+        "start_inclusive": 210
+      },
+      "expected_event_ids_sha256": "e36abb294ea645923c46dd1341befc86ccff7bc190b980af3381f40fe9f3da0b",
+      "lookback_seconds": 60,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "6a35b8947a026ca45cf34cf21563b6584c2a21ab9da2148a8af1dec8f7fae4b2",
+        "k": 16,
+        "n": 20,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:during:w60",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "promql_range": {
+        "end_inclusive": 270,
+        "start_exclusive": 210
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 20,
+        "missing_count": 0,
+        "observed": 20,
+        "reason": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "mig:same_label_switch:2:930001:during:w120",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 40,
+      "event_window": {
+        "end_exclusive": 270,
+        "start_inclusive": 150
+      },
+      "expected_event_ids_sha256": "75b8a21a813cf5b83b3e3a584b8d9cba01e3e34f64a52e44953c291f90c4bbdd",
+      "lookback_seconds": 120,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "2cfe182b192b066cf06ccaa77c5eb8946dc55ef60be08ea4b2c751dc56d09d00",
+        "k": 32,
+        "n": 40,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:during:w120",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "promql_range": {
+        "end_inclusive": 270,
+        "start_exclusive": 150
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 40,
+        "missing_count": 0,
+        "observed": 40,
+        "reason": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "mig:same_label_switch:2:930001:during:w180",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 60,
+      "event_window": {
+        "end_exclusive": 270,
+        "start_inclusive": 90
+      },
+      "expected_event_ids_sha256": "aae40058a6eb7d388467ffe1e0301d1589d3479f65da5333f4238dff57fe70cf",
+      "lookback_seconds": 180,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "e2e7bc2223027510f9b64856cb44a7d402ea6a7ae7529a6d6e55d799b19a155c",
+        "k": 48,
+        "n": 60,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:during:w180",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "promql_range": {
+        "end_inclusive": 270,
+        "start_exclusive": 90
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 60,
+        "missing_count": 0,
+        "observed": 60,
+        "reason": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "mig:same_label_switch:2:930001:post:w60",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 20,
+      "event_window": {
+        "end_exclusive": 360,
+        "start_inclusive": 300
+      },
+      "expected_event_ids_sha256": "174b19a64b16aa2809ecae1271ee5dc96943678534b1d47e9f93cf8da14c0e0d",
+      "lookback_seconds": 60,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "1bc289e4de8ceac99a9b5c05d408db02156ff4d63bd05fb893278f665f9c8167",
+        "k": 16,
+        "n": 20,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:post:w60",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "promql_range": {
+        "end_inclusive": 360,
+        "start_exclusive": 300
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 20,
+        "missing_count": 0,
+        "observed": 20,
+        "reason": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "mig:same_label_switch:2:930001:post:w120",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 40,
+      "event_window": {
+        "end_exclusive": 360,
+        "start_inclusive": 240
+      },
+      "expected_event_ids_sha256": "9152e714d900445fb4a91d26ef98038e445eded674a3f7f2798224f39900bc62",
+      "lookback_seconds": 120,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "7695f6ec02ef2d46db3134ffbc837382d0426da9d15185eb21ed92ec395eb126",
+        "k": 32,
+        "n": 40,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:post:w120",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "promql_range": {
+        "end_inclusive": 360,
+        "start_exclusive": 240
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 40,
+        "missing_count": 0,
+        "observed": 40,
+        "reason": "COMPLETE"
+      }
+    },
+    {
+      "case_id": "mig:same_label_switch:2:930001:post:w180",
+      "engine_status": "PLANNED_NOT_EXECUTED",
+      "event_count": 60,
+      "event_window": {
+        "end_exclusive": 360,
+        "start_inclusive": 180
+      },
+      "expected_event_ids_sha256": "64cd8c6fe429392c16cbb45a6fda0b3657c88ffcf16828fefa873be760a15635",
+      "lookback_seconds": 180,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "temporal_t200ms_q0.95",
+        "dataset_id": "synthetic-temporal",
+        "input_fingerprint": "e7d4bbfd04f3afbecef351e9f7e709be21e8b09e5c80bd9558817888c9ce34f3",
+        "k": 48,
+        "n": 60,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:930001:2:post:w180",
+        "source_status": [
+          {
+            "source_id": "s00",
+            "status": "complete"
+          },
+          {
+            "source_id": "s01",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "promql_range": {
+        "end_inclusive": 360,
+        "start_exclusive": 180
+      },
+      "telemetry_event_coverage": {
+        "duplicate_count": 0,
+        "expected": 60,
+        "missing_count": 0,
+        "observed": 60,
+        "reason": "COMPLETE"
+      }
+    }
+  ]
+}

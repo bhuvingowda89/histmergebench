@@ -1,0 +1,118 @@
+{
+  "bootstrap_dev_1000": {
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "cluster_count": 2,
+    "draws": 1000,
+    "mean": 0.0,
+    "seed": 620001
+  },
+  "paired": {
+    "both_decided_scenarios": 2,
+    "effect": 0.0,
+    "expected_scenarios": 2,
+    "polarity": "hetero_custom_local_minus_hetero_custom_merge",
+    "scenario_rows": [
+      {
+        "abstained": 0,
+        "both_decided": 10,
+        "effect": 0.0,
+        "expected": 10,
+        "left_wrong": 0,
+        "missing_sensitivity_lower": 0.0,
+        "missing_sensitivity_upper": 0.0,
+        "provided": 10,
+        "right_wrong": 0,
+        "scenario_id": "2",
+        "unavailable": 0,
+        "undefined": 0
+      },
+      {
+        "abstained": 0,
+        "both_decided": 10,
+        "effect": 0.0,
+        "expected": 10,
+        "left_wrong": 0,
+        "missing_sensitivity_lower": 0.0,
+        "missing_sensitivity_upper": 0.0,
+        "provided": 10,
+        "right_wrong": 0,
+        "scenario_id": "8",
+        "unavailable": 0,
+        "undefined": 0
+      }
+    ],
+    "sensitivity_lower": 0.0,
+    "sensitivity_upper": 0.0
+  },
+  "secondary": {
+    "formal_family": [
+      "false_breach_local_minus_merge",
+      "missed_breach_local_minus_merge",
+      "mae_local_minus_merge",
+      "mixed_exp_disagreement_local_minus_merge"
+    ],
+    "multiplicity": "Holm for formal secondary p values; zero class denominators are null",
+    "scenario_rows": [
+      {
+        "abstained": 0,
+        "false_breach_local": 0,
+        "false_breach_local_rate": 0.0,
+        "false_breach_merge": 0,
+        "false_breach_merge_rate": 0.0,
+        "mae_local": 0.029000000000000005,
+        "mae_local_sum": 0.29000000000000004,
+        "mae_merge": 0.045666666666666675,
+        "mae_merge_sum": 0.4566666666666668,
+        "mae_pairs": 10,
+        "missed_breach_local": 0,
+        "missed_breach_local_rate": 0.0,
+        "missed_breach_merge": 0,
+        "missed_breach_merge_rate": 0.0,
+        "mixed_exp_decided_pairs": 10,
+        "mixed_exp_local_wrong": 0,
+        "mixed_exp_merge_wrong": 0,
+        "paired_breach": 8,
+        "paired_pass": 2,
+        "scenario_id": "2",
+        "true_breach": 8,
+        "true_pass": 2,
+        "undefined": 0
+      },
+      {
+        "abstained": 0,
+        "false_breach_local": 0,
+        "false_breach_local_rate": 0.0,
+        "false_breach_merge": 0,
+        "false_breach_merge_rate": 0.0,
+        "mae_local": 0.00125,
+        "mae_local_sum": 0.0125,
+        "mae_merge": 0.09833333333333333,
+        "mae_merge_sum": 0.9833333333333333,
+        "mae_pairs": 10,
+        "missed_breach_local": 0,
+        "missed_breach_local_rate": 0.0,
+        "missed_breach_merge": 0,
+        "missed_breach_merge_rate": 0.0,
+        "mixed_exp_decided_pairs": 10,
+        "mixed_exp_local_wrong": 0,
+        "mixed_exp_merge_wrong": 2,
+        "paired_breach": 8,
+        "paired_pass": 2,
+        "scenario_id": "8",
+        "true_breach": 8,
+        "true_pass": 2,
+        "undefined": 0
+      }
+    ]
+  },
+  "sign_flip_dev_1000": {
+    "assumption": "scenario effect signs exchangeable under sharp symmetric null",
+    "draws": 1000,
+    "seed": 620002,
+    "two_sided_p": 1.0
+  },
+  "status": "ARTIFICIAL_DEV_ONLY_NO_FINAL_INFERENCE"
+}

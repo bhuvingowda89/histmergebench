@@ -1,0 +1,43 @@
+{
+  "engine_status_counts": {
+    "GUARD_COUNTER_RESET": 24,
+    "GUARD_DUPLICATE_EVENT_COVERAGE": 30,
+    "GUARD_INCOMPLETE_RATE_COVERAGE": 84,
+    "NAN": 6,
+    "ORACLE_UNDEFINED": 6,
+    "VALUE": 606
+  },
+  "guard_interpretation": "abstention/availability, not proof of prevented errors",
+  "local_value_confusion": {
+    "BREACH->BREACH": 84,
+    "BREACH->PASS": 0,
+    "PASS->BREACH": 75,
+    "PASS->PASS": 447
+  },
+  "pair_eligibility_counts": {
+    "ELIGIBLE": 498,
+    "INCOMPATIBLE_MIXED_CLASSIC_NATIVE": 54,
+    "LOCAL_GUARD_COUNTER_RESET": 24,
+    "LOCAL_GUARD_DUPLICATE_EVENT_COVERAGE": 30,
+    "LOCAL_GUARD_INCOMPLETE_RATE_COVERAGE": 84,
+    "LOCAL_NAN": 6,
+    "LOCAL_ORACLE_UNDEFINED": 6,
+    "MERGE_NO_SERIES": 54
+  },
+  "paired_rate_confusion": {
+    "BREACH:local_BREACH:merge_BREACH": 30,
+    "BREACH:local_BREACH:merge_PASS": 0,
+    "BREACH:local_PASS:merge_BREACH": 0,
+    "BREACH:local_PASS:merge_PASS": 0,
+    "PASS:local_BREACH:merge_BREACH": 75,
+    "PASS:local_BREACH:merge_PASS": 0,
+    "PASS:local_PASS:merge_BREACH": 5,
+    "PASS:local_PASS:merge_PASS": 388
+  },
+  "planned_windows": 756,
+  "promql_sample_interval": "(end-W,end]",
+  "rate_extrapolation": "PromQL rate extrapolation retained; windows overlap and are correlated",
+  "realizations": 84,
+  "schema": "phase6.temporal.v1",
+  "truth_interval": "[start,end)"
+}

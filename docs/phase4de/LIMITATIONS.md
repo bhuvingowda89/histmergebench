@@ -1,0 +1,7 @@
+# Phase 4D–4E validation limits and blockers
+
+The official Darwin arm64 archive was absent locally. A shell `curl` to the official GitHub release failed DNS resolution (exit 6). The sandbox rejected a `127.0.0.1` bind with `PermissionError: [Errno 1] Operation not permitted`. These are essential blockers: no pinned promtool fixture, live Prometheus API case, TSDB block, wire-ingestion response, process RSS/CPU or query timing has been measured in Phase 4D–4E. The prior Phase 3E Linux smoke is historical evidence and is **not** relabeled as a Mac result. The unit tests use only synthetic values and mocked API bodies for negative parser paths.
+
+The migration ledger is planned synthetic coverage plus independent oracle truth, with every engine field explicitly unavailable. It does not establish actual warning text, migration rate behavior, or no-series behavior. The engine and resource runners compile and generate deterministic inputs but require a normal Mac terminal and verified official binary before their outputs can be judged. RW2 custom-native acceptance and exact native span/delta behavior remain unverified against the pinned server; any future discrepancy must be repaired and retested, with the oracle left exact.
+
+No Train-Ticket 000–279 raw file or GenTD26 raw data was opened. No final campaign, manuscript analysis or Phase 4F–4H work was started. All prior review archives and frozen validation artifacts are preserved.

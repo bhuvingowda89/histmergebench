@@ -1,0 +1,12 @@
+{
+  "archives": {
+    "HistMergeBench_Phase3E_Validation.zip": "b387d2b876c2a144b24a93388d8c5c5d3161f7d56cedcb25c079902f1daa770f",
+    "HistMergeBench_Phase4A_R1_Review.zip": "932f10647bd780583997cfe118b6413457e71379577856369d8417bd4779aaa8",
+    "HistMergeBench_Phase4A_Review.zip": "3302de2998eb51450291bbf749ffd14b7c8e152bf08a1206595a1beee173604e",
+    "HistMergeBench_Phase4BC_Review.zip": "108e96d8508462e3547617d0227f667a43bb80a69110d7f25b247f00f5544bf8",
+    "HistMergeBench_Phase4DE_Completed_Review.zip": "c6bd3081019048f28014d2cefbabc6852150d0b30b01ef7079b15040c5b9f24c",
+    "HistMergeBench_Phase4DE_Review.zip": "9823c0510f32e59fe7d92220adb17b542f5c54b5c633d716094e229e79230c2c",
+    "HistMergeBench_Phase4FH_Review.zip": "fd8298ed8b4b26d79c78832254fd794c6248f72d84ebb0d2e543dbb8468fd39a"
+  },
+  "old_freeze_sha256": "7d4d43fdd7786ce73d3b087e25fca51da3543d61eff71a47d7d820ed2c62c0ea"
+}

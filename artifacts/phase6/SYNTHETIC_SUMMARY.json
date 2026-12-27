@@ -1,0 +1,35 @@
+{
+  "allocations": [
+    "balanced",
+    "80:20",
+    "95:5"
+  ],
+  "contracts": 3600,
+  "dependence": "the same declared seed IDs are reused across factor cells",
+  "factor_cells": 36,
+  "method_rows": 64800,
+  "pair_names": [
+    "hetero_custom",
+    "uniform_custom",
+    "uniform_exp_s1",
+    "uniform_exp_s2",
+    "uniform_exp_s3",
+    "uniform_exp_s4",
+    "mixed_exp_3_1",
+    "mixed_custom_exp"
+  ],
+  "realizations": 360,
+  "regimes": [
+    "smooth_positive",
+    "near_threshold_bimodal",
+    "heavy_tail",
+    "source_mixture_shift"
+  ],
+  "schema": "phase6.synthetic.v1",
+  "seeds_per_cell": 10,
+  "source_counts": [
+    2,
+    8,
+    32
+  ]
+}

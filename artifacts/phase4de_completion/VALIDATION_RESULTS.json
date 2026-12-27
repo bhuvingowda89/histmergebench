@@ -1,0 +1,43 @@
+{
+  "decision": "PASS",
+  "differential_cohorts": 30,
+  "differential_max_abs_difference": 1.7763568394002505e-15,
+  "differential_numeric_pairs": 486,
+  "fixed_engine_records": 195,
+  "fixed_max_abs_difference": 1.1102230246251565e-15,
+  "fixed_numeric_pairs": 162,
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS"
+  },
+  "migration_observed_statuses": {
+    "GUARD_WITHHELD_DUPLICATE_COVERAGE": 1,
+    "GUARD_WITHHELD_MISSING_COVERAGE": 2,
+    "GUARD_WITHHELD_RATE_SOURCE_DUPLICATE_SOURCE_LABEL": 1,
+    "GUARD_WITHHELD_RATE_SOURCE_MISSING_SOURCE_LABEL": 4,
+    "ORACLE_UNDEFINED_EMPTY": 1,
+    "VALUE": 33
+  },
+  "migration_rate_vs_raw_decided_windows": 30,
+  "migration_rate_vs_raw_false_breach": 2,
+  "migration_rate_vs_raw_missed_breach": 0,
+  "migration_windows_executed": 42,
+  "promtool_fixtures_passed": 2,
+  "resource_failed": 0,
+  "resource_measured_dimensions": [
+    "accepted samples",
+    "Snappy wire bytes",
+    "live TSDB blocks",
+    "WAL",
+    "head",
+    "snapshot",
+    "RSS",
+    "server CPU",
+    "query timing"
+  ],
+  "resource_passed": 27,
+  "resource_runs": 27,
+  "tests_passed": 43
+}

@@ -1,0 +1,43 @@
+rule_files: []
+evaluation_interval: 1m
+tests:
+- interval: 1m
+  input_series:
+  - series: mixed_latency{src="custom"}
+    values: '{{schema:-53 count:100 sum:48 custom_values:[0 0.5 1] buckets:[0 80 20
+      0]}}'
+  - series: mixed_latency{src="exp"}
+    values: '{{schema:0 count:100 sum:44 offset:-1 buckets:[90 10]}}'
+  - series: switch_latency
+    values: '{{schema:-53 count:100 sum:48 custom_values:[0 0.5 1] buckets:[0 80 20
+      0]}} {{schema:0 count:100 sum:44 offset:-1 buckets:[90 10]}} {{schema:-53 count:110
+      sum:52.8 custom_values:[0 0.5 1] buckets:[0 88 22 0]}}'
+  promql_expr_test:
+  - expr: histogram_fraction(-Inf, 0.5, sum(mixed_latency))
+    eval_time: 0m
+    exp_samples: []
+  - expr: sum(histogram_count(mixed_latency))
+    eval_time: 0m
+    exp_samples:
+    - labels: '{}'
+      value: 200
+  - expr: sum(histogram_fraction(-Inf, 0.5, mixed_latency) * histogram_count(mixed_latency))
+      / sum(histogram_count(mixed_latency))
+    eval_time: 0m
+    exp_samples:
+    - labels: '{}'
+      value: 0.85
+  - expr: histogram_count(rate(switch_latency[2m]))
+    eval_time: 1m
+    exp_samples:
+    - labels: '{}'
+      value: 1.6666666666666667
+  - expr: abs(histogram_fraction(-Inf, 0.5, rate(switch_latency[2m])) - 0.9) <= bool
+      1e-10
+    eval_time: 1m
+    exp_samples:
+    - labels: '{}'
+      value: 1
+  - expr: histogram_count(rate(switch_latency[3m]))
+    eval_time: 2m
+    exp_samples: []

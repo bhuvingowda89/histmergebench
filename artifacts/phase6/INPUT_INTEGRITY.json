@@ -1,0 +1,22 @@
+{
+  "config_sha256": "e6b424de289303c5744ceb09ac863ff5e9c5986ab26e366d868cdad2df510dfb",
+  "domain_ledger_sha256": {
+    "primary": "3b245492f68ce9c4d69f5b06ceba27aee9fcae4d9d294409a173902418e38f8a",
+    "resource": "e320c5979a4e5df6889c7af3a3de6a6321390fd46d5f0a5a2f109e49a1dcba90",
+    "secondary": "895404a7e9eda9c04d1f2fe85c16fe8b6cd24894ec445259e104b7a131f9c0b9",
+    "synthetic": "9f1481b53da2eff74bb2ec92b0b96d3a7c5233949677b02631bad7642f5ac01c",
+    "temporal": "5e146f6254eaff290562548b1dc9f533204f0eef2f2fb0d6ff3e1097d05ee28b"
+  },
+  "freeze_sha256": "8678ce75832efa46b4a8eb706b3bfa9499bf148c335ed1f57e681e34b614a134",
+  "indexed_bytes": 816103085,
+  "indexed_files_verified_after": 3343,
+  "indexed_files_verified_before": 3343,
+  "no_final_seed_or_engine_invocation": true,
+  "no_raw_input_access": true,
+  "phase5_file_index_sha256": "024151f38ff91af738613c524f5abedf77f05ffe537590c5ab48770f46c3ff65",
+  "phase5_review_zip_sha256": "6e9e0f8507d4ae3a2162ab18d89655bf94ac7dca8756f6bf56c2711bef9edd6b",
+  "primary_run_manifest_sha256": "b800d805013b0bba42b043b81f067d28c1a34bb89775251facfaae6dab04040c",
+  "run_id": "phase5-final-v1",
+  "schema": "phase6.input-integrity.v1",
+  "status": "VERIFIED_BEFORE_AND_AFTER"
+}

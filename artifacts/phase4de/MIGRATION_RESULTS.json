@@ -1,0 +1,4281 @@
+{
+  "plan": [
+    {
+      "long_range_seconds": 180,
+      "phase": "pre",
+      "representation": "custom_compatible",
+      "scenario_id": "stable_custom_before",
+      "short_range_seconds": 120,
+      "telemetry_state": "complete"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "custom_compatible",
+      "scenario_id": "custom_removed_boundary",
+      "short_range_seconds": 120,
+      "telemetry_state": "complete"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "exp_3_to_1",
+      "scenario_id": "exp_downscale_rollout",
+      "short_range_seconds": 120,
+      "telemetry_state": "complete"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "post",
+      "representation": "exp_1_to_3",
+      "scenario_id": "exp_upscale_after",
+      "short_range_seconds": 120,
+      "telemetry_state": "complete"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "custom_and_exp",
+      "scenario_id": "simultaneous_mixed",
+      "short_range_seconds": 120,
+      "telemetry_state": "complete"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "custom_exp_custom",
+      "scenario_id": "same_label_switch",
+      "short_range_seconds": 120,
+      "telemetry_state": "complete"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "new_label",
+      "scenario_id": "new_label_duplicate",
+      "short_range_seconds": 120,
+      "telemetry_state": "duplicate"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "new_label",
+      "scenario_id": "new_label_missing",
+      "short_range_seconds": 120,
+      "telemetry_state": "missing"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "classic_and_native",
+      "scenario_id": "classic_native_coexist",
+      "short_range_seconds": 120,
+      "telemetry_state": "complete"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "custom_compatible",
+      "scenario_id": "missing_source",
+      "short_range_seconds": 120,
+      "telemetry_state": "missing"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "custom_rate",
+      "scenario_id": "insufficient_samples",
+      "short_range_seconds": 120,
+      "telemetry_state": "insufficient"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "post",
+      "representation": "custom_compatible",
+      "scenario_id": "complete_empty",
+      "short_range_seconds": 120,
+      "telemetry_state": "empty"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "during",
+      "representation": "custom_rate",
+      "scenario_id": "ordinary_counter_reset",
+      "short_range_seconds": 120,
+      "telemetry_state": "reset"
+    },
+    {
+      "long_range_seconds": 180,
+      "phase": "post",
+      "representation": "exp_uniform",
+      "scenario_id": "stable_after",
+      "short_range_seconds": 120,
+      "telemetry_state": "complete"
+    }
+  ],
+  "summary": {
+    "coverage_duplicate": 1,
+    "coverage_missing": 2,
+    "engine_decided": 0,
+    "engine_unavailable": 42,
+    "false_breach": null,
+    "missed_breach": null,
+    "note": "Planned synthetic windows only; no live engine query was executed in this sandbox.",
+    "oracle_breach": 14,
+    "oracle_pass": 27,
+    "oracle_undefined_empty": 1,
+    "planned_phase_exposure_seconds": {
+      "during": 840,
+      "post": 840,
+      "pre": 840
+    },
+    "planned_phase_windows": {
+      "during": 14,
+      "post": 14,
+      "pre": 14
+    },
+    "planned_windows": 42,
+    "window_duration_seconds": 60
+  },
+  "version": "phase4de.v1",
+  "windows": [
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "stable_custom_before:pre:A:0",
+        "stable_custom_before:pre:A:1",
+        "stable_custom_before:pre:A:2",
+        "stable_custom_before:pre:A:3",
+        "stable_custom_before:pre:A:4",
+        "stable_custom_before:pre:B:0",
+        "stable_custom_before:pre:B:1",
+        "stable_custom_before:pre:B:2",
+        "stable_custom_before:pre:B:3",
+        "stable_custom_before:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "a800a0bbbb123ac2efe6242a6bbed3e4d7cc750a9e1899266b7fbc7b16e24e1c",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "stable_custom_before",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "stable_custom_before:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "stable_custom_before",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "stable_custom_before:pre:A:0",
+        "stable_custom_before:pre:A:1",
+        "stable_custom_before:pre:A:2",
+        "stable_custom_before:pre:A:3",
+        "stable_custom_before:pre:A:4",
+        "stable_custom_before:pre:B:0",
+        "stable_custom_before:pre:B:1",
+        "stable_custom_before:pre:B:2",
+        "stable_custom_before:pre:B:3",
+        "stable_custom_before:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "stable_custom_before:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "stable_custom_before:during:A:0",
+        "stable_custom_before:during:A:1",
+        "stable_custom_before:during:A:2",
+        "stable_custom_before:during:A:3",
+        "stable_custom_before:during:A:4",
+        "stable_custom_before:during:B:0",
+        "stable_custom_before:during:B:1",
+        "stable_custom_before:during:B:2",
+        "stable_custom_before:during:B:3",
+        "stable_custom_before:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "d66c413efa925166a516776d2a6fb61be9120bab8ccae9549f1b96abe7d0b5c1",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "stable_custom_before",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "stable_custom_before:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "stable_custom_before",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "stable_custom_before:during:A:0",
+        "stable_custom_before:during:A:1",
+        "stable_custom_before:during:A:2",
+        "stable_custom_before:during:A:3",
+        "stable_custom_before:during:A:4",
+        "stable_custom_before:during:B:0",
+        "stable_custom_before:during:B:1",
+        "stable_custom_before:during:B:2",
+        "stable_custom_before:during:B:3",
+        "stable_custom_before:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "stable_custom_before:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "stable_custom_before:post:A:0",
+        "stable_custom_before:post:A:1",
+        "stable_custom_before:post:A:2",
+        "stable_custom_before:post:A:3",
+        "stable_custom_before:post:A:4",
+        "stable_custom_before:post:B:0",
+        "stable_custom_before:post:B:1",
+        "stable_custom_before:post:B:2",
+        "stable_custom_before:post:B:3",
+        "stable_custom_before:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "13e8e55a047639c15a48aacf65a3c1888ac6b8f5705a3baab924ef3bf7971cd3",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "stable_custom_before",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "stable_custom_before:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "stable_custom_before",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "stable_custom_before:post:A:0",
+        "stable_custom_before:post:A:1",
+        "stable_custom_before:post:A:2",
+        "stable_custom_before:post:A:3",
+        "stable_custom_before:post:A:4",
+        "stable_custom_before:post:B:0",
+        "stable_custom_before:post:B:1",
+        "stable_custom_before:post:B:2",
+        "stable_custom_before:post:B:3",
+        "stable_custom_before:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "stable_custom_before:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "custom_removed_boundary:pre:A:0",
+        "custom_removed_boundary:pre:A:1",
+        "custom_removed_boundary:pre:A:2",
+        "custom_removed_boundary:pre:A:3",
+        "custom_removed_boundary:pre:A:4",
+        "custom_removed_boundary:pre:B:0",
+        "custom_removed_boundary:pre:B:1",
+        "custom_removed_boundary:pre:B:2",
+        "custom_removed_boundary:pre:B:3",
+        "custom_removed_boundary:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "2170391c5871724601f460276f35d809bdfd31829eb8c6fdfd47c8ab2ba5a74c",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "custom_removed_boundary",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "custom_removed_boundary:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "custom_removed_boundary",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "custom_removed_boundary:pre:A:0",
+        "custom_removed_boundary:pre:A:1",
+        "custom_removed_boundary:pre:A:2",
+        "custom_removed_boundary:pre:A:3",
+        "custom_removed_boundary:pre:A:4",
+        "custom_removed_boundary:pre:B:0",
+        "custom_removed_boundary:pre:B:1",
+        "custom_removed_boundary:pre:B:2",
+        "custom_removed_boundary:pre:B:3",
+        "custom_removed_boundary:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "custom_removed_boundary:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "custom_removed_boundary:during:A:0",
+        "custom_removed_boundary:during:A:1",
+        "custom_removed_boundary:during:A:2",
+        "custom_removed_boundary:during:A:3",
+        "custom_removed_boundary:during:A:4",
+        "custom_removed_boundary:during:B:0",
+        "custom_removed_boundary:during:B:1",
+        "custom_removed_boundary:during:B:2",
+        "custom_removed_boundary:during:B:3",
+        "custom_removed_boundary:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "3cb38dac7de13023c49147b4ce51669e94f0d64da4fdfeec30557e1a5ec7eaa9",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "custom_removed_boundary",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "custom_removed_boundary:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "custom_removed_boundary",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "custom_removed_boundary:during:A:0",
+        "custom_removed_boundary:during:A:1",
+        "custom_removed_boundary:during:A:2",
+        "custom_removed_boundary:during:A:3",
+        "custom_removed_boundary:during:A:4",
+        "custom_removed_boundary:during:B:0",
+        "custom_removed_boundary:during:B:1",
+        "custom_removed_boundary:during:B:2",
+        "custom_removed_boundary:during:B:3",
+        "custom_removed_boundary:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "custom_removed_boundary:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "custom_removed_boundary:post:A:0",
+        "custom_removed_boundary:post:A:1",
+        "custom_removed_boundary:post:A:2",
+        "custom_removed_boundary:post:A:3",
+        "custom_removed_boundary:post:A:4",
+        "custom_removed_boundary:post:B:0",
+        "custom_removed_boundary:post:B:1",
+        "custom_removed_boundary:post:B:2",
+        "custom_removed_boundary:post:B:3",
+        "custom_removed_boundary:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "a3701547720cbd1c06124d5636809eda2771e49535bc4a582c130045c863ae04",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "custom_removed_boundary",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "custom_removed_boundary:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "custom_removed_boundary",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "custom_removed_boundary:post:A:0",
+        "custom_removed_boundary:post:A:1",
+        "custom_removed_boundary:post:A:2",
+        "custom_removed_boundary:post:A:3",
+        "custom_removed_boundary:post:A:4",
+        "custom_removed_boundary:post:B:0",
+        "custom_removed_boundary:post:B:1",
+        "custom_removed_boundary:post:B:2",
+        "custom_removed_boundary:post:B:3",
+        "custom_removed_boundary:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "custom_removed_boundary:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "exp_downscale_rollout:pre:A:0",
+        "exp_downscale_rollout:pre:A:1",
+        "exp_downscale_rollout:pre:A:2",
+        "exp_downscale_rollout:pre:A:3",
+        "exp_downscale_rollout:pre:A:4",
+        "exp_downscale_rollout:pre:B:0",
+        "exp_downscale_rollout:pre:B:1",
+        "exp_downscale_rollout:pre:B:2",
+        "exp_downscale_rollout:pre:B:3",
+        "exp_downscale_rollout:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "5c2c333e9c9deb6e37fe2c77c22ebc2a0822a0482d111123007d3086a0d5edc1",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "exp_downscale_rollout",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "exp_downscale_rollout:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "exp_3_to_1",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "exp_downscale_rollout",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "exp_downscale_rollout:pre:A:0",
+        "exp_downscale_rollout:pre:A:1",
+        "exp_downscale_rollout:pre:A:2",
+        "exp_downscale_rollout:pre:A:3",
+        "exp_downscale_rollout:pre:A:4",
+        "exp_downscale_rollout:pre:B:0",
+        "exp_downscale_rollout:pre:B:1",
+        "exp_downscale_rollout:pre:B:2",
+        "exp_downscale_rollout:pre:B:3",
+        "exp_downscale_rollout:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "exp_downscale_rollout:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "exp_downscale_rollout:during:A:0",
+        "exp_downscale_rollout:during:A:1",
+        "exp_downscale_rollout:during:A:2",
+        "exp_downscale_rollout:during:A:3",
+        "exp_downscale_rollout:during:A:4",
+        "exp_downscale_rollout:during:B:0",
+        "exp_downscale_rollout:during:B:1",
+        "exp_downscale_rollout:during:B:2",
+        "exp_downscale_rollout:during:B:3",
+        "exp_downscale_rollout:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "85245845f84d87062d84aa65dd9979b1fe458ed418c1d40cb79a6e5d7d90e2a1",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "exp_downscale_rollout",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "exp_downscale_rollout:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "exp_3_to_1",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "exp_downscale_rollout",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "exp_downscale_rollout:during:A:0",
+        "exp_downscale_rollout:during:A:1",
+        "exp_downscale_rollout:during:A:2",
+        "exp_downscale_rollout:during:A:3",
+        "exp_downscale_rollout:during:A:4",
+        "exp_downscale_rollout:during:B:0",
+        "exp_downscale_rollout:during:B:1",
+        "exp_downscale_rollout:during:B:2",
+        "exp_downscale_rollout:during:B:3",
+        "exp_downscale_rollout:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "exp_downscale_rollout:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "exp_downscale_rollout:post:A:0",
+        "exp_downscale_rollout:post:A:1",
+        "exp_downscale_rollout:post:A:2",
+        "exp_downscale_rollout:post:A:3",
+        "exp_downscale_rollout:post:A:4",
+        "exp_downscale_rollout:post:B:0",
+        "exp_downscale_rollout:post:B:1",
+        "exp_downscale_rollout:post:B:2",
+        "exp_downscale_rollout:post:B:3",
+        "exp_downscale_rollout:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "48336f1772d98302406c6e022fa95eedf75f938a230ab553904f2b6251597919",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "exp_downscale_rollout",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "exp_downscale_rollout:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "exp_3_to_1",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "exp_downscale_rollout",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "exp_downscale_rollout:post:A:0",
+        "exp_downscale_rollout:post:A:1",
+        "exp_downscale_rollout:post:A:2",
+        "exp_downscale_rollout:post:A:3",
+        "exp_downscale_rollout:post:A:4",
+        "exp_downscale_rollout:post:B:0",
+        "exp_downscale_rollout:post:B:1",
+        "exp_downscale_rollout:post:B:2",
+        "exp_downscale_rollout:post:B:3",
+        "exp_downscale_rollout:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "exp_downscale_rollout:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "exp_upscale_after:pre:A:0",
+        "exp_upscale_after:pre:A:1",
+        "exp_upscale_after:pre:A:2",
+        "exp_upscale_after:pre:A:3",
+        "exp_upscale_after:pre:A:4",
+        "exp_upscale_after:pre:B:0",
+        "exp_upscale_after:pre:B:1",
+        "exp_upscale_after:pre:B:2",
+        "exp_upscale_after:pre:B:3",
+        "exp_upscale_after:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "781d10ff012844f1664436d4dd1bae78e6130869ae4a98b34ff51138b1d3a2bc",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "exp_upscale_after",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "exp_upscale_after:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "exp_1_to_3",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "exp_upscale_after",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "exp_upscale_after:pre:A:0",
+        "exp_upscale_after:pre:A:1",
+        "exp_upscale_after:pre:A:2",
+        "exp_upscale_after:pre:A:3",
+        "exp_upscale_after:pre:A:4",
+        "exp_upscale_after:pre:B:0",
+        "exp_upscale_after:pre:B:1",
+        "exp_upscale_after:pre:B:2",
+        "exp_upscale_after:pre:B:3",
+        "exp_upscale_after:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "exp_upscale_after:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "exp_upscale_after:during:A:0",
+        "exp_upscale_after:during:A:1",
+        "exp_upscale_after:during:A:2",
+        "exp_upscale_after:during:A:3",
+        "exp_upscale_after:during:A:4",
+        "exp_upscale_after:during:B:0",
+        "exp_upscale_after:during:B:1",
+        "exp_upscale_after:during:B:2",
+        "exp_upscale_after:during:B:3",
+        "exp_upscale_after:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "be01a9d43a7953a8fc4b99eb52b426eaebcd30863205f34d7989f667b1612c34",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "exp_upscale_after",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "exp_upscale_after:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "exp_1_to_3",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "exp_upscale_after",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "exp_upscale_after:during:A:0",
+        "exp_upscale_after:during:A:1",
+        "exp_upscale_after:during:A:2",
+        "exp_upscale_after:during:A:3",
+        "exp_upscale_after:during:A:4",
+        "exp_upscale_after:during:B:0",
+        "exp_upscale_after:during:B:1",
+        "exp_upscale_after:during:B:2",
+        "exp_upscale_after:during:B:3",
+        "exp_upscale_after:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "exp_upscale_after:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "exp_upscale_after:post:A:0",
+        "exp_upscale_after:post:A:1",
+        "exp_upscale_after:post:A:2",
+        "exp_upscale_after:post:A:3",
+        "exp_upscale_after:post:A:4",
+        "exp_upscale_after:post:B:0",
+        "exp_upscale_after:post:B:1",
+        "exp_upscale_after:post:B:2",
+        "exp_upscale_after:post:B:3",
+        "exp_upscale_after:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "221ee3c4c35b115a9ccca5ce15eb22d6bf03f4d1a830de9ed7fe308fc4545b02",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "exp_upscale_after",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "exp_upscale_after:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "exp_1_to_3",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "exp_upscale_after",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "exp_upscale_after:post:A:0",
+        "exp_upscale_after:post:A:1",
+        "exp_upscale_after:post:A:2",
+        "exp_upscale_after:post:A:3",
+        "exp_upscale_after:post:A:4",
+        "exp_upscale_after:post:B:0",
+        "exp_upscale_after:post:B:1",
+        "exp_upscale_after:post:B:2",
+        "exp_upscale_after:post:B:3",
+        "exp_upscale_after:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "exp_upscale_after:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "simultaneous_mixed:pre:A:0",
+        "simultaneous_mixed:pre:A:1",
+        "simultaneous_mixed:pre:A:2",
+        "simultaneous_mixed:pre:A:3",
+        "simultaneous_mixed:pre:A:4",
+        "simultaneous_mixed:pre:B:0",
+        "simultaneous_mixed:pre:B:1",
+        "simultaneous_mixed:pre:B:2",
+        "simultaneous_mixed:pre:B:3",
+        "simultaneous_mixed:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "66a1bff3de414a5d372060682eefc6f3c54bfada17631eb1f048e964d3d087ac",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "simultaneous_mixed",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "simultaneous_mixed:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "custom_and_exp",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "simultaneous_mixed",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "simultaneous_mixed:pre:A:0",
+        "simultaneous_mixed:pre:A:1",
+        "simultaneous_mixed:pre:A:2",
+        "simultaneous_mixed:pre:A:3",
+        "simultaneous_mixed:pre:A:4",
+        "simultaneous_mixed:pre:B:0",
+        "simultaneous_mixed:pre:B:1",
+        "simultaneous_mixed:pre:B:2",
+        "simultaneous_mixed:pre:B:3",
+        "simultaneous_mixed:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "simultaneous_mixed:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "simultaneous_mixed:during:A:0",
+        "simultaneous_mixed:during:A:1",
+        "simultaneous_mixed:during:A:2",
+        "simultaneous_mixed:during:A:3",
+        "simultaneous_mixed:during:A:4",
+        "simultaneous_mixed:during:B:0",
+        "simultaneous_mixed:during:B:1",
+        "simultaneous_mixed:during:B:2",
+        "simultaneous_mixed:during:B:3",
+        "simultaneous_mixed:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "af7f8d6dd3d2bbc624ffff865d55b015d74b90a3c3b16409a69bebe95e227882",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "simultaneous_mixed",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "simultaneous_mixed:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "custom_and_exp",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "simultaneous_mixed",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "simultaneous_mixed:during:A:0",
+        "simultaneous_mixed:during:A:1",
+        "simultaneous_mixed:during:A:2",
+        "simultaneous_mixed:during:A:3",
+        "simultaneous_mixed:during:A:4",
+        "simultaneous_mixed:during:B:0",
+        "simultaneous_mixed:during:B:1",
+        "simultaneous_mixed:during:B:2",
+        "simultaneous_mixed:during:B:3",
+        "simultaneous_mixed:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "simultaneous_mixed:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "simultaneous_mixed:post:A:0",
+        "simultaneous_mixed:post:A:1",
+        "simultaneous_mixed:post:A:2",
+        "simultaneous_mixed:post:A:3",
+        "simultaneous_mixed:post:A:4",
+        "simultaneous_mixed:post:B:0",
+        "simultaneous_mixed:post:B:1",
+        "simultaneous_mixed:post:B:2",
+        "simultaneous_mixed:post:B:3",
+        "simultaneous_mixed:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "fe0f925aefd3ec03ab89888b7a9eacdb8939e01111ae73572f805327afa6d5dd",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "simultaneous_mixed",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "simultaneous_mixed:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "custom_and_exp",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "simultaneous_mixed",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "simultaneous_mixed:post:A:0",
+        "simultaneous_mixed:post:A:1",
+        "simultaneous_mixed:post:A:2",
+        "simultaneous_mixed:post:A:3",
+        "simultaneous_mixed:post:A:4",
+        "simultaneous_mixed:post:B:0",
+        "simultaneous_mixed:post:B:1",
+        "simultaneous_mixed:post:B:2",
+        "simultaneous_mixed:post:B:3",
+        "simultaneous_mixed:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "simultaneous_mixed:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "same_label_switch:pre:A:0",
+        "same_label_switch:pre:A:1",
+        "same_label_switch:pre:A:2",
+        "same_label_switch:pre:A:3",
+        "same_label_switch:pre:A:4",
+        "same_label_switch:pre:B:0",
+        "same_label_switch:pre:B:1",
+        "same_label_switch:pre:B:2",
+        "same_label_switch:pre:B:3",
+        "same_label_switch:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "b515057d925018b36de7c6ce9bf81435759475069cc1d9faa032ebf68dfdafd4",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "custom_exp_custom",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "same_label_switch",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "same_label_switch:pre:A:0",
+        "same_label_switch:pre:A:1",
+        "same_label_switch:pre:A:2",
+        "same_label_switch:pre:A:3",
+        "same_label_switch:pre:A:4",
+        "same_label_switch:pre:B:0",
+        "same_label_switch:pre:B:1",
+        "same_label_switch:pre:B:2",
+        "same_label_switch:pre:B:3",
+        "same_label_switch:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "same_label_switch:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "same_label_switch:during:A:0",
+        "same_label_switch:during:A:1",
+        "same_label_switch:during:A:2",
+        "same_label_switch:during:A:3",
+        "same_label_switch:during:A:4",
+        "same_label_switch:during:B:0",
+        "same_label_switch:during:B:1",
+        "same_label_switch:during:B:2",
+        "same_label_switch:during:B:3",
+        "same_label_switch:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "81353d4ad5b3313815ac43ea24611eff57de93183ebcff7e0f2e0a9533969b58",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "custom_exp_custom",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "same_label_switch",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "same_label_switch:during:A:0",
+        "same_label_switch:during:A:1",
+        "same_label_switch:during:A:2",
+        "same_label_switch:during:A:3",
+        "same_label_switch:during:A:4",
+        "same_label_switch:during:B:0",
+        "same_label_switch:during:B:1",
+        "same_label_switch:during:B:2",
+        "same_label_switch:during:B:3",
+        "same_label_switch:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "same_label_switch:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "same_label_switch:post:A:0",
+        "same_label_switch:post:A:1",
+        "same_label_switch:post:A:2",
+        "same_label_switch:post:A:3",
+        "same_label_switch:post:A:4",
+        "same_label_switch:post:B:0",
+        "same_label_switch:post:B:1",
+        "same_label_switch:post:B:2",
+        "same_label_switch:post:B:3",
+        "same_label_switch:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "4b2963fa3a0d78bd2302dafbd22efc9d5c8ea3ddc91c35da2b418706ea12dba8",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "same_label_switch",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "same_label_switch:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "custom_exp_custom",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "same_label_switch",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "same_label_switch:post:A:0",
+        "same_label_switch:post:A:1",
+        "same_label_switch:post:A:2",
+        "same_label_switch:post:A:3",
+        "same_label_switch:post:A:4",
+        "same_label_switch:post:B:0",
+        "same_label_switch:post:B:1",
+        "same_label_switch:post:B:2",
+        "same_label_switch:post:B:3",
+        "same_label_switch:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "same_label_switch:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "new_label_duplicate:pre:A:0",
+        "new_label_duplicate:pre:A:1",
+        "new_label_duplicate:pre:A:2",
+        "new_label_duplicate:pre:A:3",
+        "new_label_duplicate:pre:A:4",
+        "new_label_duplicate:pre:B:0",
+        "new_label_duplicate:pre:B:1",
+        "new_label_duplicate:pre:B:2",
+        "new_label_duplicate:pre:B:3",
+        "new_label_duplicate:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "7b92224299931d60870e65469c54bb0af40f5f8061419f5f50e6ae9399ac1927",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "new_label_duplicate",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "new_label_duplicate:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "duplicate",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "new_label",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "new_label_duplicate",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "new_label_duplicate:pre:A:0",
+        "new_label_duplicate:pre:A:1",
+        "new_label_duplicate:pre:A:2",
+        "new_label_duplicate:pre:A:3",
+        "new_label_duplicate:pre:A:4",
+        "new_label_duplicate:pre:B:0",
+        "new_label_duplicate:pre:B:1",
+        "new_label_duplicate:pre:B:2",
+        "new_label_duplicate:pre:B:3",
+        "new_label_duplicate:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "new_label_duplicate:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "new_label_duplicate:during:A:0",
+        "new_label_duplicate:during:A:1",
+        "new_label_duplicate:during:A:2",
+        "new_label_duplicate:during:A:3",
+        "new_label_duplicate:during:A:4",
+        "new_label_duplicate:during:B:0",
+        "new_label_duplicate:during:B:1",
+        "new_label_duplicate:during:B:2",
+        "new_label_duplicate:during:B:3",
+        "new_label_duplicate:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "e5f5e3045b6742142d5814f91f87dfbc609334766fb2fe6a65f177017cc6ce74",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "new_label_duplicate",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "new_label_duplicate:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "duplicate",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "new_label",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "new_label_duplicate",
+      "telemetry_coverage": {
+        "duplicates": [
+          "new_label_duplicate:during:A:0"
+        ],
+        "expected": 10,
+        "missing": [],
+        "observed": 11,
+        "reason": "DUPLICATE_COVERAGE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "new_label_duplicate:during:A:0",
+        "new_label_duplicate:during:A:1",
+        "new_label_duplicate:during:A:2",
+        "new_label_duplicate:during:A:3",
+        "new_label_duplicate:during:A:4",
+        "new_label_duplicate:during:B:0",
+        "new_label_duplicate:during:B:1",
+        "new_label_duplicate:during:B:2",
+        "new_label_duplicate:during:B:3",
+        "new_label_duplicate:during:B:4",
+        "new_label_duplicate:during:A:0"
+      ],
+      "warnings": null,
+      "window_id": "new_label_duplicate:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "new_label_duplicate:post:A:0",
+        "new_label_duplicate:post:A:1",
+        "new_label_duplicate:post:A:2",
+        "new_label_duplicate:post:A:3",
+        "new_label_duplicate:post:A:4",
+        "new_label_duplicate:post:B:0",
+        "new_label_duplicate:post:B:1",
+        "new_label_duplicate:post:B:2",
+        "new_label_duplicate:post:B:3",
+        "new_label_duplicate:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "ef5695bc43422a20fae87fca71b012ed10f42f5f350dc5a301dfed6f101cc26c",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "new_label_duplicate",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "new_label_duplicate:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "duplicate",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "new_label",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "new_label_duplicate",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "new_label_duplicate:post:A:0",
+        "new_label_duplicate:post:A:1",
+        "new_label_duplicate:post:A:2",
+        "new_label_duplicate:post:A:3",
+        "new_label_duplicate:post:A:4",
+        "new_label_duplicate:post:B:0",
+        "new_label_duplicate:post:B:1",
+        "new_label_duplicate:post:B:2",
+        "new_label_duplicate:post:B:3",
+        "new_label_duplicate:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "new_label_duplicate:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "new_label_missing:pre:A:0",
+        "new_label_missing:pre:A:1",
+        "new_label_missing:pre:A:2",
+        "new_label_missing:pre:A:3",
+        "new_label_missing:pre:A:4",
+        "new_label_missing:pre:B:0",
+        "new_label_missing:pre:B:1",
+        "new_label_missing:pre:B:2",
+        "new_label_missing:pre:B:3",
+        "new_label_missing:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "74d0c05065beb9aa4772246097e069b50bba3dee25cf16ecec591ee0ee498b09",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "new_label_missing",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "new_label_missing:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "missing",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "new_label",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "new_label_missing",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "new_label_missing:pre:A:0",
+        "new_label_missing:pre:A:1",
+        "new_label_missing:pre:A:2",
+        "new_label_missing:pre:A:3",
+        "new_label_missing:pre:A:4",
+        "new_label_missing:pre:B:0",
+        "new_label_missing:pre:B:1",
+        "new_label_missing:pre:B:2",
+        "new_label_missing:pre:B:3",
+        "new_label_missing:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "new_label_missing:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "new_label_missing:during:A:0",
+        "new_label_missing:during:A:1",
+        "new_label_missing:during:A:2",
+        "new_label_missing:during:A:3",
+        "new_label_missing:during:A:4",
+        "new_label_missing:during:B:0",
+        "new_label_missing:during:B:1",
+        "new_label_missing:during:B:2",
+        "new_label_missing:during:B:3",
+        "new_label_missing:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "c21174583faa44cf02789e544b2f38e5e16cdc5b03b13ddb0e8f49bd7f57a832",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "new_label_missing",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "new_label_missing:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "missing",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "new_label",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "new_label_missing",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [
+          "new_label_missing:during:B:0",
+          "new_label_missing:during:B:1",
+          "new_label_missing:during:B:2",
+          "new_label_missing:during:B:3",
+          "new_label_missing:during:B:4"
+        ],
+        "observed": 5,
+        "reason": "MISSING_COVERAGE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "new_label_missing:during:A:0",
+        "new_label_missing:during:A:1",
+        "new_label_missing:during:A:2",
+        "new_label_missing:during:A:3",
+        "new_label_missing:during:A:4"
+      ],
+      "warnings": null,
+      "window_id": "new_label_missing:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "new_label_missing:post:A:0",
+        "new_label_missing:post:A:1",
+        "new_label_missing:post:A:2",
+        "new_label_missing:post:A:3",
+        "new_label_missing:post:A:4",
+        "new_label_missing:post:B:0",
+        "new_label_missing:post:B:1",
+        "new_label_missing:post:B:2",
+        "new_label_missing:post:B:3",
+        "new_label_missing:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "0e4fa4ec2b1eaae751e17496d2af511afbb921105e4d4230960654ea8cbbca50",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "new_label_missing",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "new_label_missing:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "missing",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "new_label",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "new_label_missing",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "new_label_missing:post:A:0",
+        "new_label_missing:post:A:1",
+        "new_label_missing:post:A:2",
+        "new_label_missing:post:A:3",
+        "new_label_missing:post:A:4",
+        "new_label_missing:post:B:0",
+        "new_label_missing:post:B:1",
+        "new_label_missing:post:B:2",
+        "new_label_missing:post:B:3",
+        "new_label_missing:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "new_label_missing:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "classic_native_coexist:pre:A:0",
+        "classic_native_coexist:pre:A:1",
+        "classic_native_coexist:pre:A:2",
+        "classic_native_coexist:pre:A:3",
+        "classic_native_coexist:pre:A:4",
+        "classic_native_coexist:pre:B:0",
+        "classic_native_coexist:pre:B:1",
+        "classic_native_coexist:pre:B:2",
+        "classic_native_coexist:pre:B:3",
+        "classic_native_coexist:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "4037c8b206e4708ad9b22993a2d293ecb8d46fd11e0bc7aa9e12b6359850613e",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "classic_native_coexist",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "classic_native_coexist:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "classic_and_native",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "classic_native_coexist",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "classic_native_coexist:pre:A:0",
+        "classic_native_coexist:pre:A:1",
+        "classic_native_coexist:pre:A:2",
+        "classic_native_coexist:pre:A:3",
+        "classic_native_coexist:pre:A:4",
+        "classic_native_coexist:pre:B:0",
+        "classic_native_coexist:pre:B:1",
+        "classic_native_coexist:pre:B:2",
+        "classic_native_coexist:pre:B:3",
+        "classic_native_coexist:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "classic_native_coexist:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "classic_native_coexist:during:A:0",
+        "classic_native_coexist:during:A:1",
+        "classic_native_coexist:during:A:2",
+        "classic_native_coexist:during:A:3",
+        "classic_native_coexist:during:A:4",
+        "classic_native_coexist:during:B:0",
+        "classic_native_coexist:during:B:1",
+        "classic_native_coexist:during:B:2",
+        "classic_native_coexist:during:B:3",
+        "classic_native_coexist:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "1715361d4e0e5f32b7e5ffdc06a126dfbf704ca65123f28769949d9460835851",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "classic_native_coexist",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "classic_native_coexist:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "classic_and_native",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "classic_native_coexist",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "classic_native_coexist:during:A:0",
+        "classic_native_coexist:during:A:1",
+        "classic_native_coexist:during:A:2",
+        "classic_native_coexist:during:A:3",
+        "classic_native_coexist:during:A:4",
+        "classic_native_coexist:during:B:0",
+        "classic_native_coexist:during:B:1",
+        "classic_native_coexist:during:B:2",
+        "classic_native_coexist:during:B:3",
+        "classic_native_coexist:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "classic_native_coexist:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "classic_native_coexist:post:A:0",
+        "classic_native_coexist:post:A:1",
+        "classic_native_coexist:post:A:2",
+        "classic_native_coexist:post:A:3",
+        "classic_native_coexist:post:A:4",
+        "classic_native_coexist:post:B:0",
+        "classic_native_coexist:post:B:1",
+        "classic_native_coexist:post:B:2",
+        "classic_native_coexist:post:B:3",
+        "classic_native_coexist:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "02e3e1133c5222c20d38f9750e1e8c56ac9d42c8302e2db8c5dc701a54f48908",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "classic_native_coexist",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "classic_native_coexist:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "classic_and_native",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "classic_native_coexist",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "classic_native_coexist:post:A:0",
+        "classic_native_coexist:post:A:1",
+        "classic_native_coexist:post:A:2",
+        "classic_native_coexist:post:A:3",
+        "classic_native_coexist:post:A:4",
+        "classic_native_coexist:post:B:0",
+        "classic_native_coexist:post:B:1",
+        "classic_native_coexist:post:B:2",
+        "classic_native_coexist:post:B:3",
+        "classic_native_coexist:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "classic_native_coexist:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "missing_source:pre:A:0",
+        "missing_source:pre:A:1",
+        "missing_source:pre:A:2",
+        "missing_source:pre:A:3",
+        "missing_source:pre:A:4",
+        "missing_source:pre:B:0",
+        "missing_source:pre:B:1",
+        "missing_source:pre:B:2",
+        "missing_source:pre:B:3",
+        "missing_source:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "25b794a2703ec2b2798f32ef23d7596d5d3422834bf2c650c24d20fe7d23bbf4",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "missing_source",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "missing_source:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "missing",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "missing_source",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "missing_source:pre:A:0",
+        "missing_source:pre:A:1",
+        "missing_source:pre:A:2",
+        "missing_source:pre:A:3",
+        "missing_source:pre:A:4",
+        "missing_source:pre:B:0",
+        "missing_source:pre:B:1",
+        "missing_source:pre:B:2",
+        "missing_source:pre:B:3",
+        "missing_source:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "missing_source:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "missing_source:during:A:0",
+        "missing_source:during:A:1",
+        "missing_source:during:A:2",
+        "missing_source:during:A:3",
+        "missing_source:during:A:4",
+        "missing_source:during:B:0",
+        "missing_source:during:B:1",
+        "missing_source:during:B:2",
+        "missing_source:during:B:3",
+        "missing_source:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "33462cdbd225749f12993513809e18b0701fe83b37108ed1d85127562d0cabf5",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "missing_source",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "missing_source:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "missing",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "missing_source",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [
+          "missing_source:during:B:0",
+          "missing_source:during:B:1",
+          "missing_source:during:B:2",
+          "missing_source:during:B:3",
+          "missing_source:during:B:4"
+        ],
+        "observed": 5,
+        "reason": "MISSING_COVERAGE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "missing_source:during:A:0",
+        "missing_source:during:A:1",
+        "missing_source:during:A:2",
+        "missing_source:during:A:3",
+        "missing_source:during:A:4"
+      ],
+      "warnings": null,
+      "window_id": "missing_source:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "missing_source:post:A:0",
+        "missing_source:post:A:1",
+        "missing_source:post:A:2",
+        "missing_source:post:A:3",
+        "missing_source:post:A:4",
+        "missing_source:post:B:0",
+        "missing_source:post:B:1",
+        "missing_source:post:B:2",
+        "missing_source:post:B:3",
+        "missing_source:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "4cd89d558f5527107d8c5a4cc106afecc6c5473858972727cc96f5d18bfe2a20",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "missing_source",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "missing_source:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "missing",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "missing_source",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "missing_source:post:A:0",
+        "missing_source:post:A:1",
+        "missing_source:post:A:2",
+        "missing_source:post:A:3",
+        "missing_source:post:A:4",
+        "missing_source:post:B:0",
+        "missing_source:post:B:1",
+        "missing_source:post:B:2",
+        "missing_source:post:B:3",
+        "missing_source:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "missing_source:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "insufficient_samples:pre:A:0",
+        "insufficient_samples:pre:A:1",
+        "insufficient_samples:pre:A:2",
+        "insufficient_samples:pre:A:3",
+        "insufficient_samples:pre:A:4",
+        "insufficient_samples:pre:B:0",
+        "insufficient_samples:pre:B:1",
+        "insufficient_samples:pre:B:2",
+        "insufficient_samples:pre:B:3",
+        "insufficient_samples:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "2d45929ea05a8bf387c11ca82d1b32a9b747f12942bdccbe6385ad6392a40c43",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "insufficient_samples",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "insufficient_samples:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "insufficient",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "custom_rate",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "insufficient_samples",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "insufficient_samples:pre:A:0",
+        "insufficient_samples:pre:A:1",
+        "insufficient_samples:pre:A:2",
+        "insufficient_samples:pre:A:3",
+        "insufficient_samples:pre:A:4",
+        "insufficient_samples:pre:B:0",
+        "insufficient_samples:pre:B:1",
+        "insufficient_samples:pre:B:2",
+        "insufficient_samples:pre:B:3",
+        "insufficient_samples:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "insufficient_samples:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "insufficient_samples:during:A:0",
+        "insufficient_samples:during:A:1",
+        "insufficient_samples:during:A:2",
+        "insufficient_samples:during:A:3",
+        "insufficient_samples:during:A:4",
+        "insufficient_samples:during:B:0",
+        "insufficient_samples:during:B:1",
+        "insufficient_samples:during:B:2",
+        "insufficient_samples:during:B:3",
+        "insufficient_samples:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "03d68ee37de55b75d38a94193e6ae22402b00d1b33677926a3b0a720ffd145cf",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "insufficient_samples",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "insufficient_samples:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "insufficient",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "custom_rate",
+      "samples_per_series": {
+        "A": 2,
+        "B": 1
+      },
+      "scenario_id": "insufficient_samples",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "insufficient_samples:during:A:0",
+        "insufficient_samples:during:A:1",
+        "insufficient_samples:during:A:2",
+        "insufficient_samples:during:A:3",
+        "insufficient_samples:during:A:4",
+        "insufficient_samples:during:B:0",
+        "insufficient_samples:during:B:1",
+        "insufficient_samples:during:B:2",
+        "insufficient_samples:during:B:3",
+        "insufficient_samples:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "insufficient_samples:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "insufficient_samples:post:A:0",
+        "insufficient_samples:post:A:1",
+        "insufficient_samples:post:A:2",
+        "insufficient_samples:post:A:3",
+        "insufficient_samples:post:A:4",
+        "insufficient_samples:post:B:0",
+        "insufficient_samples:post:B:1",
+        "insufficient_samples:post:B:2",
+        "insufficient_samples:post:B:3",
+        "insufficient_samples:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "f14c4fdcd7f197c4671bf1227b0404ee0e6182f9c66021a9a607cba826130150",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "insufficient_samples",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "insufficient_samples:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "insufficient",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "custom_rate",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "insufficient_samples",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "insufficient_samples:post:A:0",
+        "insufficient_samples:post:A:1",
+        "insufficient_samples:post:A:2",
+        "insufficient_samples:post:A:3",
+        "insufficient_samples:post:A:4",
+        "insufficient_samples:post:B:0",
+        "insufficient_samples:post:B:1",
+        "insufficient_samples:post:B:2",
+        "insufficient_samples:post:B:3",
+        "insufficient_samples:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "insufficient_samples:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "complete_empty:pre:A:0",
+        "complete_empty:pre:A:1",
+        "complete_empty:pre:A:2",
+        "complete_empty:pre:A:3",
+        "complete_empty:pre:A:4",
+        "complete_empty:pre:B:0",
+        "complete_empty:pre:B:1",
+        "complete_empty:pre:B:2",
+        "complete_empty:pre:B:3",
+        "complete_empty:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "c4ea41caa50fb052321f721ca8d4392289a8fee9b60c88987de6b5262b1f52a5",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "complete_empty",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "complete_empty:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "empty",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "complete_empty",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "complete_empty:pre:A:0",
+        "complete_empty:pre:A:1",
+        "complete_empty:pre:A:2",
+        "complete_empty:pre:A:3",
+        "complete_empty:pre:A:4",
+        "complete_empty:pre:B:0",
+        "complete_empty:pre:B:1",
+        "complete_empty:pre:B:2",
+        "complete_empty:pre:B:3",
+        "complete_empty:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "complete_empty:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "complete_empty:during:A:0",
+        "complete_empty:during:A:1",
+        "complete_empty:during:A:2",
+        "complete_empty:during:A:3",
+        "complete_empty:during:A:4",
+        "complete_empty:during:B:0",
+        "complete_empty:during:B:1",
+        "complete_empty:during:B:2",
+        "complete_empty:during:B:3",
+        "complete_empty:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "4d3099086bff0fc17bc1fd57eecb28944aac1cc85743e3335d34c2f5d3a7f272",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "complete_empty",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "complete_empty:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "empty",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "complete_empty",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "complete_empty:during:A:0",
+        "complete_empty:during:A:1",
+        "complete_empty:during:A:2",
+        "complete_empty:during:A:3",
+        "complete_empty:during:A:4",
+        "complete_empty:during:B:0",
+        "complete_empty:during:B:1",
+        "complete_empty:during:B:2",
+        "complete_empty:during:B:3",
+        "complete_empty:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "complete_empty:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 0,
+      "expected_event_ids": [],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": null,
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "c4f55c584f3eec12e00084602f168f495efeb5d91c9938737a809a951d17dab8",
+        "k": 0,
+        "n": 0,
+        "reason_code": "EMPTY_COMPLETE_SCOPE",
+        "role": "synthetic",
+        "scenario_id": "complete_empty",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "complete_empty:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "UNDEFINED_EMPTY",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "empty",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "custom_compatible",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "complete_empty",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 0,
+        "missing": [],
+        "observed": 0,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [],
+      "warnings": null,
+      "window_id": "complete_empty:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "ordinary_counter_reset:pre:A:0",
+        "ordinary_counter_reset:pre:A:1",
+        "ordinary_counter_reset:pre:A:2",
+        "ordinary_counter_reset:pre:A:3",
+        "ordinary_counter_reset:pre:A:4",
+        "ordinary_counter_reset:pre:B:0",
+        "ordinary_counter_reset:pre:B:1",
+        "ordinary_counter_reset:pre:B:2",
+        "ordinary_counter_reset:pre:B:3",
+        "ordinary_counter_reset:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "b1fdd479135ec04b0c44f29b79af2a8980853b27e063f3e16a7f41abaa4691d8",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "ordinary_counter_reset",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "ordinary_counter_reset:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "reset",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "custom_rate",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "ordinary_counter_reset",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "ordinary_counter_reset:pre:A:0",
+        "ordinary_counter_reset:pre:A:1",
+        "ordinary_counter_reset:pre:A:2",
+        "ordinary_counter_reset:pre:A:3",
+        "ordinary_counter_reset:pre:A:4",
+        "ordinary_counter_reset:pre:B:0",
+        "ordinary_counter_reset:pre:B:1",
+        "ordinary_counter_reset:pre:B:2",
+        "ordinary_counter_reset:pre:B:3",
+        "ordinary_counter_reset:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "ordinary_counter_reset:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "ordinary_counter_reset:during:A:0",
+        "ordinary_counter_reset:during:A:1",
+        "ordinary_counter_reset:during:A:2",
+        "ordinary_counter_reset:during:A:3",
+        "ordinary_counter_reset:during:A:4",
+        "ordinary_counter_reset:during:B:0",
+        "ordinary_counter_reset:during:B:1",
+        "ordinary_counter_reset:during:B:2",
+        "ordinary_counter_reset:during:B:3",
+        "ordinary_counter_reset:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "68006681db06d5513a221da7465fbe50e72932ff5b54cb4bc88ae595c913842f",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "ordinary_counter_reset",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "ordinary_counter_reset:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "reset",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "custom_rate",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "ordinary_counter_reset",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "ordinary_counter_reset:during:A:0",
+        "ordinary_counter_reset:during:A:1",
+        "ordinary_counter_reset:during:A:2",
+        "ordinary_counter_reset:during:A:3",
+        "ordinary_counter_reset:during:A:4",
+        "ordinary_counter_reset:during:B:0",
+        "ordinary_counter_reset:during:B:1",
+        "ordinary_counter_reset:during:B:2",
+        "ordinary_counter_reset:during:B:3",
+        "ordinary_counter_reset:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "ordinary_counter_reset:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "ordinary_counter_reset:post:A:0",
+        "ordinary_counter_reset:post:A:1",
+        "ordinary_counter_reset:post:A:2",
+        "ordinary_counter_reset:post:A:3",
+        "ordinary_counter_reset:post:A:4",
+        "ordinary_counter_reset:post:B:0",
+        "ordinary_counter_reset:post:B:1",
+        "ordinary_counter_reset:post:B:2",
+        "ordinary_counter_reset:post:B:3",
+        "ordinary_counter_reset:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "59ac6954a96192998e75aab8f10b889f308edd59426deef7f884165b10ab9439",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "ordinary_counter_reset",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "ordinary_counter_reset:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "reset",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "custom_rate",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "ordinary_counter_reset",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "ordinary_counter_reset:post:A:0",
+        "ordinary_counter_reset:post:A:1",
+        "ordinary_counter_reset:post:A:2",
+        "ordinary_counter_reset:post:A:3",
+        "ordinary_counter_reset:post:A:4",
+        "ordinary_counter_reset:post:B:0",
+        "ordinary_counter_reset:post:B:1",
+        "ordinary_counter_reset:post:B:2",
+        "ordinary_counter_reset:post:B:3",
+        "ordinary_counter_reset:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "ordinary_counter_reset:post"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 60,
+        "start_seconds": 0
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "stable_after:pre:A:0",
+        "stable_after:pre:A:1",
+        "stable_after:pre:A:2",
+        "stable_after:pre:A:3",
+        "stable_after:pre:A:4",
+        "stable_after:pre:B:0",
+        "stable_after:pre:B:1",
+        "stable_after:pre:B:2",
+        "stable_after:pre:B:3",
+        "stable_after:pre:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "9bd8a124aff4caba3ea8ae8fea5d1d5340215c2982c05dab7610483561e92dcf",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "stable_after",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "stable_after:pre",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "pre",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 60,
+        "start_seconds_exclusive": 0
+      },
+      "representation": "exp_uniform",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "stable_after",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "stable_after:pre:A:0",
+        "stable_after:pre:A:1",
+        "stable_after:pre:A:2",
+        "stable_after:pre:A:3",
+        "stable_after:pre:A:4",
+        "stable_after:pre:B:0",
+        "stable_after:pre:B:1",
+        "stable_after:pre:B:2",
+        "stable_after:pre:B:3",
+        "stable_after:pre:B:4"
+      ],
+      "warnings": null,
+      "window_id": "stable_after:pre"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 120,
+        "start_seconds": 60
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "stable_after:during:A:0",
+        "stable_after:during:A:1",
+        "stable_after:during:A:2",
+        "stable_after:during:A:3",
+        "stable_after:during:A:4",
+        "stable_after:during:B:0",
+        "stable_after:during:B:1",
+        "stable_after:during:B:2",
+        "stable_after:during:B:3",
+        "stable_after:during:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 5,
+          "numerator": 4
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "1b8e1d30ebdbf8c0e257da35f749db8c84e542b0e202975d568f1b7f16364a52",
+        "k": 8,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "stable_after",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "stable_after:during",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "BREACH",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "during",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 120,
+        "start_seconds_exclusive": 60
+      },
+      "representation": "exp_uniform",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "stable_after",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "stable_after:during:A:0",
+        "stable_after:during:A:1",
+        "stable_after:during:A:2",
+        "stable_after:during:A:3",
+        "stable_after:during:A:4",
+        "stable_after:during:B:0",
+        "stable_after:during:B:1",
+        "stable_after:during:B:2",
+        "stable_after:during:B:3",
+        "stable_after:during:B:4"
+      ],
+      "warnings": null,
+      "window_id": "stable_after:during"
+    },
+    {
+      "bound_decision": "UNAVAILABLE",
+      "engine_denominator": null,
+      "engine_numerator": null,
+      "engine_status": "BLOCKED_NOT_EXECUTED",
+      "event_interval": {
+        "end_seconds_exclusive": 180,
+        "start_seconds": 120
+      },
+      "expected_event_count": 10,
+      "expected_event_ids": [
+        "stable_after:post:A:0",
+        "stable_after:post:A:1",
+        "stable_after:post:A:2",
+        "stable_after:post:A:3",
+        "stable_after:post:A:4",
+        "stable_after:post:B:0",
+        "stable_after:post:B:1",
+        "stable_after:post:B:2",
+        "stable_after:post:B:3",
+        "stable_after:post:B:4"
+      ],
+      "expected_sources": [
+        "A",
+        "B"
+      ],
+      "infos": null,
+      "oracle": {
+        "compliance": {
+          "denominator": 1,
+          "numerator": 1
+        },
+        "config_id": "default",
+        "contract_id": "migration-q95",
+        "dataset_id": "synthetic-migration",
+        "input_fingerprint": "89cf196ea4acb0a823aa2bdfbdbabec0ddd2476501d955a54e7fb7f5c7959e74",
+        "k": 10,
+        "n": 10,
+        "reason_code": "COMPLETE",
+        "role": "synthetic",
+        "scenario_id": "stable_after",
+        "schema_version": "phase4ar1.v2",
+        "scope_id": "stable_after:post",
+        "source_status": [
+          {
+            "source_id": "A",
+            "status": "complete"
+          },
+          {
+            "source_id": "B",
+            "status": "complete"
+          }
+        ],
+        "status": "PASS",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        }
+      },
+      "phase": "post",
+      "planned_telemetry_state": "complete",
+      "point_decision": "UNAVAILABLE",
+      "promql_range_interval": {
+        "end_seconds_inclusive": 180,
+        "start_seconds_exclusive": 120
+      },
+      "representation": "exp_uniform",
+      "samples_per_series": {
+        "A": 2,
+        "B": 2
+      },
+      "scenario_id": "stable_after",
+      "telemetry_coverage": {
+        "duplicates": [],
+        "expected": 10,
+        "missing": [],
+        "observed": 10,
+        "reason": "COMPLETE",
+        "unknown": []
+      },
+      "telemetry_event_ids": [
+        "stable_after:post:A:0",
+        "stable_after:post:A:1",
+        "stable_after:post:A:2",
+        "stable_after:post:A:3",
+        "stable_after:post:A:4",
+        "stable_after:post:B:0",
+        "stable_after:post:B:1",
+        "stable_after:post:B:2",
+        "stable_after:post:B:3",
+        "stable_after:post:B:4"
+      ],
+      "warnings": null,
+      "window_id": "stable_after:post"
+    }
+  ]
+}

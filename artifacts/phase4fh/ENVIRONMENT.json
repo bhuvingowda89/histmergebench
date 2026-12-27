@@ -1,0 +1,15 @@
+{
+  "approved_4de_results": "artifacts/phase4de_completion/VALIDATION_RESULTS.json",
+  "commands": [
+    "bash scripts/run_phase4fh_readiness.sh",
+    "PYTHONPATH=src:. python3.11 scripts/phase4fh.py validate"
+  ],
+  "final_campaign_executed": false,
+  "machine": "arm64",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "prometheus_pin": "3.17.0",
+  "prometheus_revision": "09044a3c117f4690a75518ae0ef591a9c7181939",
+  "psutil": "7.2.2",
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "reserved_raw_accessed": false
+}

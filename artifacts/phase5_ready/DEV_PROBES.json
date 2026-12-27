@@ -1,0 +1,27 @@
+{
+  "final_raw_files_read": 0,
+  "final_seeds_executed": 0,
+  "platform": "macOS arm64",
+  "prometheus_archive_sha256": "9b104a44c145964e774e03a846a81a7021afc2647410a8d486119ca72e8523df",
+  "prometheus_executable_sha256": "813cc2a4c7982d46b4c6023309ee60aa6403590d716f81d6891a7e91ed2856fb",
+  "resource": {
+    "matched_pairs": 0,
+    "status": "NOT_RUN_SOCKET_BIND_BLOCKS_LOCAL_SERVER"
+  },
+  "schema": "phase5.dev-probes.v1",
+  "secondary": {
+    "exception": "PermissionError: [Errno 1] Operation not permitted",
+    "requests_planned": 12,
+    "seed": 950001,
+    "stage": "ThreadingHTTPServer.server_bind; zero requests sent",
+    "status": "BLOCKED_SOCKET_BIND_PERMISSION"
+  },
+  "temporal": {
+    "exception": "PermissionError: [Errno 1] Operation not permitted",
+    "scenario": "stable_after",
+    "seed": 930001,
+    "source_count": 2,
+    "stage": "PrometheusServer.free_port; before ingestion or queries",
+    "status": "BLOCKED_SOCKET_BIND_PERMISSION"
+  }
+}

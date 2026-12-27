@@ -1,0 +1,22 @@
+{
+  "archive_name": "prometheus-3.17.0.darwin-arm64.tar.gz",
+  "archive_present": false,
+  "curl_command": [
+    "curl",
+    "-fIL",
+    "--connect-timeout",
+    "5",
+    "--max-time",
+    "10",
+    "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.darwin-arm64.tar.gz"
+  ],
+  "curl_exit_code": 6,
+  "curl_stderr": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0curl: (6) Could not resolve host: github.com\n",
+  "curl_stdout": "",
+  "loopback_bind": {
+    "errno": 1,
+    "exception": "PermissionError",
+    "message": "[Errno 1] Operation not permitted",
+    "status": "BLOCKED"
+  }
+}

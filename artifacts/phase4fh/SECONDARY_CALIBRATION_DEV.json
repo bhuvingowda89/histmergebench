@@ -1,0 +1,23 @@
+{
+  "clock": "time.perf_counter_ns",
+  "dev_seed": 950001,
+  "fixed_final_threshold_ms": [
+    10,
+    20,
+    40,
+    80,
+    160
+  ],
+  "kinds": [
+    "cpu_sqlite_read",
+    "cpu_sqlite_transaction"
+  ],
+  "max_ms": 10.332417,
+  "median_ms": 9.830167,
+  "min_ms": 4.516709,
+  "note": "Final latency will be measured client-side over localhost only after approval.",
+  "read_iterations": 60000,
+  "requests": 12,
+  "status": "DEV_CORE_ONLY",
+  "transaction_iterations": 120000
+}

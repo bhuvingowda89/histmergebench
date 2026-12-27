@@ -1,0 +1,27 @@
+{
+  "final_seeds_executed": false,
+  "local_http_probe": "BLOCKED_SANDBOX_SOCKET_BIND_PERMISSION",
+  "machine": "arm64",
+  "phase5_executed": false,
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "prometheus_executable_sha256": "813cc2a4c7982d46b4c6023309ee60aa6403590d716f81d6891a7e91ed2856fb",
+  "psutil_version": "7.2.2",
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "reserved_raw_accessed": false,
+  "temporal_probe": "BLOCKED_SANDBOX_SOCKET_BIND_PERMISSION",
+  "test_command": [
+    "/opt/homebrew/opt/python@3.11/bin/python3.11",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "test_exit_code": 0,
+  "test_skips": 0,
+  "tests_discovered": 61,
+  "tests_passed": 61
+}

@@ -1,0 +1,11 @@
+{
+  "full_file_index": "artifacts/phase5_results/FILE_INDEX.json",
+  "full_output_root": "/Users/nischithacn/HistMergeBench/artifacts/phase5_runs/phase5-final-v1",
+  "omitted_unit_files": {
+    "primary": 2680,
+    "resource": 90,
+    "synthetic": 360
+  },
+  "reason": "Compact review ZIP; all committed unit files and server logs remain on disk, with hashes in FILE_INDEX and domain ledgers.",
+  "schema": "phase5.compact-review-omissions.v1"
+}

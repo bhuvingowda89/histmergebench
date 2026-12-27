@@ -1,0 +1,24 @@
+{
+  "architecture": "arm64",
+  "dependencies": "Python standard library only",
+  "example_command": "PYTHONPATH=src /opt/homebrew/bin/python3.11 examples/synthetic_e2e.py",
+  "example_exit_code": 0,
+  "exclusions": [
+    "Train-Ticket reserved 012\u2013279 raw files",
+    "GenTD26 raw data",
+    "Phase 4B and later"
+  ],
+  "fixture_sha256": "383d20a2cf57809e21fc1e1ef57ed15d78ebeb5e89c2ab1c4d7a88c0e8d7a7fc",
+  "implementation": "CPython",
+  "package_version": "0.4.0a0",
+  "phase3e_zip_sha256": "b387d2b876c2a144b24a93388d8c5c5d3161f7d56cedcb25c079902f1daa770f",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "property_seed": 4042026,
+  "python": "3.11.16",
+  "schema_version": "phase4a.v1",
+  "skipped": [
+    "Optional exploratory 000\u2013011 parity replay: no locally verified raw files"
+  ],
+  "test_command": "PYTHONPATH=src /opt/homebrew/bin/python3.11 -m unittest discover -s tests -v",
+  "test_exit_code": 0
+}

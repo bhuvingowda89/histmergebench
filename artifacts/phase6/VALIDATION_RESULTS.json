@@ -1,0 +1,20 @@
+{
+  "bound_violations": 0,
+  "case_method_rows": 547740,
+  "controlled_local_cases": 30,
+  "input_files_verified": 3343,
+  "planned_case_run_ids": 31276,
+  "primary_cases": 26800,
+  "primary_ci95": [
+    -0.11294776119403,
+    -0.10783582089552259
+  ],
+  "primary_effect": -0.11029850746268657,
+  "primary_sign_flip_p": 9.999000099990002e-05,
+  "resource_runs": 90,
+  "schema": "phase6.validation.v1",
+  "status": "COMPLETE",
+  "synthetic_cases": 3600,
+  "temporal_windows": 756,
+  "units_verified": 3217
+}

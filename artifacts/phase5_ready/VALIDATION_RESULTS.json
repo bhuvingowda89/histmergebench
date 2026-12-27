@@ -1,0 +1,30 @@
+{
+  "blockers": [
+    "Live Mac temporal and measured-local DEV probes could not bind localhost in the sandbox.",
+    "A matched resource DEV pair could not run because the local engine requires the same blocked socket bind.",
+    "End-to-end driver continuation with five artificial approval tokens remains unverified; no real approval was created."
+  ],
+  "final_raw_files_read": 0,
+  "final_seeds_executed": 0,
+  "freeze_sha256": "8678ce75832efa46b4a8eb706b3bfa9499bf148c335ed1f57e681e34b614a134",
+  "new_hash_approved": false,
+  "old_freeze_sha256": "7d4d43fdd7786ce73d3b087e25fca51da3543d61eff71a47d7d820ed2c62c0ea",
+  "old_hash_superseded": true,
+  "planned_cases": 31276,
+  "planned_counts": {
+    "primary_contract_cases": 26800,
+    "primary_method_rows_max": 482400,
+    "resource_runs": 90,
+    "secondary_contract_cases": 30,
+    "secondary_method_rows_max": 540,
+    "secondary_scenarios": 3,
+    "synthetic_contract_cases": 3600,
+    "synthetic_method_rows": 64800,
+    "synthetic_scenarios": 360,
+    "temporal_realizations": 84,
+    "temporal_window_lookback_cases": 756
+  },
+  "status": "BLOCKED",
+  "test_skips": 0,
+  "tests_passed": 61
+}

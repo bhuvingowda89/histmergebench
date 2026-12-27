@@ -1,0 +1,35 @@
+{
+  "fixed_matrix_cases": 10,
+  "float_samples": 40,
+  "histogram_samples": 41,
+  "migration_sample_times_ms": [
+    1699999880000,
+    1699999940000,
+    1700000000000
+  ],
+  "planned_method_cases": 180,
+  "protobuf_bytes": 5639,
+  "protobuf_sha256": "ad1af8a2188bcbb8d766db9182b093c12938820af830bcc1e1c25991a49c6b1d",
+  "resource_arms": [
+    "classic_aligned",
+    "custom_hetero",
+    "custom_uniform",
+    "exp1",
+    "exp2",
+    "exp3",
+    "exp4",
+    "exp_mixed_3_1",
+    "counter_200ms"
+  ],
+  "resource_replicate_input_sha256": {
+    "42": "2b6623a0ed65ef82535f6ca18878336732d97364df6d90c86d1b12d6b315a6e7",
+    "43": "9d4b1b7a51467c546cc9c1e8d08d9c3b70a5a62d9861bbbb907991162e46e76a",
+    "44": "0e9c271e5871b2d0c807b06e09ab9b2d9104aae69d8ae24f541fe0aa20f23bb9"
+  },
+  "series": 79,
+  "snappy_block_bytes": 1513,
+  "snappy_sha256": "a8200a14a93b79bb07e3bba0f7fa6108d5c1edbb98c61216b2ae5b98d9d77296",
+  "status": "SYNTHETIC_INPUTS_GENERATED_ONLY_NOT_INGESTED",
+  "timestamp_ms": 1700000000000,
+  "version": "phase4de.v1"
+}

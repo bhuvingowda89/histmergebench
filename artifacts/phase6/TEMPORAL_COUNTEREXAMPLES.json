@@ -1,0 +1,616 @@
+[
+  {
+    "case_id": "mig:custom_removed_boundary:2:310001:during:w120",
+    "coverage": {
+      "cardinality": 2,
+      "expected_source_count": 2,
+      "expected_source_ids": [
+        "s00",
+        "s01"
+      ],
+      "infos": [],
+      "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{\"epoch\":\"old\",\"src\":\"s00\"},\"value\":[1798264687,\"0.16666666666666666\"]},{\"metric\":{\"epoch\":\"old\",\"src\":\"s01\"},\"value\":[1798264687,\"0.16666666666666666\"]}]}}",
+      "reason": "COMPLETE",
+      "returned_source_count": 2,
+      "returned_source_ids": [
+        "s00",
+        "s01"
+      ],
+      "source_values": {
+        "s00": "0.16666666666666666",
+        "s01": "0.16666666666666666"
+      },
+      "warnings": []
+    },
+    "local_engine": {
+      "api_status": "success",
+      "case_id": "mig:custom_removed_boundary:2:310001:during:w120",
+      "engine_version": "3.17.0",
+      "expected_source_count": 2,
+      "http_status": 200,
+      "infos": [
+        "PromQL info: mismatched custom buckets were reconciled during subtraction (1:40)"
+      ],
+      "method_id": "source_local_rate_fraction",
+      "near_target": false,
+      "point_decision": "BREACH",
+      "query_id": "sum(histogram_fraction(-Inf, 0.2, rate(hmb_fh_custom_removed_boundary_2_310001[120s])) * histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[120s]))) / sum(histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[120s])))",
+      "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{},\"value\":[1798264687,\"0.37777777777777793\"]}]},\"infos\":[\"PromQL info: mismatched custom buckets were reconciled during subtraction (1:40)\"]}",
+      "reason": "COMPLETE",
+      "result_type": "vector",
+      "returned_cardinality": 1,
+      "returned_source_count": 2,
+      "source_ids": [
+        "s00",
+        "s01"
+      ],
+      "status": "VALUE",
+      "target": {
+        "denominator": 20,
+        "numerator": 19
+      },
+      "threshold_seconds": {
+        "denominator": 5,
+        "numerator": 1
+      },
+      "value": 0.37777777777777793,
+      "warnings": [],
+      "window_id": null
+    },
+    "membership": {
+      "definition": "latest cumulative sample per source/label epoch; represented event IDs in oracle window, not PromQL rate coverage",
+      "distinct_series": 2,
+      "duplicate_count": 0,
+      "expected": 40,
+      "missing_count": 0,
+      "observed": 40,
+      "reason": "COMPLETE"
+    },
+    "merge_first_rate": {
+      "coverage": {
+        "cardinality": 2,
+        "expected_source_count": 2,
+        "expected_source_ids": [
+          "s00",
+          "s01"
+        ],
+        "infos": [],
+        "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{\"epoch\":\"old\",\"src\":\"s00\"},\"value\":[1798264687,\"0.16666666666666666\"]},{\"metric\":{\"epoch\":\"old\",\"src\":\"s01\"},\"value\":[1798264687,\"0.16666666666666666\"]}]}}",
+        "reason": "COMPLETE",
+        "returned_source_count": 2,
+        "returned_source_ids": [
+          "s00",
+          "s01"
+        ],
+        "source_values": {
+          "s00": "0.16666666666666666",
+          "s01": "0.16666666666666666"
+        },
+        "warnings": []
+      },
+      "coverage_expression": "histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[120s]))",
+      "engine": {
+        "api_status": "success",
+        "case_id": "mig:custom_removed_boundary:2:310001:during:w120",
+        "engine_version": "3.17.0",
+        "expected_source_count": 2,
+        "http_status": 200,
+        "infos": [
+          "PromQL info: mismatched custom buckets were reconciled during subtraction (1:40)"
+        ],
+        "method_id": "merge_first_rate_fraction",
+        "near_target": false,
+        "point_decision": "BREACH",
+        "query_id": "histogram_fraction(-Inf, 0.2, sum(rate(hmb_fh_custom_removed_boundary_2_310001[120s])))",
+        "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{},\"value\":[1798264687,\"0.37777777777777793\"]}]},\"infos\":[\"PromQL info: mismatched custom buckets were reconciled during subtraction (1:40)\"]}",
+        "reason": "COMPLETE",
+        "result_type": "vector",
+        "returned_cardinality": 1,
+        "returned_source_count": 2,
+        "source_ids": [
+          "s00",
+          "s01"
+        ],
+        "status": "VALUE",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        },
+        "value": 0.37777777777777793,
+        "warnings": [],
+        "window_id": null
+      },
+      "expression": "histogram_fraction(-Inf, 0.2, sum(rate(hmb_fh_custom_removed_boundary_2_310001[120s])))",
+      "query_time_ms": 1798264687000
+    },
+    "oracle": {
+      "compliance": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "config_id": "default",
+      "contract_id": "temporal_t200ms_q0.95",
+      "dataset_id": "synthetic-temporal",
+      "input_fingerprint": "585f37cdf611dbf5b4bc3684903c90bca339ada56ed4a1ea81013a26f243ff0b",
+      "k": 40,
+      "n": 40,
+      "reason_code": "COMPLETE",
+      "role": "synthetic",
+      "scenario_id": "custom_removed_boundary",
+      "schema_version": "phase4ar1.v2",
+      "scope_id": "custom_removed_boundary:310001:2:during:w120",
+      "source_status": [
+        {
+          "source_id": "s00",
+          "status": "complete"
+        },
+        {
+          "source_id": "s01",
+          "status": "complete"
+        }
+      ],
+      "status": "PASS",
+      "target": {
+        "denominator": 20,
+        "numerator": 19
+      },
+      "threshold_seconds": {
+        "denominator": 5,
+        "numerator": 1
+      }
+    },
+    "sample_diagnostics": {
+      "s00": {
+        "has_rate_pair": true,
+        "intervals_seconds": [
+          30,
+          30,
+          30
+        ],
+        "max_sample_gap_seconds": 30,
+        "negative_delta_seen": false,
+        "observed_cumulative_deltas": [
+          5,
+          5,
+          5
+        ],
+        "samples_per_label_epoch": {
+          "old": 4
+        }
+      },
+      "s01": {
+        "has_rate_pair": true,
+        "intervals_seconds": [
+          30,
+          30,
+          30
+        ],
+        "max_sample_gap_seconds": 30,
+        "negative_delta_seen": false,
+        "observed_cumulative_deltas": [
+          5,
+          5,
+          5
+        ],
+        "samples_per_label_epoch": {
+          "old": 4
+        }
+      }
+    },
+    "selection_rule": "lexicographically first false-breach case, not chosen by effect size",
+    "unit_id": "mig:custom_removed_boundary:2:310001",
+    "unit_sha256": "51b4026b616ec14973409cd9bfe4a69ef677f00a7a6e6a58061ca0481c9ede15"
+  },
+  {
+    "case_id": "mig:custom_removed_boundary:2:310001:during:w180",
+    "coverage": {
+      "cardinality": 2,
+      "expected_source_count": 2,
+      "expected_source_ids": [
+        "s00",
+        "s01"
+      ],
+      "infos": [],
+      "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{\"epoch\":\"old\",\"src\":\"s00\"},\"value\":[1798264687,\"0.16666666666666666\"]},{\"metric\":{\"epoch\":\"old\",\"src\":\"s01\"},\"value\":[1798264687,\"0.16666666666666666\"]}]}}",
+      "reason": "COMPLETE",
+      "returned_source_count": 2,
+      "returned_source_ids": [
+        "s00",
+        "s01"
+      ],
+      "source_values": {
+        "s00": "0.16666666666666666",
+        "s01": "0.16666666666666666"
+      },
+      "warnings": []
+    },
+    "local_engine": {
+      "api_status": "success",
+      "case_id": "mig:custom_removed_boundary:2:310001:during:w180",
+      "engine_version": "3.17.0",
+      "expected_source_count": 2,
+      "http_status": 200,
+      "infos": [
+        "PromQL info: mismatched custom buckets were reconciled during subtraction (1:40)"
+      ],
+      "method_id": "source_local_rate_fraction",
+      "near_target": false,
+      "point_decision": "BREACH",
+      "query_id": "sum(histogram_fraction(-Inf, 0.2, rate(hmb_fh_custom_removed_boundary_2_310001[180s])) * histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[180s]))) / sum(histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[180s])))",
+      "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{},\"value\":[1798264687,\"0.42666666666666675\"]}]},\"infos\":[\"PromQL info: mismatched custom buckets were reconciled during subtraction (1:40)\"]}",
+      "reason": "COMPLETE",
+      "result_type": "vector",
+      "returned_cardinality": 1,
+      "returned_source_count": 2,
+      "source_ids": [
+        "s00",
+        "s01"
+      ],
+      "status": "VALUE",
+      "target": {
+        "denominator": 20,
+        "numerator": 19
+      },
+      "threshold_seconds": {
+        "denominator": 5,
+        "numerator": 1
+      },
+      "value": 0.42666666666666675,
+      "warnings": [],
+      "window_id": null
+    },
+    "membership": {
+      "definition": "latest cumulative sample per source/label epoch; represented event IDs in oracle window, not PromQL rate coverage",
+      "distinct_series": 2,
+      "duplicate_count": 0,
+      "expected": 60,
+      "missing_count": 0,
+      "observed": 60,
+      "reason": "COMPLETE"
+    },
+    "merge_first_rate": {
+      "coverage": {
+        "cardinality": 2,
+        "expected_source_count": 2,
+        "expected_source_ids": [
+          "s00",
+          "s01"
+        ],
+        "infos": [],
+        "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{\"epoch\":\"old\",\"src\":\"s00\"},\"value\":[1798264687,\"0.16666666666666666\"]},{\"metric\":{\"epoch\":\"old\",\"src\":\"s01\"},\"value\":[1798264687,\"0.16666666666666666\"]}]}}",
+        "reason": "COMPLETE",
+        "returned_source_count": 2,
+        "returned_source_ids": [
+          "s00",
+          "s01"
+        ],
+        "source_values": {
+          "s00": "0.16666666666666666",
+          "s01": "0.16666666666666666"
+        },
+        "warnings": []
+      },
+      "coverage_expression": "histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[180s]))",
+      "engine": {
+        "api_status": "success",
+        "case_id": "mig:custom_removed_boundary:2:310001:during:w180",
+        "engine_version": "3.17.0",
+        "expected_source_count": 2,
+        "http_status": 200,
+        "infos": [
+          "PromQL info: mismatched custom buckets were reconciled during subtraction (1:40)"
+        ],
+        "method_id": "merge_first_rate_fraction",
+        "near_target": false,
+        "point_decision": "BREACH",
+        "query_id": "histogram_fraction(-Inf, 0.2, sum(rate(hmb_fh_custom_removed_boundary_2_310001[180s])))",
+        "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{},\"value\":[1798264687,\"0.42666666666666675\"]}]},\"infos\":[\"PromQL info: mismatched custom buckets were reconciled during subtraction (1:40)\"]}",
+        "reason": "COMPLETE",
+        "result_type": "vector",
+        "returned_cardinality": 1,
+        "returned_source_count": 2,
+        "source_ids": [
+          "s00",
+          "s01"
+        ],
+        "status": "VALUE",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        },
+        "value": 0.42666666666666675,
+        "warnings": [],
+        "window_id": null
+      },
+      "expression": "histogram_fraction(-Inf, 0.2, sum(rate(hmb_fh_custom_removed_boundary_2_310001[180s])))",
+      "query_time_ms": 1798264687000
+    },
+    "oracle": {
+      "compliance": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "config_id": "default",
+      "contract_id": "temporal_t200ms_q0.95",
+      "dataset_id": "synthetic-temporal",
+      "input_fingerprint": "c65a3de8cc294f93dbf4b7f6079ccb65efa642a6d1ea31ef1d3eae3b17695dc1",
+      "k": 60,
+      "n": 60,
+      "reason_code": "COMPLETE",
+      "role": "synthetic",
+      "scenario_id": "custom_removed_boundary",
+      "schema_version": "phase4ar1.v2",
+      "scope_id": "custom_removed_boundary:310001:2:during:w180",
+      "source_status": [
+        {
+          "source_id": "s00",
+          "status": "complete"
+        },
+        {
+          "source_id": "s01",
+          "status": "complete"
+        }
+      ],
+      "status": "PASS",
+      "target": {
+        "denominator": 20,
+        "numerator": 19
+      },
+      "threshold_seconds": {
+        "denominator": 5,
+        "numerator": 1
+      }
+    },
+    "sample_diagnostics": {
+      "s00": {
+        "has_rate_pair": true,
+        "intervals_seconds": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "max_sample_gap_seconds": 30,
+        "negative_delta_seen": false,
+        "observed_cumulative_deltas": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "samples_per_label_epoch": {
+          "old": 6
+        }
+      },
+      "s01": {
+        "has_rate_pair": true,
+        "intervals_seconds": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        "max_sample_gap_seconds": 30,
+        "negative_delta_seen": false,
+        "observed_cumulative_deltas": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "samples_per_label_epoch": {
+          "old": 6
+        }
+      }
+    },
+    "selection_rule": "lexicographically first false-breach case, not chosen by effect size",
+    "unit_id": "mig:custom_removed_boundary:2:310001",
+    "unit_sha256": "51b4026b616ec14973409cd9bfe4a69ef677f00a7a6e6a58061ca0481c9ede15"
+  },
+  {
+    "case_id": "mig:custom_removed_boundary:2:310001:during:w60",
+    "coverage": {
+      "cardinality": 2,
+      "expected_source_count": 2,
+      "expected_source_ids": [
+        "s00",
+        "s01"
+      ],
+      "infos": [],
+      "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{\"epoch\":\"old\",\"src\":\"s00\"},\"value\":[1798264687,\"0.16666666666666666\"]},{\"metric\":{\"epoch\":\"old\",\"src\":\"s01\"},\"value\":[1798264687,\"0.16666666666666666\"]}]}}",
+      "reason": "COMPLETE",
+      "returned_source_count": 2,
+      "returned_source_ids": [
+        "s00",
+        "s01"
+      ],
+      "source_values": {
+        "s00": "0.16666666666666666",
+        "s01": "0.16666666666666666"
+      },
+      "warnings": []
+    },
+    "local_engine": {
+      "api_status": "success",
+      "case_id": "mig:custom_removed_boundary:2:310001:during:w60",
+      "engine_version": "3.17.0",
+      "expected_source_count": 2,
+      "http_status": 200,
+      "infos": [],
+      "method_id": "source_local_rate_fraction",
+      "near_target": false,
+      "point_decision": "BREACH",
+      "query_id": "sum(histogram_fraction(-Inf, 0.2, rate(hmb_fh_custom_removed_boundary_2_310001[60s])) * histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[60s]))) / sum(histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[60s])))",
+      "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{},\"value\":[1798264687,\"0.5000000000000001\"]}]}}",
+      "reason": "COMPLETE",
+      "result_type": "vector",
+      "returned_cardinality": 1,
+      "returned_source_count": 2,
+      "source_ids": [
+        "s00",
+        "s01"
+      ],
+      "status": "VALUE",
+      "target": {
+        "denominator": 20,
+        "numerator": 19
+      },
+      "threshold_seconds": {
+        "denominator": 5,
+        "numerator": 1
+      },
+      "value": 0.5000000000000001,
+      "warnings": [],
+      "window_id": null
+    },
+    "membership": {
+      "definition": "latest cumulative sample per source/label epoch; represented event IDs in oracle window, not PromQL rate coverage",
+      "distinct_series": 2,
+      "duplicate_count": 0,
+      "expected": 20,
+      "missing_count": 0,
+      "observed": 20,
+      "reason": "COMPLETE"
+    },
+    "merge_first_rate": {
+      "coverage": {
+        "cardinality": 2,
+        "expected_source_count": 2,
+        "expected_source_ids": [
+          "s00",
+          "s01"
+        ],
+        "infos": [],
+        "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{\"epoch\":\"old\",\"src\":\"s00\"},\"value\":[1798264687,\"0.16666666666666666\"]},{\"metric\":{\"epoch\":\"old\",\"src\":\"s01\"},\"value\":[1798264687,\"0.16666666666666666\"]}]}}",
+        "reason": "COMPLETE",
+        "returned_source_count": 2,
+        "returned_source_ids": [
+          "s00",
+          "s01"
+        ],
+        "source_values": {
+          "s00": "0.16666666666666666",
+          "s01": "0.16666666666666666"
+        },
+        "warnings": []
+      },
+      "coverage_expression": "histogram_count(rate(hmb_fh_custom_removed_boundary_2_310001[60s]))",
+      "engine": {
+        "api_status": "success",
+        "case_id": "mig:custom_removed_boundary:2:310001:during:w60",
+        "engine_version": "3.17.0",
+        "expected_source_count": 2,
+        "http_status": 200,
+        "infos": [],
+        "method_id": "merge_first_rate_fraction",
+        "near_target": false,
+        "point_decision": "BREACH",
+        "query_id": "histogram_fraction(-Inf, 0.2, sum(rate(hmb_fh_custom_removed_boundary_2_310001[60s])))",
+        "raw_response": "{\"status\":\"success\",\"data\":{\"resultType\":\"vector\",\"result\":[{\"metric\":{},\"value\":[1798264687,\"0.5000000000000001\"]}]}}",
+        "reason": "COMPLETE",
+        "result_type": "vector",
+        "returned_cardinality": 1,
+        "returned_source_count": 2,
+        "source_ids": [
+          "s00",
+          "s01"
+        ],
+        "status": "VALUE",
+        "target": {
+          "denominator": 20,
+          "numerator": 19
+        },
+        "threshold_seconds": {
+          "denominator": 5,
+          "numerator": 1
+        },
+        "value": 0.5000000000000001,
+        "warnings": [],
+        "window_id": null
+      },
+      "expression": "histogram_fraction(-Inf, 0.2, sum(rate(hmb_fh_custom_removed_boundary_2_310001[60s])))",
+      "query_time_ms": 1798264687000
+    },
+    "oracle": {
+      "compliance": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "config_id": "default",
+      "contract_id": "temporal_t200ms_q0.95",
+      "dataset_id": "synthetic-temporal",
+      "input_fingerprint": "d10332f926a06c2ef973f7e59a5d665e7cfe8886bbcecc633a4d1994cc4d75a3",
+      "k": 20,
+      "n": 20,
+      "reason_code": "COMPLETE",
+      "role": "synthetic",
+      "scenario_id": "custom_removed_boundary",
+      "schema_version": "phase4ar1.v2",
+      "scope_id": "custom_removed_boundary:310001:2:during:w60",
+      "source_status": [
+        {
+          "source_id": "s00",
+          "status": "complete"
+        },
+        {
+          "source_id": "s01",
+          "status": "complete"
+        }
+      ],
+      "status": "PASS",
+      "target": {
+        "denominator": 20,
+        "numerator": 19
+      },
+      "threshold_seconds": {
+        "denominator": 5,
+        "numerator": 1
+      }
+    },
+    "sample_diagnostics": {
+      "s00": {
+        "has_rate_pair": true,
+        "intervals_seconds": [
+          30
+        ],
+        "max_sample_gap_seconds": 30,
+        "negative_delta_seen": false,
+        "observed_cumulative_deltas": [
+          5
+        ],
+        "samples_per_label_epoch": {
+          "old": 2
+        }
+      },
+      "s01": {
+        "has_rate_pair": true,
+        "intervals_seconds": [
+          30
+        ],
+        "max_sample_gap_seconds": 30,
+        "negative_delta_seen": false,
+        "observed_cumulative_deltas": [
+          5
+        ],
+        "samples_per_label_epoch": {
+          "old": 2
+        }
+      }
+    },
+    "selection_rule": "lexicographically first false-breach case, not chosen by effect size",
+    "unit_id": "mig:custom_removed_boundary:2:310001",
+    "unit_sha256": "51b4026b616ec14973409cd9bfe4a69ef677f00a7a6e6a58061ca0481c9ede15"
+  }
+]

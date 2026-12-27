@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="555" viewBox="0 0 1150 555">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#17253b} .title{font-size:22px;font-weight:700}.label{font-size:13px}.small{font-size:11px}.axis{stroke:#43536b;stroke-width:1}.grid{stroke:#dce4ed;stroke-width:1}</style>
+<text x="42" y="38" class="title">Primary bounds: precision versus decision availability</text>
+<line x1="85" y1="75" x2="85" y2="465" class="grid" />
+<line x1="85" y1="465" x2="1025" y2="465" class="grid" />
+<text x="85" y="483" class="small" text-anchor="middle" >0.00</text>
+<text x="75" y="469" class="small" text-anchor="end" >0.00</text>
+<line x1="320.0" y1="75" x2="320.0" y2="465" class="grid" />
+<line x1="85" y1="367.5" x2="1025" y2="367.5" class="grid" />
+<text x="320.0" y="483" class="small" text-anchor="middle" >0.25</text>
+<text x="75" y="371.5" class="small" text-anchor="end" >0.25</text>
+<line x1="555.0" y1="75" x2="555.0" y2="465" class="grid" />
+<line x1="85" y1="270.0" x2="1025" y2="270.0" class="grid" />
+<text x="555.0" y="483" class="small" text-anchor="middle" >0.50</text>
+<text x="75" y="274.0" class="small" text-anchor="end" >0.50</text>
+<line x1="790.0" y1="75" x2="790.0" y2="465" class="grid" />
+<line x1="85" y1="172.5" x2="1025" y2="172.5" class="grid" />
+<text x="790.0" y="483" class="small" text-anchor="middle" >0.75</text>
+<text x="75" y="176.5" class="small" text-anchor="end" >0.75</text>
+<line x1="1025" y1="75" x2="1025" y2="465" class="grid" />
+<line x1="85" y1="75" x2="1025" y2="75" class="grid" />
+<text x="1025" y="483" class="small" text-anchor="middle" >1.00</text>
+<text x="75" y="79" class="small" text-anchor="end" >1.00</text>
+<text x="555.0" y="510" class="label" text-anchor="middle" >Mean valid bound width (compliance fraction)</text>
+<text x="34" y="270" class="label" text-anchor="start" transform="rotate(-90 34 270)">Bound decision coverage</text>
+<circle cx="85.0" cy="75.0" r="5" fill="#596d98" />
+<text x="92.0" y="68.0" class="small" text-anchor="start" >aligned classic</text>
+<circle cx="85.0" cy="387.0" r="5" fill="#596d98" />
+<text x="92.0" y="380.0" class="small" text-anchor="start" >counter 200 ms</text>
+<circle cx="142.10289552238885" cy="177.09850746268654" r="5" fill="#087a83" />
+<text x="149.10289552238885" y="170.09850746268654" class="small" text-anchor="start" >hetero local</text>
+<circle cx="300.67844029850926" cy="228.93358208955226" r="5" fill="#d06a44" />
+<text x="307.67844029850926" y="221.93358208955226" class="small" text-anchor="start" >hetero merge</text>
+<circle cx="154.18224626866072" cy="146.94626865671643" r="5" fill="#087a83" />
+<circle cx="181.1335895522414" cy="148.03768656716414" r="5" fill="#087a83" />
+<circle cx="327.5992686567221" cy="190.2828358208955" r="5" fill="#d06a44" />
+<circle cx="110.88051492537254" cy="139.320895522388" r="5" fill="#087a83" />
+<circle cx="110.88051492537254" cy="139.320895522388" r="5" fill="#d06a44" />
+<circle cx="327.5992686567221" cy="190.2828358208955" r="5" fill="#087a83" />
+<circle cx="327.5992686567221" cy="190.2828358208955" r="5" fill="#d06a44" />
+<circle cx="174.60199253731508" cy="183.15223880597017" r="5" fill="#087a83" />
+<circle cx="174.60199253731508" cy="183.15223880597017" r="5" fill="#d06a44" />
+<circle cx="144.61879850746482" cy="128.13022388059704" r="5" fill="#087a83" />
+<circle cx="144.61879850746482" cy="128.13022388059704" r="5" fill="#d06a44" />
+<circle cx="105.05286567163837" cy="101.31044776119404" r="5" fill="#087a83" />
+<circle cx="105.05286567163837" cy="101.31044776119404" r="5" fill="#d06a44" />
+<circle cx="740" cy="60" r="5" fill="#087a83" />
+<text x="752" y="64" class="small" text-anchor="start" >local</text>
+<circle cx="845" cy="60" r="5" fill="#d06a44" />
+<text x="857" y="64" class="small" text-anchor="start" >merge</text>
+<circle cx="950" cy="60" r="5" fill="#596d98" />
+<text x="962" y="64" class="small" text-anchor="start" >control</text>
+<text x="42" y="533" class="small">One point per method across 26,800 cases. Bound containment was audited separately.</text>
+</svg>

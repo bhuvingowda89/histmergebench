@@ -1,0 +1,13 @@
+{
+  "contracts": 30,
+  "domain": "controlled measured Mac service, not an external production trace",
+  "method_rows": 540,
+  "oracle_classes": {
+    "BREACH": 6,
+    "PASS": 24
+  },
+  "per_request_latencies_exported": false,
+  "realizations": 3,
+  "requests_per_realization": 400,
+  "schema": "phase6.local.v1"
+}

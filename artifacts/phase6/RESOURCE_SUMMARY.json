@@ -1,0 +1,20 @@
+{
+  "bound_violations": 0,
+  "diagnostic_cells": 1800,
+  "diagnostic_status": {
+    "UNSUPPORTED_THRESHOLD": 160,
+    "VALUE": 1640
+  },
+  "first_query_caveat": "first observed query, not proven cache-cold",
+  "matched_block_pairs": 80,
+  "matched_groups": 10,
+  "measured_repeats_per_order": 30,
+  "model_count_bound_checks": 1600,
+  "native_local_order_runs": 70,
+  "runs": 90,
+  "schema": "phase6.resource.v1",
+  "storage_caveat": "live block and logical snapshot bytes are distinct; no disk double-count",
+  "timing_clarification": "frozen code executes 30 local repeats; config value 10 is stale metadata",
+  "timing_csv_rows": 5670,
+  "warmups_per_order": 5
+}

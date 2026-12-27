@@ -1,0 +1,26 @@
+{
+  "actual_archive_sha256": null,
+  "binary_status": "BLOCKED_ARCHIVE_ABSENT",
+  "commands": [
+    "PYTHONPATH=src:. python3.11 -m unittest discover -s tests -v",
+    "PYTHONPATH=src:. python3.11 -m scripts.generate_phase4de_preflight",
+    "PYTHONPATH=src:. python3.11 -m scripts.generate_phase4de_migration_plan",
+    "python3.11 scripts/prepare_phase4de_binary.py --archive prometheus-3.17.0.darwin-arm64.tar.gz",
+    "PYTHONPATH=src:. python3.11 scripts/run_phase4de_engine.py --prometheus /private/tmp/hmb-prometheus-3.17.0-darwin-arm64/prometheus --promtool /private/tmp/hmb-prometheus-3.17.0-darwin-arm64/promtool",
+    "PYTHONPATH=src:. python3.11 scripts/run_phase4de_resources.py --prometheus /private/tmp/hmb-prometheus-3.17.0-darwin-arm64/prometheus"
+  ],
+  "host_prometheus_release": "3.17.0",
+  "loopback_status": "BLOCKED_BIND_EPERM",
+  "machine": "arm64",
+  "observed_revision": null,
+  "observed_version": null,
+  "official_archive_sha256": "9b104a44c145964e774e03a846a81a7021afc2647410a8d486119ca72e8523df",
+  "official_archive_url": "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.darwin-arm64.tar.gz",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "probe_artifact": "artifacts/phase4de/BLOCKER_PROBES.json",
+  "prometheus_executable_sha256": null,
+  "promtool_executable_sha256": null,
+  "psutil": "7.2.2",
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "required_revision": "09044a3c117f4690a75518ae0ef591a9c7181939"
+}

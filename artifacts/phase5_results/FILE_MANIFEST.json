@@ -1,0 +1,680 @@
+{
+  "files": [
+    {
+      "bytes": 2056,
+      "path": "artifacts/phase4de_completion/ENVIRONMENT.json",
+      "sha256": "6e1031efac8d2fb89ecf65a90d82fdb48f6f09a4ef5d1dce0a0e6e1405caa2ef"
+    },
+    {
+      "bytes": 5747717,
+      "path": "artifacts/phase4fh/EXECUTION_PLAN.json",
+      "sha256": "c4fa157f4db58e1bc5cf164ffde5cc680c2c002102fc314867be3cb23c46fd10"
+    },
+    {
+      "bytes": 13039,
+      "path": "artifacts/phase4fh/FREEZE_MANIFEST.json",
+      "sha256": "8678ce75832efa46b4a8eb706b3bfa9499bf148c335ed1f57e681e34b614a134"
+    },
+    {
+      "bytes": 65,
+      "path": "artifacts/phase4fh/FREEZE_MANIFEST.sha256",
+      "sha256": "cf3bdb932fa08492bc5b8bcaffadb29db866e46d9bb21b158569b042184960a7"
+    },
+    {
+      "bytes": 48001,
+      "path": "artifacts/phase4fh/SOURCE_MANIFEST.json",
+      "sha256": "64a9b6bfe01f4c56b0b65ea3408d34c77bf927336180b7e613ba1787c278df7c"
+    },
+    {
+      "bytes": 688243,
+      "path": "artifacts/phase5_results/FILE_INDEX.json",
+      "sha256": "024151f38ff91af738613c524f5abedf77f05ffe537590c5ab48770f46c3ff65"
+    },
+    {
+      "bytes": 446,
+      "path": "artifacts/phase5_results/OMISSIONS.json",
+      "sha256": "382a94a130034bb223b19d40714647653bea98c7ba70321eb63249fc0a95f297"
+    },
+    {
+      "bytes": 7810,
+      "path": "artifacts/phase5_results/RESULTS_SUMMARY.json",
+      "sha256": "19e5008334edb6548e9c2940c42d16371da4304086ffb010e471843d0ced1fab"
+    },
+    {
+      "bytes": 1883,
+      "path": "artifacts/phase5_results/VALIDATION_REPORT.md",
+      "sha256": "343e934d2b5609a2e3628571dadb0d6620a7c774749b07d50e2dd8273d6310b1"
+    },
+    {
+      "bytes": 376,
+      "path": "artifacts/phase5_runs/phase5-final-v1/DOMAIN_CONTEXT.json",
+      "sha256": "4a7a44b1f974acf19d058e990c1ace34bcb0a9f5cb1a7bfda6d59b77934f8369"
+    },
+    {
+      "bytes": 499,
+      "path": "artifacts/phase5_runs/phase5-final-v1/DOMAIN_STATUS.json",
+      "sha256": "775ba36ae3df717f40107142c59423b450fab2951a71753746cb37d7b6afa784"
+    },
+    {
+      "bytes": 248083,
+      "path": "artifacts/phase5_runs/phase5-final-v1/PRIMARY_ANALYSIS.json",
+      "sha256": "76ed1b14d8615f05122e6cd1e25a0b6e23e335a0c4221552c14a5e5aad21da57"
+    },
+    {
+      "bytes": 1168905,
+      "path": "artifacts/phase5_runs/phase5-final-v1/primary/DOMAIN_LEDGER.json",
+      "sha256": "3b245492f68ce9c4d69f5b06ceba27aee9fcae4d9d294409a173902418e38f8a"
+    },
+    {
+      "bytes": 2015,
+      "path": "artifacts/phase5_runs/phase5-final-v1/primary/DOMAIN_RUN_LOG.txt",
+      "sha256": "df916405bc507b2e99b1c832222044fe2bb5edc2a6b5b9e3dff3c01a3dabacc9"
+    },
+    {
+      "bytes": 737259,
+      "path": "artifacts/phase5_runs/phase5-final-v1/primary/EXPECTED_UNITS.json",
+      "sha256": "5fe8b1e7800e1937746dae5f5dbe5f5fa68aa99f0690f4171a1299c9c5582181"
+    },
+    {
+      "bytes": 3224,
+      "path": "artifacts/phase5_runs/phase5-final-v1/primary/RUN_CONTEXT.json",
+      "sha256": "2035b590b6faf56b4f6d501f2e57e7f08f79c498ff7a4576f9f845e72697b28f"
+    },
+    {
+      "bytes": 574293,
+      "path": "artifacts/phase5_runs/phase5-final-v1/primary/RUN_MANIFEST.json",
+      "sha256": "b800d805013b0bba42b043b81f067d28c1a34bb89775251facfaae6dab04040c"
+    },
+    {
+      "bytes": 23999,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/DOMAIN_LEDGER.json",
+      "sha256": "e320c5979a4e5df6889c7af3a3de6a6321390fd46d5f0a5a2f109e49a1dcba90"
+    },
+    {
+      "bytes": 94,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/DOMAIN_RUN_LOG.txt",
+      "sha256": "16625e118a3e9fb66dc21b7c7289895360e923e6ad4ee351f98325b6082c73c4"
+    },
+    {
+      "bytes": 7160,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/EXPECTED_UNITS.json",
+      "sha256": "b49d77265a59d4e3d788e910add246ae4178813a50f46ea13a0a48aba97e3f56"
+    },
+    {
+      "bytes": 398906,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/QUERY_TIMINGS.csv",
+      "sha256": "0edacd65bc998a6781b246ed2b1db36d61b937fff9ad757cf9b239d4c5a2fb44"
+    },
+    {
+      "bytes": 2606193,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/RESOURCE_RESULTS.json",
+      "sha256": "43c330dbcefee7805762dbe10a810f417ed452e55df2ff947d4e9085e5102a61"
+    },
+    {
+      "bytes": 207,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_near_threshold_mixed_420001.json",
+      "sha256": "f2e3802971119595034f75fa3c58b24bcdfae6a0323f0d3d0ebd3423a46d9dee"
+    },
+    {
+      "bytes": 207,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_near_threshold_mixed_420002.json",
+      "sha256": "425c7af6d06359a8bd3d3e3f5bac25915ad7876907b0b2182dc7d6c999492d38"
+    },
+    {
+      "bytes": 207,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_near_threshold_mixed_420003.json",
+      "sha256": "42d6540d2d4be1628671a7ecbd4c6026eb1ca6cc840a64b82f296c707543d550"
+    },
+    {
+      "bytes": 207,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_near_threshold_mixed_420004.json",
+      "sha256": "255a5df3ae00c51fe059cb90d9640170e0a6ed6467720278e4f7fc993bf7a764"
+    },
+    {
+      "bytes": 207,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_near_threshold_mixed_420005.json",
+      "sha256": "b7151971119e02fcb9972c6699459e155096a6a9ec0cfb777d37f853edeca6be"
+    },
+    {
+      "bytes": 193,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_smooth_420001.json",
+      "sha256": "d75136267f7b8c1a16cfb27c1fe0be4454233198b62b1bdb9dd45743297cc324"
+    },
+    {
+      "bytes": 193,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_smooth_420002.json",
+      "sha256": "bfc29b32a1e2cc4dd3c3e334a161794f4f823cd60838df707ed3793950edd28b"
+    },
+    {
+      "bytes": 193,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_smooth_420003.json",
+      "sha256": "a625d362185ddcf3528c71abc87bf0e1becbfaf54f19ce114b2345946015662d"
+    },
+    {
+      "bytes": 193,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_smooth_420004.json",
+      "sha256": "0e06725d15c94bf2472bae7e575588205d653afa9ecb0466d1ee3a251a9b54ba"
+    },
+    {
+      "bytes": 193,
+      "path": "artifacts/phase5_runs/phase5-final-v1/resource/schedule_smooth_420005.json",
+      "sha256": "cc7bbf00ea56a10b67819533837d4f644bc41da4174cdcb9b6ad605f091b8553"
+    },
+    {
+      "bytes": 2314,
+      "path": "artifacts/phase5_runs/phase5-final-v1/secondary/DOMAIN_LEDGER.json",
+      "sha256": "895404a7e9eda9c04d1f2fe85c16fe8b6cd24894ec445259e104b7a131f9c0b9"
+    },
+    {
+      "bytes": 238,
+      "path": "artifacts/phase5_runs/phase5-final-v1/secondary/DOMAIN_RUN_LOG.txt",
+      "sha256": "a096ab512cfa3b383172fe6a393582f073d80cb3f02dbfdad68ba0177f448719"
+    },
+    {
+      "bytes": 1638,
+      "path": "artifacts/phase5_runs/phase5-final-v1/secondary/EXPECTED_UNITS.json",
+      "sha256": "0539f58651c8a4a33c095aad967df17e7046a1cbb79372bba2b5fabe49c29299"
+    },
+    {
+      "bytes": 252,
+      "path": "artifacts/phase5_runs/phase5-final-v1/secondary/SECONDARY_SUMMARY.json",
+      "sha256": "49bacdf300217b58a792d99a72a82fa868f6dcc6f27f156f46b23ea27f159821"
+    },
+    {
+      "bytes": 238531,
+      "path": "artifacts/phase5_runs/phase5-final-v1/secondary/secondary__local__510001.json",
+      "sha256": "cacfe344a8a0888ebfbd51655eaf9042f91eae0f886888438f27fac081679ba8"
+    },
+    {
+      "bytes": 239003,
+      "path": "artifacts/phase5_runs/phase5-final-v1/secondary/secondary__local__510002.json",
+      "sha256": "06b4147af8783fc40d735eb15bf31cb0cc0eab40bb068be9b2c0c07db347d920"
+    },
+    {
+      "bytes": 238951,
+      "path": "artifacts/phase5_runs/phase5-final-v1/secondary/secondary__local__510003.json",
+      "sha256": "f5cda1daeff5e98a974a8c3a0b23e4039645611c504ac710aabb3a8aca777224"
+    },
+    {
+      "bytes": 282544,
+      "path": "artifacts/phase5_runs/phase5-final-v1/synthetic/DOMAIN_LEDGER.json",
+      "sha256": "9f1481b53da2eff74bb2ec92b0b96d3a7c5233949677b02631bad7642f5ac01c"
+    },
+    {
+      "bytes": 106,
+      "path": "artifacts/phase5_runs/phase5-final-v1/synthetic/DOMAIN_RUN_LOG.txt",
+      "sha256": "184f429558045dac4334b221bce65695165d0cc27fc065baa0c1bcf6b01172af"
+    },
+    {
+      "bytes": 213111,
+      "path": "artifacts/phase5_runs/phase5-final-v1/synthetic/EXPECTED_UNITS.json",
+      "sha256": "cd7653abc11ead22d00f6b26431d3bebc20d1a1af1382ec0dbfdabd25c84e37f"
+    },
+    {
+      "bytes": 118,
+      "path": "artifacts/phase5_runs/phase5-final-v1/synthetic/SYNTHETIC_SUMMARY.json",
+      "sha256": "02ecb78a25526699e3f4ba63ea5b61f1bb7f1a63e003cb991a86b93a20f536e9"
+    },
+    {
+      "bytes": 52329,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/DOMAIN_LEDGER.json",
+      "sha256": "5e146f6254eaff290562548b1dc9f533204f0eef2f2fb0d6ff3e1097d05ee28b"
+    },
+    {
+      "bytes": 37,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/DOMAIN_RUN_LOG.txt",
+      "sha256": "fa5abb566d5f2cf2d7a1527c74b141de7855a044d5b75ffde6de85c6c848270c"
+    },
+    {
+      "bytes": 36788,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/EXPECTED_UNITS.json",
+      "sha256": "548ff1bbc8819a1318de963be1f0ff7a027a24d88551a2591d7d672fba426f8e"
+    },
+    {
+      "bytes": 185,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/TEMPORAL_SUMMARY.json",
+      "sha256": "32b3fe76fe61b7437d365b38556171865c90d563c218e7f8df74f84211b51a89"
+    },
+    {
+      "bytes": 65781,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__classic_native_coexist__2__310001.json",
+      "sha256": "bd18bf9304527af5e6de6f1ac012123259579bf3308cfd6e56b1fd486bf87d6c"
+    },
+    {
+      "bytes": 65781,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__classic_native_coexist__2__310002.json",
+      "sha256": "f130c57ce0c4aaf9238fe27fee8c50a5733227da48bff7e3c7d110da84b00420"
+    },
+    {
+      "bytes": 65781,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__classic_native_coexist__2__310003.json",
+      "sha256": "86d98bea1fa6b5fc53b7f878406383db6a2d0846c9221f81ce4712dc5ab14c86"
+    },
+    {
+      "bytes": 87249,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__classic_native_coexist__8__310001.json",
+      "sha256": "a62635f993d393318e1ef995fee4eb270f40e0117c7b86ccc97619de8e91c482"
+    },
+    {
+      "bytes": 87249,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__classic_native_coexist__8__310002.json",
+      "sha256": "e86e3c8c9cf56ba59297188d067f1f05cf23a4172cad7d8d0472cbe853389010"
+    },
+    {
+      "bytes": 87249,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__classic_native_coexist__8__310003.json",
+      "sha256": "061c3e5faba54e6b70e49d8e002500e2aaa7d08d6f6331968e676df004cde411"
+    },
+    {
+      "bytes": 98525,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__complete_empty__2__310001.json",
+      "sha256": "ade55bb2789b0ae22e165890a09da8e5c8a47b2d57a70ed3d0c6734fa92f4081"
+    },
+    {
+      "bytes": 98525,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__complete_empty__2__310002.json",
+      "sha256": "b69af1e9fc0017d1ec5c1dc7d99be9590f811757aecaf51646702c1b82397d79"
+    },
+    {
+      "bytes": 98525,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__complete_empty__2__310003.json",
+      "sha256": "f9fb59cfef66cf137e933c910b4e7c2a809c91e46559d2232e9f9e91d8665659"
+    },
+    {
+      "bytes": 138454,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__complete_empty__8__310001.json",
+      "sha256": "ddffc26d57046f2bf3c6ffa57c6f11663ec27e62db84203e23a07cbf7c2443d6"
+    },
+    {
+      "bytes": 138454,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__complete_empty__8__310002.json",
+      "sha256": "049d18a9e8a6d38611b4b9bbb283c88045e9973126d9613cc9471e50be6d62d3"
+    },
+    {
+      "bytes": 138454,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__complete_empty__8__310003.json",
+      "sha256": "e14ebcc1e7793b12bd609ba496437fbab7001f6e1e37375e358931a654b216e9"
+    },
+    {
+      "bytes": 105143,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__custom_removed_boundary__2__310001.json",
+      "sha256": "51b4026b616ec14973409cd9bfe4a69ef677f00a7a6e6a58061ca0481c9ede15"
+    },
+    {
+      "bytes": 105037,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__custom_removed_boundary__2__310002.json",
+      "sha256": "013f716648a92fba30f26574f3ba9deded632e814d774be9bd013eef84ed4cd9"
+    },
+    {
+      "bytes": 105127,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__custom_removed_boundary__2__310003.json",
+      "sha256": "53018bd249a36f2fb41a6a20f5b1660945b910f31ec2db8c9297a555902dd763"
+    },
+    {
+      "bytes": 145927,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__custom_removed_boundary__8__310001.json",
+      "sha256": "3bafaecdbf48dd1091159b2273aa5d80241d535b3a7bf44742ea6ee35fba9fb6"
+    },
+    {
+      "bytes": 145957,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__custom_removed_boundary__8__310002.json",
+      "sha256": "bb82741ade5145e89dcd9b83fbf45edc8bde705d1f5b036b038ce191cab2a6b5"
+    },
+    {
+      "bytes": 145927,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__custom_removed_boundary__8__310003.json",
+      "sha256": "f5d95bd9cd8d28fb977070f33b8f742525b4f742485fcb848c1955e51481fb19"
+    },
+    {
+      "bytes": 101847,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_downscale_rollout__2__310001.json",
+      "sha256": "d69cae90482a845f2bdb7a55dc4a32d0fd502961883abb9cccb55a944007d79c"
+    },
+    {
+      "bytes": 101923,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_downscale_rollout__2__310002.json",
+      "sha256": "1be3bddcd148b01c3c6eb555f466e2b4d2f5427990a1d69da547220125a6c032"
+    },
+    {
+      "bytes": 102169,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_downscale_rollout__2__310003.json",
+      "sha256": "b141b1a43abe0614999a3c7db1cc623afc428d4da644ef8e1d4871474bbbf7bf"
+    },
+    {
+      "bytes": 142961,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_downscale_rollout__8__310001.json",
+      "sha256": "6f66575dbed4db2ddb6f9233841af351594405b8affdce251fc136f479ea75b1"
+    },
+    {
+      "bytes": 142943,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_downscale_rollout__8__310002.json",
+      "sha256": "79e43f7ee41d2b18a7aabf0f0497073878e05d1e7b4feb1051048999315d508b"
+    },
+    {
+      "bytes": 142965,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_downscale_rollout__8__310003.json",
+      "sha256": "ea900079161af8a6f4caa4a6b30a11295e4d8f7522badb5438b04d56b2d07885"
+    },
+    {
+      "bytes": 100555,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_upscale_after__2__310001.json",
+      "sha256": "779c0932c1167bf77e2cc827f7babf2c6b6d3b41f3b3062021c4012ecedc5695"
+    },
+    {
+      "bytes": 100439,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_upscale_after__2__310002.json",
+      "sha256": "3c73f935f125a0432a33c3ba77e9e305abee840c1abcdffd50a3a1e775f24c25"
+    },
+    {
+      "bytes": 100431,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_upscale_after__2__310003.json",
+      "sha256": "a12f26860d8c7af375b0a86e60c736dbe245e47cbad13ef75849ea3086f1f589"
+    },
+    {
+      "bytes": 141333,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_upscale_after__8__310001.json",
+      "sha256": "286c109b30af9a9c8bc2a1287bb1df5385c9e6b36b7010af3894a5cf4f281bb8"
+    },
+    {
+      "bytes": 141303,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_upscale_after__8__310002.json",
+      "sha256": "40525dbab34d3c721a170364a6eb692ac71662f03f061a1cd8221d296a46603a"
+    },
+    {
+      "bytes": 141325,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__exp_upscale_after__8__310003.json",
+      "sha256": "1ea078b4673b3a2136ccde0a21d887ee15469db87060a37ece7d57fd41396e78"
+    },
+    {
+      "bytes": 100743,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__insufficient_samples__2__310001.json",
+      "sha256": "6b06e43b5f865dc39f4c8cfbf9dfc455d4ee1ece19d0403816e7c322784e2afc"
+    },
+    {
+      "bytes": 100743,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__insufficient_samples__2__310002.json",
+      "sha256": "3d405b050ad9e72562fc0a15fb252df8c7e77c7bd09e3a984fdb5774a2fdc10c"
+    },
+    {
+      "bytes": 100743,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__insufficient_samples__2__310003.json",
+      "sha256": "a5add22e0408284d233438d024db63236f725567c33710acb717ad6afe0a448c"
+    },
+    {
+      "bytes": 140517,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__insufficient_samples__8__310001.json",
+      "sha256": "be5c7d16f916d8ee1bcd8998b63b891749d24c14fc5744b7da8cbd2d919d22c5"
+    },
+    {
+      "bytes": 140517,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__insufficient_samples__8__310002.json",
+      "sha256": "664979948aa43d20af59f16edc43b7b91096251f120fb111a476830d57344a76"
+    },
+    {
+      "bytes": 140517,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__insufficient_samples__8__310003.json",
+      "sha256": "263b361f35a154f945254ec9233c722065ca6ecdbb95302141781d4a8ae0018b"
+    },
+    {
+      "bytes": 98718,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__missing_source__2__310001.json",
+      "sha256": "7b6ad4b36f0cdd7cf0d97c5053e45cc783b2f7ef87c9a15a6a1a025de8cfd1bf"
+    },
+    {
+      "bytes": 98718,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__missing_source__2__310002.json",
+      "sha256": "d37d910217ccabb080ddf56dd0bdc844ee001d6d4b49895efc41964b2bcbec03"
+    },
+    {
+      "bytes": 98718,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__missing_source__2__310003.json",
+      "sha256": "b38d2f35f30f769591a58a9b3ba3399fc9168e25c24ebd0b4e8cbef2d1472c4c"
+    },
+    {
+      "bytes": 138257,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__missing_source__8__310001.json",
+      "sha256": "3428c604cf2f8d4876d59285bb7fa9daf614b24c121623550cf62c32311c5c48"
+    },
+    {
+      "bytes": 138257,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__missing_source__8__310002.json",
+      "sha256": "d490d793d64e8cde7361d75470e730c9fdd714ffa035174823838cad9f30ef83"
+    },
+    {
+      "bytes": 138257,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__missing_source__8__310003.json",
+      "sha256": "3d8e7713c09496a29fd2b3e03e171545e8c7cbb466c0cd8519a13de1e3f3d448"
+    },
+    {
+      "bytes": 106592,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_duplicate__2__310001.json",
+      "sha256": "37c5dc553efef7e8bed194209eb298541432d1ad3aaeb07e906def9fb940e498"
+    },
+    {
+      "bytes": 106592,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_duplicate__2__310002.json",
+      "sha256": "8b66a1c2e13c2066dccb6fc9dfbbc7b544716c8ea5a9d1eddf1f8c59b85e8122"
+    },
+    {
+      "bytes": 106592,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_duplicate__2__310003.json",
+      "sha256": "4be1788283af92e584664f6ee833d3c58368c95a8663f38983c355eb0fe4a373"
+    },
+    {
+      "bytes": 161759,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_duplicate__8__310001.json",
+      "sha256": "362b77a370753ea8655635337f0c8a6414fb2b43ddef4abde87f95649b155f63"
+    },
+    {
+      "bytes": 161759,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_duplicate__8__310002.json",
+      "sha256": "b320a19098a44dc9d0de1e4d8180de513087f64b7715b726e9b057eacc7f56d0"
+    },
+    {
+      "bytes": 161759,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_duplicate__8__310003.json",
+      "sha256": "51d56833dbb15e51748c46b09a1b4901448eb37a534e2df99641e289943e8961"
+    },
+    {
+      "bytes": 102136,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_missing__2__310001.json",
+      "sha256": "b485cfeeb6073cfb4c1ff6e5668212067347c79ea81cde2f7ab62757e65fcc33"
+    },
+    {
+      "bytes": 102136,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_missing__2__310002.json",
+      "sha256": "2ae3fe1a16a641fce95669d19ecb1bc4bd418aa1648665a79fea2b51f6658ae5"
+    },
+    {
+      "bytes": 102136,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_missing__2__310003.json",
+      "sha256": "e0f494802a183977486504dc3b57082d62b2eb0c47160bf0da740064e08db452"
+    },
+    {
+      "bytes": 146935,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_missing__8__310001.json",
+      "sha256": "42a612c0dc78c3c8119105eb012ce33bb507bb33bb2e77beff9a05dc17c4e733"
+    },
+    {
+      "bytes": 146935,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_missing__8__310002.json",
+      "sha256": "33d393bc98fcd435b3d056cb3d3fae354b77db08db80d85a55156903ff016ddc"
+    },
+    {
+      "bytes": 146935,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__new_label_missing__8__310003.json",
+      "sha256": "2f609eb981846ed2e3bc8ddb1f30cc1e0f4d1194004334100e9288b5083c5085"
+    },
+    {
+      "bytes": 101519,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__ordinary_counter_reset__2__310001.json",
+      "sha256": "0fc964174950da7a2e9a343ed1e99f46b61ee7c048a5929c85a2ca6df1202322"
+    },
+    {
+      "bytes": 101519,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__ordinary_counter_reset__2__310002.json",
+      "sha256": "4d39c8441752ca86971d6a218ebbe985335ba4b5aa01e57c4963914d5d8f1eb6"
+    },
+    {
+      "bytes": 101519,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__ordinary_counter_reset__2__310003.json",
+      "sha256": "c855e38b910de493521d8c2f196d9017b5a9bca17c2b29cff8c8b235a149751a"
+    },
+    {
+      "bytes": 142245,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__ordinary_counter_reset__8__310001.json",
+      "sha256": "a00f1a6aafe346225507719ed3e0445f7ca01315e7daaa7339b8f9a41210c5c9"
+    },
+    {
+      "bytes": 142245,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__ordinary_counter_reset__8__310002.json",
+      "sha256": "c85b8e139655d8bd7d0d3813bfdba6e9b5b71366870b149966a7a01ab091852e"
+    },
+    {
+      "bytes": 142245,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__ordinary_counter_reset__8__310003.json",
+      "sha256": "ed8fa3953c64abb5ef403277d4485069f709b5a74a77b8c914368291ae1fc915"
+    },
+    {
+      "bytes": 108530,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__same_label_switch__2__310001.json",
+      "sha256": "2994360672d5d419893773af91acbde669fd29b3b9ca36066b5f2e4026f698d0"
+    },
+    {
+      "bytes": 108467,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__same_label_switch__2__310002.json",
+      "sha256": "d8beabcc0bcf50b73259e7548a6764e97e28026e89fb5a915c0192ea52e4de63"
+    },
+    {
+      "bytes": 108470,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__same_label_switch__2__310003.json",
+      "sha256": "4e6d82c752c9e87312d628a9e3d28a781295fe3d1a0582e30e3151a449727db8"
+    },
+    {
+      "bytes": 144594,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__same_label_switch__8__310001.json",
+      "sha256": "a4ed0418a45860baa83f8ede453ea3f1668116550d1df9952496ff992dbfe8d5"
+    },
+    {
+      "bytes": 144559,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__same_label_switch__8__310002.json",
+      "sha256": "a28035edb0a8325396e5ad21d6b5ce7827a758eb66ff97360593deece6023224"
+    },
+    {
+      "bytes": 144543,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__same_label_switch__8__310003.json",
+      "sha256": "3db072c72640c5cdf6a893e1ec7fba8d093fdbd71f880265d701c8491524300c"
+    },
+    {
+      "bytes": 105681,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__simultaneous_mixed__2__310001.json",
+      "sha256": "a429296df09d220c6be8380c7fa7344ed5cf1c0d0444a0a9348f7170cc8de64e"
+    },
+    {
+      "bytes": 105623,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__simultaneous_mixed__2__310002.json",
+      "sha256": "e583cb668937037834f4c72f6b78337047244ec6b3d9653656f9f12afda34592"
+    },
+    {
+      "bytes": 105623,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__simultaneous_mixed__2__310003.json",
+      "sha256": "f5d406c8778fe39228818d577f015b393f2d911b3ce0f720b5beb7324c18fc8e"
+    },
+    {
+      "bytes": 146477,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__simultaneous_mixed__8__310001.json",
+      "sha256": "c6724a9326af99cf709701b9be02831147cdadffb535939cf19d0398e7133d3b"
+    },
+    {
+      "bytes": 146417,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__simultaneous_mixed__8__310002.json",
+      "sha256": "cbb2e1b7d1b2c4427042f77c91f0ecf0d5ee77d27ecb07048a08a0396334416e"
+    },
+    {
+      "bytes": 146357,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__simultaneous_mixed__8__310003.json",
+      "sha256": "3d427b3f3cd76918a9a4874f33f74d5cc3e44b75f12489a3f06a8d5db201ffac"
+    },
+    {
+      "bytes": 98211,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_after__2__310001.json",
+      "sha256": "117e6fd94ce3253cc5d546862aef728fbc501393517c4a49d59d6ab108828500"
+    },
+    {
+      "bytes": 98211,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_after__2__310002.json",
+      "sha256": "012e7ba49aab526020bfba8c315757dd3ded0fb9a7e8c7023056a2f717d3316f"
+    },
+    {
+      "bytes": 98211,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_after__2__310003.json",
+      "sha256": "f6474547b7a65a23e63c5c74e73b31915a2be9e3c1eb1bf69a78b88366851953"
+    },
+    {
+      "bytes": 139013,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_after__8__310001.json",
+      "sha256": "cf06d8ddbf9623c390d1aac7feecc0d5f11f2d4171e7a78f3e1ddfdd234e8a5f"
+    },
+    {
+      "bytes": 139013,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_after__8__310002.json",
+      "sha256": "6536a4e49eaa980e873d16fd2a99732f58728d4112588c6058ebe857373bc70f"
+    },
+    {
+      "bytes": 139013,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_after__8__310003.json",
+      "sha256": "7bc0b50dedaac7632fa57022283e6b66082b2878efb84bdef8d0fe87e4a5d708"
+    },
+    {
+      "bytes": 100819,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_custom_before__2__310001.json",
+      "sha256": "2bf460f4beda3d38853dc473c18b339db17584361973f07b0562e8cacd71ccbe"
+    },
+    {
+      "bytes": 100819,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_custom_before__2__310002.json",
+      "sha256": "90d0b28d796fe6b345bc38eab985bb9633b37deb14e3eadfa01aca1739597ddb"
+    },
+    {
+      "bytes": 100819,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_custom_before__2__310003.json",
+      "sha256": "bdbca483bfa62997a2d391971385898045cbe75f8daae792ff6215b9df4f0f6a"
+    },
+    {
+      "bytes": 141621,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_custom_before__8__310001.json",
+      "sha256": "fdd05ef0453cba0a7f6b00e04e55c773e9b55ae150e2fcb2c74a2e5432ea885e"
+    },
+    {
+      "bytes": 141621,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_custom_before__8__310002.json",
+      "sha256": "a5e5eaeee9052eb6350ac77a84951feec1f88c0398eaf3c04b8df9c832cf95a3"
+    },
+    {
+      "bytes": 141621,
+      "path": "artifacts/phase5_runs/phase5-final-v1/temporal/mig__stable_custom_before__8__310003.json",
+      "sha256": "a231dd9424db4f587484a7d070392cc10842ad41ff25ce251c6c24bf67118292"
+    },
+    {
+      "bytes": 4604,
+      "path": "configs/phase4fh/candidate_v1.json",
+      "sha256": "e6b424de289303c5744ceb09ac863ff5e9c5986ab26e366d868cdad2df510dfb"
+    },
+    {
+      "bytes": 4124,
+      "path": "docs/phase4fh/FINAL_PROTOCOL.md",
+      "sha256": "6bc38748dcdf825269470766d4d3c46372fd613d76d21cb89223bf864837533c"
+    },
+    {
+      "bytes": 4424,
+      "path": "docs/phase4fh/RUNBOOK.md",
+      "sha256": "a5c6f105254f54e585c226972d1c98a69df9a70a54c5142a67feb319cfb05854"
+    },
+    {
+      "bytes": 4316,
+      "path": "docs/phase4fh/STATISTICAL_ANALYSIS_PLAN.md",
+      "sha256": "ee38d3954ba28656da7bdfb40742307eb4cba9cbafc931f25bf60397c4952f51"
+    }
+  ],
+  "schema": "phase5.review-file-manifest.v1"
+}

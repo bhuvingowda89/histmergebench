@@ -1,0 +1,40 @@
+{
+  "actual_sha256": "9b104a44c145964e774e03a846a81a7021afc2647410a8d486119ca72e8523df",
+  "archive_path": "/Users/nischithacn/HistMergeBench/prometheus-3.17.0.darwin-arm64.tar.gz",
+  "archive_url": "https://github.com/prometheus/prometheus/releases/download/v3.17.0/prometheus-3.17.0.darwin-arm64.tar.gz",
+  "cpu_count": 10,
+  "executables": {
+    "prometheus": {
+      "bytes": 149752562,
+      "path": "/private/tmp/hmb-prometheus-3.17.0-darwin-arm64/prometheus",
+      "sha256": "813cc2a4c7982d46b4c6023309ee60aa6403590d716f81d6891a7e91ed2856fb"
+    },
+    "promtool": {
+      "bytes": 123996754,
+      "path": "/private/tmp/hmb-prometheus-3.17.0-darwin-arm64/promtool",
+      "sha256": "5b15628c75f487f8a1def79fe9f2429e543e5d73d5ddf5077748a6c9363f5175"
+    }
+  },
+  "expected_sha256": "9b104a44c145964e774e03a846a81a7021afc2647410a8d486119ca72e8523df",
+  "libsnappy": "/opt/homebrew/lib/libsnappy.dylib",
+  "machine": "arm64",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "psutil": "7.2.2",
+  "python": "3.11.16 (main, Aug 12 2026, 23:03:19) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "ram_bytes": 17179869184,
+  "resource_store_root": "/private/tmp/hmb-phase4de-completion.ykgyMS",
+  "revision": "09044a3c117f4690a75518ae0ef591a9c7181939",
+  "shell_entrypoint": "bash scripts/run_phase4de_completion.sh",
+  "versions": {
+    "prometheus": {
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "prometheus, version 3.17.0 (branch: HEAD, revision: 09044a3c117f4690a75518ae0ef591a9c7181939)\n  build user:       root@e2be4c482ee5\n  build date:       20261211-08:23:03\n  go version:       go1.27.4\n  platform:         darwin/arm64\n  tags:             netgo,builtinassets\n"
+    },
+    "promtool": {
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "promtool, version 3.17.0 (branch: HEAD, revision: 09044a3c117f4690a75518ae0ef591a9c7181939)\n  build user:       root@e2be4c482ee5\n  build date:       20261211-08:23:03\n  go version:       go1.27.4\n  platform:         darwin/arm64\n  tags:             netgo,builtinassets\n"
+    }
+  }
+}

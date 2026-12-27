@@ -1,0 +1,25 @@
+{
+  "version": "phase4bc.v1",
+  "golden_a": {
+    "groups": [["A", "0.15", 80], ["A", "0.28", 20], ["B", "0.15", 80], ["B", "0.24", 15], ["B", "0.5", 5]],
+    "layout_a_seconds": ["0", "0.2", "0.3", "0.4"],
+    "layout_b_seconds": ["0", "0.2", "0.25", "0.4"],
+    "threshold_seconds": "0.3",
+    "targets": ["0.95", "0.99"],
+    "hand_expected": {
+      "oracle_k": 195, "oracle_n": 200,
+      "merge_point": "0.8875", "merge_lower": "0.8", "merge_upper": "0.975",
+      "local_point": "0.975", "local_lower": "0.975", "local_upper": "0.975"
+    }
+  },
+  "golden_b": {
+    "groups": [["A", "0.15", 94], ["A", "0.31", 6]],
+    "layout_a_seconds": ["0", "0.2", "0.4"],
+    "threshold_seconds": "0.3", "target": "0.95",
+    "hand_expected": {
+      "oracle_k": 94, "oracle_n": 100, "oracle_status": "BREACH",
+      "point": "0.97", "point_decision": "PASS",
+      "lower": "0.94", "upper": "1", "bound_decision": "INDETERMINATE"
+    }
+  }
+}

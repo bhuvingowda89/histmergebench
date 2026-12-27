@@ -1,0 +1,18 @@
+test_edges_and_uneven_sources (test_oracle.OracleGoldenTests.test_edges_and_uneven_sources) ... ok
+test_empty_missing_unknown_and_zero_source (test_oracle.OracleGoldenTests.test_empty_missing_unknown_and_zero_source) ... ok
+test_exact_threshold_neighbors (test_oracle.OracleGoldenTests.test_exact_threshold_neighbors) ... ok
+test_invalid_membership_and_identity (test_oracle.OracleGoldenTests.test_invalid_membership_and_identity) ... ok
+test_invalid_values (test_oracle.OracleGoldenTests.test_invalid_values) ... ok
+test_phase3e_195_of_200 (test_oracle.OracleGoldenTests.test_phase3e_195_of_200) ... ok
+test_serialization_and_grid (test_oracle.OracleGoldenTests.test_serialization_and_grid) ... ok
+test_target_equality_and_breach (test_oracle.OracleGoldenTests.test_target_equality_and_breach) ... ok
+test_temporal_boundaries (test_oracle.OracleGoldenTests.test_temporal_boundaries) ... ok
+test_seeded_invariants_1200 (test_properties.PropertyTests.test_seeded_invariants_1200) ... ok
+test_explicit_allowlist_and_path_binding (test_provenance.ProvenanceTests.test_explicit_allowlist_and_path_binding) ... ok
+test_pre_io_rejection (test_provenance.ProvenanceTests.test_pre_io_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.037s
+
+OK
+EXIT_CODE=0
